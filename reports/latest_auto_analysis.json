@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T10:52:06.795034+03:00",
+  "generated_at": "2026-12-04T23:44:34.017301+03:00",
   "run_status": "OK",
   "decision_status": "NO_BET",
   "data_sources": [
@@ -346,8 +346,8 @@
         }
       },
       "intelligence": {
-        "mentions": 38,
-        "web_score": -0.0526,
+        "mentions": 45,
+        "web_score": -0.0222,
         "confidence": 1.0,
         "sources": [
           "Google News RSS"
@@ -358,10 +358,109 @@
         "items": [
           {
             "source": "Google News RSS",
+            "title": "Sheffield United vs West Ham LIVE! Championship match updates, score, stream and free highlights - Sky Sports",
+            "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUEdPT0oxSmdMWUJtQXJHbVFHZ1Q2TmVSWXcyRjdISXQxX1o0c1VSTnVPS09iMmVJdG9IZFdVQjdmRFBjRXNNTlZ3YXBxVnRtak03OXBDN01ib2JFeENzNU90RWtCUDFldzFoamlra0s5dDFLVEwwTDNvRzU4R2szdV9ndk5SVHBMeTUwbE1Fc0lLYTBWeW8wX3F5MndycHZaOHVlemlBTzVWS3RuVFEtU0dfSDAybmlGRjQ0emlEYWlLUzY2ZWlMR0Vyb2JXR1FKWDFYUHVwbG80ODN4aldDcg?oc=5",
+            "published": "Fri, 04 Dec 2026 18:52:12 GMT",
+            "text": "Sheffield United vs West Ham LIVE! Championship match updates, score, stream and free highlights Sky Sports",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Championship: Bamford puts Sheff Utd ahead against West Ham - BBC",
+            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8tZXJNS1VjcFVqMGxCcEc3d2NxWGNxTG1iX0hXQWFxUVppSDRFUkV3S2dIdmJKalpYeHJIMmRuV1l5UUg3a292TWtoYXpfeVNKRENPbGVwR0pPQWRPNXU1end3bw?oc=5",
+            "published": "Fri, 04 Dec 2026 20:12:00 GMT",
+            "text": "Championship: Bamford puts Sheff Utd ahead against West Ham BBC",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Starting XI | Four changes for Sheffield United - West Ham United",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWE91VnR1MF9raEpuUmR1VVJVcG1OOWx4c1RhN1E3RVJsRFMwdmhUa3R2ZzFva0Y3LXNxUFlJaFB0OW9YQkdwcUhMeHlfRGZyUGtRLUYtS1V1MEc0YTNjUGJ2NUhuT3dFeFhvZDMtdi1QdnNzZ1pRRzRIR2FWak00LXZDMFA?oc=5",
+            "published": "Fri, 04 Dec 2026 18:48:18 GMT",
+            "text": "Starting XI | Four changes for Sheffield United West Ham United",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Why Arne Engels faces most daunting West Ham test yet vs Sheffield Utd - Yahoo Sports",
+            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWEREdl9MNUcyQ2dJc2l2dkp6M0sxT2piR0Z4eDh3VTVzT1pMMlEyV2Rlcm1oQTc2S25kVVR1SXVVY2EydmtnYmRaX0tmUUNSd1BSZ2I3Y1ZuSnpMNlFpV2YxMzFMOXJ2ajVRd21PaHlxOWhhUVQzanI1OEVtZXNRbQ?oc=5",
+            "published": "Fri, 04 Dec 2026 16:00:00 GMT",
+            "text": "Why Arne Engels faces most daunting West Ham test yet vs Sheffield Utd Yahoo Sports",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Sheffield United vs West Ham Prediction, Betting Tips, Lineups & Odds | 04 Dec 2026 - Sportsgambler",
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdTB1cTg3ZFFyS0lVSEszNGJZSzNHdUpERDFMd3VzZTUxVzhrMEN6MG5BSUtyelQ5RHJtYlpWTlJ3TE9aTXFaZ0lrdW0wLTJXMnZ6Mmo3TmVUUV82bUlOdHBrU3JIZzJ2dGZacDZZOHFrQ1V0SFRRTUN1aTl5Tm1XNDd6QU9uSWg5X1QtRmRvbERaVnVEV29kb0ptd2ZNY2Z4OWQ1TmNadEFINlpLZ1BtbEZaUVpxUWc?oc=5",
+            "published": "Fri, 04 Dec 2026 19:30:17 GMT",
+            "text": "Sheffield United vs West Ham Prediction, Betting Tips, Lineups & Odds | 04 Dec 2026 Sportsgambler",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Preview: Sheffield United vs West Ham United - prediction, team news, lineups - Sports Mole",
+            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRmlwYTM3Wk1aNEVwQXg0c2N0ZlRxaFE0MGM2Z3ZkQmtCcE5ZT18zT01PWGR3Y2tuOHMwU251YUE2OUVEVFFXLWp2a2JSM1ZkcjJJc3VCX2RyeG4tYl9pUGthbzFNbzJ2RGlua2JncG9xYWlEdE5BbnY2WXVqQjdiLXRMNUtqVnlLcjFSeHFWT2xScEZaRGdiWGVvTlFuRkZaNnJNZFNLTFFOS3NoVnNCakxicWp5aVZqbDNKOGZINFBoU00?oc=5",
+            "published": "Wed, 02 Dec 2026 22:34:00 GMT",
+            "text": "Preview: Sheffield United vs West Ham United - prediction, team news, lineups Sports Mole",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Chris Wilder: Sheffield United boss says West Ham United will prove tough test - BBC",
+            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ING1qeWFNazJueE5oTEd4ekNRLS1rVERpWjQ2SlFsaGxzTDJYSUc4Z1ZBSGtGV1dCbVlJdWlYZzk5dWlOWk9QSVpoc1djNlhSc0swcy05NDl4cGZGMEZkMHphSGNvTXBh?oc=5",
+            "published": "Fri, 04 Dec 2026 13:01:54 GMT",
+            "text": "Chris Wilder: Sheffield United boss says West Ham United will prove tough test BBC",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Sheffield United vs West Ham: Patrick Bamford puts Sheffield United in the lead against West Ham! - Sky Sports",
+            "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeXJrRlo5TDVqZk9VRUhEZTNra25Ed09pV2ppSGtpTUN5eW5wWXlfMkY2RGFaeldaVGZwNGtFRHR4Mm1PNGFjSUZrMUQyQVpGN2tkMlU3OVpWamN3TUdsR2J3WlNleVhiNHFUbC1LRnVINGkwOVZGaERkeVZzOTZNejRDUWNNck9LZU5jdEMtLXRSUnBqY2NTRWlHcHExanFwcVZyYjJJejE4MHhBSVplVHJZcDFYRWg3cjl6RV9qNWVXcTlYUnI1Y0JubUZBOWFtZGwyZjNKYk5UNV85WWc?oc=5",
+            "published": "Fri, 04 Dec 2026 20:27:16 GMT",
+            "text": "Sheffield United vs West Ham: Patrick Bamford puts Sheffield United in the lead against West Ham! Sky Sports",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Pick of the stats: Sheffield United v West Ham United - BBC",
+            "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQMjFFTkhaZlhNRnduSmthQ2duYXJJLVhORmZpcV9KZHJHQ2RmMDhZQjk1d0FTV0t2RVdheHNfU0JpTFBGSWE4cHgyZWM4R2ttc1dGbG1HSDZCWWtYS3NRODFLQ1VoUnV0bm94WXc4MXIzQjNkeWc1elhUVXpRQl92dnhESk5MSmFsSk5mN3YwNjVZQjY5XzlCRUxsQ1F3VGluZ292T05mXzBON3lVYkhCVmZTTWQ3cjFDSFlMbmpZX2g5UVB6VEhqLTh4RF9uLUJPdmZaazRETHdpZkJ0aFVfelJSc3pkRk1TS2E0WUNBczFVdw?oc=5",
+            "published": "Fri, 04 Dec 2026 12:47:53 GMT",
+            "text": "Pick of the stats: Sheffield United v West Ham United BBC",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Sheffield United v West Ham United confirmed lineups and team news - news.bet365.com",
+            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNblpjVXc2a3VrMW9CYTh4VHE2TFN0LS1TRU1wSUE1YlFCNHJkdU1LNXdTeUlZMy1KRlRwa25MYWxEV01NS3l4ckFGVXpJNzRGWDBkbjVIcGVsek4wNDJtZE95T3FmS0pXc1p1MzU0REtYbVc5NXV5ZmNmaUd2UXljUXk0VTZqT3BmRGtuVkxvOE0tZXFELVpBaThPeGVUSkZDa1BFSDVsb3pyRUIza0lFZ3Q4ZTA1SXZlSkFQc1g5c3FnUQ?oc=5",
+            "published": "Fri, 04 Dec 2026 18:49:33 GMT",
+            "text": "Sheffield United v West Ham United confirmed lineups and team news news.bet365.com",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
             "title": "Sheffield United vs West Ham predictions and betting tips: Blades to edge a Bramall Lane goal game - Squawka",
             "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdl9Ud0M2OEIwQ3hsX3hva05UODEyRXplTXN3bDFGcllQTUg3eUNOWEdsMmJFYzdXbkttV240bkpvb2NMRGVpYlhFQ2F6MFVMUHNmRVB6X2tFNHNPMVNaNjkzSmxpaFBKa0Jwa3ZmZG1vQVV1bjFpNVNnV2l5Q1NEdWFXN1JBTnlROWZyTUdhWkcwSlJkZnI3WlRPdzBvb05ZcFdUTHR5TQ?oc=5",
             "published": "Thu, 03 Dec 2026 09:46:30 GMT",
             "text": "Sheffield United vs West Ham predictions and betting tips: Blades to edge a Bramall Lane goal game Squawka",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Most popular bets for Sheffield United v West Ham United: Hammers backed to claim all three points - news.bet365.com",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMmxGVG01QmRQRTN5N2VoakRKSlpPRWNUOGRsU0NPVk1xZWxPUkxRNFQyZndUa29ISTBBdEo1Y1lEU0FnNl9wOVVaRGdZRUxqV2JWVkZTbFVhOTlWVUtVRng1c1Fval9iRzd5by1fZ0d0NDExb2hNTHptVVRQZGZ3dkd4QldQOW5XeHdDemtYendTMEc2UzJwZkxMU1dlZm5FLVJrbWUxWlFqRGpMeWVOVlcxalo?oc=5",
+            "published": "Fri, 04 Dec 2026 17:56:59 GMT",
+            "text": "Most popular bets for Sheffield United v West Ham United: Hammers backed to claim all three points news.bet365.com",
             "language": "en",
             "sentiment": 0.0
           },
@@ -376,118 +475,19 @@
           },
           {
             "source": "Google News RSS",
+            "title": "Sheffield United v West Ham United Bet Builder: 9/4 Bamford ready to boost Blades - news.bet365.com",
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd1hMXzl1Z0JLU09rS2FLX2lwR3ZDNzFqTzJvTmZvTHF2eF9qejlHckNnQWdYUFRrcnEwZTFrQU5DRzBLZ1VqUWxsZUxPaHdoUVdvNXY1U3E1WjZBdEFsUnl5cG1DR0FONHJrYkhZQmpmNENiLXdWczFRaVVneW5pOEhKNGh0NkZQMDRwcW5qX0ZaNzI1Tk9EOXNwQzFyM2JMREpka3NUTlBxSHBtalpnVjBJbUlRazQ?oc=5",
+            "published": "Fri, 04 Dec 2026 12:31:06 GMT",
+            "text": "Sheffield United v West Ham United Bet Builder: 9/4 Bamford ready to boost Blades news.bet365.com",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
             "title": "Highlights, Report & Reaction | U21s fall to Sheffield United in Premier League Cup - West Ham United",
             "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOb2xYR2ZkbkdMYmlUWm5fS2FFazU2WnNqQk9OVmFRU3pmbjlrSC14a2EwNHZZTC00SnNnaE9oM2Q3Tjd6UUlkVTdna2N3dk1SUVVzRm8zWU9HOUxBWlVCUjg0ZzVQU3BrZlF3Z0I2cDFNQkVXYTZyT1lidjVyX3QtaUMtOGNZemFxNDItb216WW10RVlWSllsQkY5MmRJMFFJRnByMmhrdU5BaWE1?oc=5",
             "published": "Sat, 31 Oct 2026 07:00:00 GMT",
             "text": "Highlights, Report & Reaction | U21s fall to Sheffield United in Premier League Cup West Ham United",
-            "language": "en",
-            "sentiment": 0.0
-          },
-          {
-            "source": "Google News RSS",
-            "title": "Scott Twine potential next club; Bristol City braced for bids for playmaker - Sports & Betting News - bet365",
-            "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTnE1bERMNWtoOE5sMXZVVVk4QTFGaGg0LWFmRy00Qjd6NDZRUXM3dm85ZU9ydlZhTE4tRjU4eDFPaXRSUXhxUVNvNEhLX3pzOUFmU1RSckNoeFU2REZiLXF3V0tudzJZbDhsQWpxdHIzdjJMcGs0ZDRvcU9Gb2ZlaFh6MENYU3JWY0pfYjc1OU5yU3ZNMFF2emo1VWxROWFsWU5EaTVwZ1pKazZxSjViejktZXh1Mzc2RlUzLTQ4NW1OTUVjT25GNFhNSGpzUmVhVUduNGxtVy0?oc=5",
-            "published": "Tue, 18 Aug 2026 07:00:00 GMT",
-            "text": "Scott Twine potential next club; Bristol City braced for bids for playmaker Sports & Betting News - bet365",
-            "language": "en",
-            "sentiment": 0.0
-          },
-          {
-            "source": "Google News RSS",
-            "title": "Premier League vultures circle for Oliver Arblaster after Sheffield United relegation - The Telegraph",
-            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRmhhdGhnbmRfV2lwbUpuYVBZOGY4YkV3UjUzQzFkN205TmpEZl9TZXE3RnNhQlkyb3dHYVcxb1I1dFUtVFpyYnpjN3pPX2w2cU05dDBTSkQtUlhPR181MEVVX0lBZklURmRaRjVHNDlna3JHWHVLeW52eFpVSk1mVVpjeWtoTnpET2tZYzJNOVFLenFCSjBSOUUwM3FvbWJPeGc1REtaRm94UQ?oc=5",
-            "published": "Wed, 01 May 2024 07:00:00 GMT",
-            "text": "Premier League vultures circle for Oliver Arblaster after Sheffield United relegation The Telegraph",
-            "language": "en",
-            "sentiment": 0.0
-          },
-          {
-            "source": "Google News RSS",
-            "title": "The missed foul on Jarrod Bowen that left West Ham seething after Sheff Utd draw - The i Paper",
-            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPS1poeWtfUzFjR3Y4OHdRdDByVWNIdzhpSWVwdDR4X3hZTTFYVFBWUTFKQVNWcGpSWTVFTFUyUDUtbmFacDlKVkxZN0xNa0RhLXdxczRPRG4xRE93QXZWeHNQY0N6MzhvNHI0cE1IT0tSQjhKdkRBbzliczY3ZWhCRGJUVVRZUQ?oc=5",
-            "published": "Sun, 21 Jan 2024 08:00:00 GMT",
-            "text": "The missed foul on Jarrod Bowen that left West Ham seething after Sheff Utd draw The i Paper",
-            "language": "en",
-            "sentiment": 0.0
-          },
-          {
-            "source": "Google News RSS",
-            "title": "Reds held, Sheffield relegated - PressReader",
-            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSW11NWU4WGt0UDhWQ0l1cGlCeWllRDRvLVVXRUYxRWtCdVBqdDQzektDbWg2UXViU0E3MUtpWE1TUVY1aXJyaVBNNEZ1VFlfdXN5UkE0eFBhTlZybWxvbnV2R0J0ZHpSeTg2aGZBUU1mWkxPakFkY092ZWVpNTRiRXZxcmFoZw?oc=5",
-            "published": "Sun, 28 Apr 2024 07:00:00 GMT",
-            "text": "Reds held, Sheffield relegated PressReader",
-            "language": "en",
-            "sentiment": 0.0
-          },
-          {
-            "source": "Google News RSS",
-            "title": "FA charges - November 2022 - TheFA.com",
-            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1Tb3JqcHloZ2VxMW5IdmhsRjBPT1hZZ3ZmMG40QzVxV3lTSVF2TmRHQ2dwOGVubW5hZUUtQndJU2pMNE03eE5jZzRfbFQ1bVo5RVpEdklraFdzSGxtMTR1Slppcm4yMmJCU0tmNWJ1N0dEYUM0WXVrbWVqSjM?oc=5",
-            "published": "Mon, 12 Dec 2022 08:00:00 GMT",
-            "text": "FA charges - November 2022 TheFA.com",
-            "language": "en",
-            "sentiment": 0.0
-          },
-          {
-            "source": "Google News RSS",
-            "title": "Bitterness of Tevez affair still lingers between West Ham and Sheff Utd - The i Paper",
-            "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPN3ctNXlXOXVweFA1MHlUVWhlZEpIckxqM3R2MjRJMS1ZQlNQT3ZfMktNZWt1T0dvQ1hSZnRDWElWN25mRnVtUkgxQVRoYUUxY25wckhRR1BoOHFBQnl4amxNS01uakZqREY2LTFZVXZNMDZTdHI4Q2JjYzBjMUVDbWNMN3NzN0RMU09hcWxlbU5Ld0hXTHdCLXRTX05ZY3pURllCUEt1YlpHYnlJMGtBUUg1UG8yeUsyWUZkSGJqSkczR2pGckg3VmRZQW5OQ0h5azFEejZFVHZjMUt2Qnc?oc=5",
-            "published": "Fri, 25 Oct 2019 07:00:00 GMT",
-            "text": "Bitterness of Tevez affair still lingers between West Ham and Sheff Utd The i Paper",
-            "language": "en",
-            "sentiment": 0.0
-          },
-          {
-            "source": "Google News RSS",
-            "title": "Sheffield United FC v West Ham United FC - Blackstone Chambers",
-            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9meE1xclgyRVBDdG5CTnBEa09QYTZYYWtGQ1BQckpwdWY5TlVRMElaamlXaVJmV2tqQWs1VjdOUUdBSmxSZkROY1c0Vm1PM0tRWVY5d0lMUmxFQy1reWpDeUwyRlRuYmtQNU1kT09iSTk1VU9W?oc=5",
-            "published": "Mon, 16 Mar 2009 07:00:00 GMT",
-            "text": "Sheffield United FC v West Ham United FC Blackstone Chambers",
-            "language": "en",
-            "sentiment": 0.0
-          },
-          {
-            "source": "Google News RSS",
-            "title": "Sheffield United vs West Ham Prediction, Betting Tips, Lineups & Odds | 04 Dec 2026 - Sportsgambler",
-            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdTB1cTg3ZFFyS0lVSEszNGJZSzNHdUpERDFMd3VzZTUxVzhrMEN6MG5BSUtyelQ5RHJtYlpWTlJ3TE9aTXFaZ0lrdW0wLTJXMnZ6Mmo3TmVUUV82bUlOdHBrU3JIZzJ2dGZacDZZOHFrQ1V0SFRRTUN1aTl5Tm1XNDd6QU9uSWg5X1QtRmRvbERaVnVEV29kb0ptd2ZNY2Z4OWQ1TmNadEFINlpLZ1BtbEZaUVpxUWc?oc=5",
-            "published": "Thu, 03 Dec 2026 03:43:40 GMT",
-            "text": "Sheffield United vs West Ham Prediction, Betting Tips, Lineups & Odds | 04 Dec 2026 Sportsgambler",
-            "language": "en",
-            "sentiment": 0.0
-          },
-          {
-            "source": "Google News RSS",
-            "title": "‘A matter of time’: Sheffield United vs West Ham predictions - The72",
-            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5LMnpSVDJpV3ppYUQwMEU5MG90ZmRiZEVJdGRZNUZYMmZnYk9ZdV8wYXVyNkx2ZEVzUDBGWWMwckJxVTUyQmtFNEl4NzZGZE1NZ2M2X3IyUEtiMmwzUU16a25NUnpjTlgxOUhLWjNycVpLcjhWQVltaXhMWkE?oc=5",
-            "published": "Wed, 02 Dec 2026 12:00:00 GMT",
-            "text": "‘A matter of time’: Sheffield United vs West Ham predictions The72",
-            "language": "en",
-            "sentiment": 0.0
-          },
-          {
-            "source": "Google News RSS",
-            "title": "Chris Wilder heaps praise on ‘outstanding manager’ Scott Parker ahead of Sheffield United vs West Ham - The72",
-            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNejZDd2ZFWGtBRzFnSlotWnI0MmVuRWpoVVhCTmJXUGs4YUxBY1o5cEYtczJPUWpTeFp3VUJ2VVVCenFxMWJIeEh6ZWEzWVZ3cHY0Z1Y2bDNjMEhyb0xsdzctd1BJZGM5dFVRaVFWZWgwdHdSN1U1T2pIRWcwWDUwbUtnOXB0SFhUNzMzbGtUQWg5WUE?oc=5",
-            "published": "Thu, 03 Dec 2026 11:56:00 GMT",
-            "text": "Chris Wilder heaps praise on ‘outstanding manager’ Scott Parker ahead of Sheffield United vs West Ham The72",
-            "language": "en",
-            "sentiment": 0.0
-          },
-          {
-            "source": "Google News RSS",
-            "title": "West Ham among clubs interested in out-of-contract Danish midfielder - The72",
-            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMGV6TExVMjI4cDhXWmpwVUFCSkdjNEoycTNsSFF1dUJ1MGJiTXVaR3Y3WjZxcEtzbmUyWmYwTGxVclJCVGczREhqeEtyNC15N3ktUkFuYnk2XzJSdDI2Y3F2UGxyTVA3MTdoTFU5UGdlTFpqck5hSFU5NTA4R0g3NGhVY0l2dE1uLUdiZU1ISQ?oc=5",
-            "published": "Tue, 01 Dec 2026 14:32:00 GMT",
-            "text": "West Ham among clubs interested in out-of-contract Danish midfielder The72",
-            "language": "en",
-            "sentiment": 0.0
-          },
-          {
-            "source": "Google News RSS",
-            "title": "West Ham target sporting director who has an excellent recruitment record in English football - The72",
-            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5oZG5rMzdVMzVsS2RUOXVjc2dpVVRPTnh0dy1JMklFemNFRjFDcnNGSWVwUjB1c0tPa0VEeEpvSU93emk0Rm9Mc2tBanByaDZobFNQcEl0SjktTThWYWo2cEZQQnFyVURMQ05ZaGVR?oc=5",
-            "published": "Wed, 02 Dec 2026 09:56:00 GMT",
-            "text": "West Ham target sporting director who has an excellent recruitment record in English football The72",
             "language": "en",
             "sentiment": 0.0
           },
@@ -502,19 +502,19 @@
           },
           {
             "source": "Google News RSS",
-            "title": "\"A much-needed three points\": Watford vs West Ham predictions - The72",
-            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX0NWUmVmQVhRclBISlFDY0dKM2FqSW8zcUVMRmxtTl9vbEZsa2xkdG9qMnBCZGxfNVRfVmMxbnVxUTN4aGhhanM1OTVFcm1IbFNGcE0xT19PUGV0SzJGZ1JidndHX3RfeklyUHE4N1lUZ0Y4dHFiem5zNFlJelpZNUFrMHpxNTJSMWVPNUU4YkpfT2Zq?oc=5",
-            "published": "Thu, 27 Aug 2026 07:00:00 GMT",
-            "text": "\"A much-needed three points\": Watford vs West Ham predictions The72",
+            "title": "How West Ham should line up to face Sheffield United tonight, with Jarrod Bowen confirmed out - The72",
+            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMTRveXp1c2hoeEdrQ01DLV9CdEhIU1pSX2xrVVlDZlNpY0dWNU5ja2VTYlEtZ2ptVVJQV1VjdzMxWU1pLTJfY2tIM05LMGM4WG9jcUkxeF9sR3djdG9sRFdrbDlZelAwdExDZnFJYUZvYUYzdzJjVnJxOXBfaFVhdkdUcDFXckU?oc=5",
+            "published": "Fri, 04 Dec 2026 08:32:00 GMT",
+            "text": "How West Ham should line up to face Sheffield United tonight, with Jarrod Bowen confirmed out The72",
             "language": "en",
             "sentiment": 0.0
           },
           {
             "source": "Google News RSS",
-            "title": "\"Absolutely ruthless\": West Ham vs Wolves predictions - The72",
-            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1XZnp0ZnhUR2FoMnhzS1RrbmYzUG44elYtVGJqdEJTRmFNWmM2SGZBdXlkUzRnSS02eklnR3ZQRG1MM3UtU3hvRGswZkFjZlowSDFVc1Uza2JwWmQ5VEMxZW5HMUozNHFHbUh6OW9BU0YwX1lLMW9GNl9pRk0?oc=5",
-            "published": "Mon, 31 Aug 2026 07:00:00 GMT",
-            "text": "\"Absolutely ruthless\": West Ham vs Wolves predictions The72",
+            "title": "‘A matter of time’: Sheffield United vs West Ham predictions - The72",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5LMnpSVDJpV3ppYUQwMEU5MG90ZmRiZEVJdGRZNUZYMmZnYk9ZdV8wYXVyNkx2ZEVzUDBGWWMwckJxVTUyQmtFNEl4NzZGZE1NZ2M2X3IyUEtiMmwzUU16a25NUnpjTlgxOUhLWjNycVpLcjhWQVltaXhMWkE?oc=5",
+            "published": "Wed, 02 Dec 2026 12:00:00 GMT",
+            "text": "‘A matter of time’: Sheffield United vs West Ham predictions The72",
             "language": "en",
             "sentiment": 0.0
           },
@@ -529,6 +529,15 @@
           },
           {
             "source": "Google News RSS",
+            "title": "‘Signs of life’: Sheffield United vs Derby County score prediction shared by Sky Sports man - The72",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbmMxRFV5Z2dHU01vZTRVMUo4bUZ4REpKc20xZTBkeUtWMGo0b0pTcUQzbWZWS3pHWUI5T2kyLTlaTURQUThFbW4wUldLc3ctUzBNVEpLM2M2OTdBX0dZRmVINVZwSGNFeEpZVzlnRnpuQkZyYkllSzBHNU5sdzBMay1tOWtBWTR3am1oLS05MjBuVGs?oc=5",
+            "published": "Sat, 24 Oct 2026 07:00:00 GMT",
+            "text": "‘Signs of life’: Sheffield United vs Derby County score prediction shared by Sky Sports man The72",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
             "title": "\"A first win\": West Ham vs Charlton Athletic predictions - The72",
             "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9wRWxwcExZaWxJYWNRcmY5SWZwRmV2dzFkanVlTU5nYVdVTHBQN0ZOenJ0YVAtVVcyVlpPdWZvRzhnSzAwSk5jMjl1cm10S2Fub3AxVEwtalpyQm16X184eUN2Y3BFdzdUWmU3ZzVsM2NSZm44dE9GdjJKZ3IxZw?oc=5",
             "published": "Thu, 20 Aug 2026 07:00:00 GMT",
@@ -538,28 +547,10 @@
           },
           {
             "source": "Google News RSS",
-            "title": "Sheffield United team news and predicted XI to face Charlton Athletic: Will Kalvin Phillips return to the side? - The72",
-            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTGhBUHVNOEtSRndBQklMS1poVmRZWDlFYmpYY1BRYjZIMlVpd1ZMVnJvaTJQZWJZRE1mMmdmU1VPalVoQUM3eF9NdVZvbFBEby1ZOTdncWlmcGhPWTJXRzlmMWExTTFNODRTVXJsN0thdG1hMG5pUENhYURfVmUtWm9UOUdhQnpWRjNwT3ZXaUtjWHViZWc?oc=5",
-            "published": "Fri, 06 Nov 2026 08:00:00 GMT",
-            "text": "Sheffield United team news and predicted XI to face Charlton Athletic: Will Kalvin Phillips return to the side? The72",
-            "language": "en",
-            "sentiment": 0.0
-          },
-          {
-            "source": "Google News RSS",
             "title": "\"There is an issue\": Cardiff City vs Sheffield United predictions - The72",
             "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOGFuTFdidG9acEt2S0N5VE1ielJmX3hlcE8tVXgybzJxblpTWkxqeUJkcy1tVDRPTWJYUFd5Qjd4V0dIbXh5SGVEcWtTX0Rna0szbzRoLWEtNGRoSEFSVml4RmdpOU5XOU5oVHowSHpEQ0lMc2JkdXhZQV9JWXN3NjNn?oc=5",
             "published": "Thu, 27 Aug 2026 07:00:00 GMT",
             "text": "\"There is an issue\": Cardiff City vs Sheffield United predictions The72",
-            "language": "en",
-            "sentiment": 0.0
-          },
-          {
-            "source": "Google News RSS",
-            "title": "“Sobering start”: West Ham vs Portsmouth Carabao Cup predictions - The72",
-            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONm5iWkM0U0t1ZVNwT190TEFfWGNsRkhRLVQxWnhuZXN6bVN0TGdHbEg3SHJ5MUhpcUMzZ2tpMUxEMDBDSTBiek9rVWdBR3VNbWUwOXJUdlBNQzRwRGd2RTJqa2JXLTZmUzFsZkJUa0QyWF9heUJYOGVXUzZBdVo3dg?oc=5",
-            "published": "Thu, 06 Aug 2026 07:00:00 GMT",
-            "text": "“Sobering start”: West Ham vs Portsmouth Carabao Cup predictions The72",
             "language": "en",
             "sentiment": 0.0
           },
@@ -574,6 +565,24 @@
           },
           {
             "source": "Google News RSS",
+            "title": "\"A good chance\": Sheffield Wednesday vs Bromley predictions - The72",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBIQ1U4VmxsOG54M0lRZXRMT2hhNDVOaUhBSW04QXpWMHNfemJmXzNCSVlVRXVmSmt5Yl8wX3FOVFQ2ODRZNDhySnV4T3p3UGVPRTdQbENXbFA3Y2g1MFlYWUdGSk52cXQwOExFd2ZFdzRFT3NhYlFfeGFLWDVxbVk?oc=5",
+            "published": "Thu, 27 Aug 2026 07:00:00 GMT",
+            "text": "\"A good chance\": Sheffield Wednesday vs Bromley predictions The72",
+            "language": "en",
+            "sentiment": 1.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "\"On fire\": Peterborough United vs Sheffield Wednesday predictions - The72",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWVN0V3MxdTdndEUtTEpqNV9PeFRWbFB2V1VnUVAybzV0eWYweVptekZBU3Bjd1dyMzVWS3ZQdlRRZ3VXMkxObW92bXZsRnB1R0NzbG44TUxpMGhEZXZUOVNZdUlKdVllVmJmTGZvY1hQa2RxNzJkV0tER291aURleXhFNU5DeVBEYy1NOHhlOA?oc=5",
+            "published": "Thu, 03 Sep 2026 07:00:00 GMT",
+            "text": "\"On fire\": Peterborough United vs Sheffield Wednesday predictions The72",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
             "title": "\"Decided by one goal\": Blackburn Rovers vs Sheffield United Carabao Cup predictions - The72",
             "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPV0RLSXhLYURnRVFBdU1hbDR4VjhrdU0wRzJoc1dsX3FpOTBDQ0M5ajdYM1hjV1NHRkhRVjVwbno0UU5GMWk1dzlNNmYxUHR0Wm96eHZfUVVYRHd4clYwU3VGc1dJNmQ0UXVHME1fTHN0SmdUM19GNXUtbDVZNmozTVFxc3JZSHVoWC1QODFJc1hrRTg?oc=5",
             "published": "Mon, 24 Aug 2026 07:00:00 GMT",
@@ -583,37 +592,55 @@
           },
           {
             "source": "Google News RSS",
-            "title": "\"They could struggle\": Birmingham City vs Bristol City predictions - The72",
-            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVEgyWFYzNDBRVmtpUnUyVmF1NlR5OHZPaHBFZk5PRmhfSVhfNnpwVWhMeDhNZjJPOUg1d1ljMmlfcl95TlZWaEhyMDVEbnVKdDV5LVZOOHIyeFNJSjZaVUhzWXgyWWtHbnpsTHZOWUxxOE5Lb1RDRU9TSlhKVFNNeQ?oc=5",
-            "published": "Thu, 20 Aug 2026 07:00:00 GMT",
-            "text": "\"They could struggle\": Birmingham City vs Bristol City predictions The72",
+            "title": "“No excuses”: Sheffield Wednesday vs Bolton Wanderers Carabao Cup predictions - The72",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOT1RnUnJlTldBdkpVNkFMam9SSGE3T0ZRdzRNYjRFV0hXZmUtTHFpWXh0akFZY2ZwMHZmRFlJNjdYdUtCM05OZ2I1NFJMU2VhT0kwaEFfbWM5TDJsZ01rLUM2QXZ0RXNKMEdkU3p3RzVtbjJzallCNFY3d2VKT2xBQ1NUMWp3VklzLVE3SlhzQm5iNk54OFc0?oc=5",
+            "published": "Thu, 06 Aug 2026 07:00:00 GMT",
+            "text": "“No excuses”: Sheffield Wednesday vs Bolton Wanderers Carabao Cup predictions The72",
             "language": "en",
             "sentiment": 0.0
           },
           {
             "source": "Google News RSS",
-            "title": "Sheffield United transfer update on Kalvin Phillips and Harry Souttar shared by reporter - The72",
-            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNN3R5WHhQT3BFWnk3UE9nQlFLN19NRjRRX2JwaXduMm02SXV2Y21PQjJyakNqSXRQQjBvU2hfSkhtRmtVUjI5WkU3SHlRZXpNWFJ1WVB2R3c5TWlYY2Z2WHFscTBzVS1VRjQzaEIzQXc2YnRDa2JyZDJ4dWxQSFFqU2VyYnRRUk9TcWRaLTJEWWNJdlh0VncwR013?oc=5",
-            "published": "Mon, 03 Aug 2026 07:00:00 GMT",
-            "text": "Sheffield United transfer update on Kalvin Phillips and Harry Souttar shared by reporter The72",
+            "title": "“Real hope”: Rotherham United vs West Brom Carabao Cup predictions - The72",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOU1dFdDNteEt6bHhDZXg3MC1WQlUtd0ROWmQ0X1dRYkFyeTMwWG1IdXAyN09JaHNkOE81bGx5cXFWZUZuMEhFeUIzMnVyN2tVTU9nTUVPNkFvSl9uRG1xRFVSOGdqS3B2ZjRWTWkwLXJscTFJOF9uRmo5N2RscGl2RHJhQ3JKLXhLdnc?oc=5",
+            "published": "Thu, 06 Aug 2026 07:00:00 GMT",
+            "text": "“Real hope”: Rotherham United vs West Brom Carabao Cup predictions The72",
             "language": "en",
             "sentiment": 0.0
           },
           {
             "source": "Google News RSS",
-            "title": "FA Cup third-round draw recap - Man Utd play Brighton, Spurs host Villa, Macclesfield v Palace - TNT Sports",
-            "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWmdDdmY5bU92S0tnUmNKaGxjM2xZdF9MLTZNbXFXZXc0V3haQU44Nms2NkZSUnNvenN6c0psUThYa2RMbWNMRDViNVlTZ2dTdWFLRWItUkloVjl6RU43OXVQOC13U24wei1EaW5JLUtEWEpUYXEwbXp2dmZQT0pXVkgzVWZ5bkhJMWd2aW9XWGRfOTFjQnduV0VPMHMwX0RiUHk2aHdfQ1pkbEx6NnBGd2JWM1ZZdURMczFqZUVUbDRzNEZIYnNBcFEzQUpyNklhU0hFcE5oZGtPb2dVOTljR2t2NGwtd0JaR2EyYjg2RTlldmZM?oc=5",
-            "published": "Thu, 11 Dec 2025 08:00:00 GMT",
-            "text": "FA Cup third-round draw recap - Man Utd play Brighton, Spurs host Villa, Macclesfield v Palace TNT Sports",
+            "title": "Sheffield United vs West Ham betting tips, predictions, team news and odds - talkSPORT",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNT1pNaW01Q1hFWWZSeVdsQVpLSnhvc0xnUWN1c2NqOGl6ZnQ5cmhRX19FZWNnbzdWQXlkVjZFeVc5TEY0cWU0YVdwU0FZQ0E2MFVnaUFHYkFkRHdpNXhveHpTa3VZNjdDNXZxMmR2eU5nR2ZpSlI2Ri1DRFllWXNzeHZhdDVfNGRZN3pHN1Y4YXhtSXh4N2xz?oc=5",
+            "published": "Fri, 04 Dec 2026 14:00:00 GMT",
+            "text": "Sheffield United vs West Ham betting tips, predictions, team news and odds talkSPORT",
             "language": "en",
             "sentiment": 0.0
           },
           {
             "source": "Google News RSS",
-            "title": "How could West Ham line up for Scott Parker's first game in charge against Cardiff City? - The72",
-            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSGlnYS1nUU5KbVBzbnY0VFVieE9jeHpGajVaRFBma3c1QVVFNklMWTN4bmNDX2FJVEFDZlRTcnVKVTlxMUZ6VE1NaEFyTVhmVmk1TEZhVnZ6N3NCTU1CdXVnVGs1eFFvY3VmdkJqaWppVjVwMnJGbjdVQWNsNDgtMUdNVzY?oc=5",
-            "published": "Wed, 04 Nov 2026 08:00:00 GMT",
-            "text": "How could West Ham line up for Scott Parker's first game in charge against Cardiff City? The72",
+            "title": "SUFC News: United predicted XI v West Ham ft Blades blow, Kalvin Phillips boost - The Star",
+            "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQWV9tNUtheDhVZlFINjZtb3hKakhCd2Vod0FyeFNRTmFjZEZNdkxBMTdYcU9DaENESF9QMXFBaVZTQXdEcUpRNVc4WVNQNEdzc3BnYXFZMHA0MHh1U0lfaGNpVmc0a1VDdkdueWM0TGt0Rm9BUXl3RVFmc19UOE9oNl82Y05BazdndGdIcTBVRm1vNE5GM0RDclRkWmdxUGJ2enUwQmlqeHBXckRRWFpkSm9wVGhwLXB4b1RZbVYxcldINTUxYWVpT05fYXppX2EtZXM1NHNPQ0o0RkhINkxtRnU5bFlKaXpmcnV4NkZDbXpYdWthakdPSA?oc=5",
+            "published": "Thu, 03 Dec 2026 18:00:00 GMT",
+            "text": "SUFC News: United predicted XI v West Ham ft Blades blow, Kalvin Phillips boost The Star",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "West Ham Lineup vs Sheffield United Confirmed - Inside Futbol",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZlhOd1d1LVBNQmFRd2paamhNSE56NlVZTFUyQXZZWGZEUk9SMG95c3VtSzB0X1VEMGVyMjhFSnBFNldFVEw2WTEwTkYzWktDajNZOVhOVWFJaUlaV0RQRHlaN05BVldHMk9oS0w4ekJ5X3d6SllXSllqb2hLbFdCa2EyZHdNenRaenF6cGpya2VlbjRmMHBpVVRSd3A4NkdGU1pIYWJydF9CMHVEVXVN?oc=5",
+            "published": "Fri, 04 Dec 2026 18:47:00 GMT",
+            "text": "West Ham Lineup vs Sheffield United Confirmed Inside Futbol",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Sheffield United v West Ham United team news & predicted lineups - Sports & Betting News - bet365",
+            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMGxGcVBKSFRKdUx4WlFVLTVFbTJjU2RxSnFwOUMwYWVQVXFqbnhZakRSYlptUE1MWjVxNExIbWJYU18zNlBKMFZRTm12UER6dF9HOGYwYk9hQjNaT3hfRjcydWJrV3ZKc0pMZE5pTksyX00tdlRYQ2xWa2xGS09aWXBSNHQ4S2lzUXpxZ0pMU2VrVXFDUXNJVnVrUjNud19KUHlFclBueUtVeDlfMEMzaGZYWGJGVXlSU2N2QTBtQXI4dw?oc=5",
+            "published": "Fri, 04 Dec 2026 09:56:14 GMT",
+            "text": "Sheffield United v West Ham United team news & predicted lineups Sports & Betting News - bet365",
             "language": "en",
             "sentiment": 0.0
           },
@@ -628,12 +655,39 @@
           },
           {
             "source": "Google News RSS",
+            "title": "How could West Ham line up for Scott Parker's first game in charge against Cardiff City? - The72",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSGlnYS1nUU5KbVBzbnY0VFVieE9jeHpGajVaRFBma3c1QVVFNklMWTN4bmNDX2FJVEFDZlRTcnVKVTlxMUZ6VE1NaEFyTVhmVmk1TEZhVnZ6N3NCTU1CdXVnVGs1eFFvY3VmdkJqaWppVjVwMnJGbjdVQWNsNDgtMUdNVzY?oc=5",
+            "published": "Wed, 04 Nov 2026 08:00:00 GMT",
+            "text": "How could West Ham line up for Scott Parker's first game in charge against Cardiff City? The72",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
             "title": "‘We are concerned’: Aribim Pepple among triple Plymouth Argyle injury worries ahead of Sheffield Wednesday tie - The72",
             "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQ21HZFZwV0NUQWw1QXRNVDR3SjRYaW1IWU1oeVloUXd1Y2F2UXd2RHV0ZFZpbWs1dnBqeXdiR0pTR3FPdUl5eTY0U0NNYVNBQ3p2THNXYzg0TXRfczdZaHMxWHRfYVZ5MTVVWTZEMWc2bE1KUHBGd04tcExmdmdlc1cxbXpwaTBNMmZv?oc=5",
             "published": "Wed, 11 Nov 2026 08:00:00 GMT",
             "text": "‘We are concerned’: Aribim Pepple among triple Plymouth Argyle injury worries ahead of Sheffield Wednesday tie The72",
             "language": "en",
             "sentiment": -1.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "“Sobering start”: West Ham vs Portsmouth Carabao Cup predictions - The72",
+            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONm5iWkM0U0t1ZVNwT190TEFfWGNsRkhRLVQxWnhuZXN6bVN0TGdHbEg3SHJ5MUhpcUMzZ2tpMUxEMDBDSTBiek9rVWdBR3VNbWUwOXJUdlBNQzRwRGd2RTJqa2JXLTZmUzFsZkJUa0QyWF9heUJYOGVXUzZBdVo3dg?oc=5",
+            "published": "Thu, 06 Aug 2026 07:00:00 GMT",
+            "text": "“Sobering start”: West Ham vs Portsmouth Carabao Cup predictions The72",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "QPR team news and predicted XI to face Millwall amid new Madsen update - The72",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBsX21EZzBfY1hwTHNqTGpkcFBHck02dVhPWDZxNkpNd29uMXlZemVDM0pXNmpPTVdiQWY4WG9rQVJZajFOWVQ2TGF6TEdPUnBfX1dyWF9nV20xTmdEajNjNGtmamROcGlnaGFwVTEtWTBwdkdPY3dQQnh2X3lyUGM?oc=5",
+            "published": "Fri, 07 Aug 2026 07:00:00 GMT",
+            "text": "QPR team news and predicted XI to face Millwall amid new Madsen update The72",
+            "language": "en",
+            "sentiment": 0.0
           },
           {
             "source": "Google News RSS",
@@ -668,6 +722,15 @@
             "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmWGZtb2RjM0RHaEkyRVFQQWRSRHBBcXFGWmw0OTFodkdBbUpUMU4wQXFqU2hJM016VHdqR1hxQkdPMHB3Vm9CZlFDcDd5WnpaLW9HeG5hWmNzcXRXZlg3MQ?oc=5",
             "published": "Tue, 08 Dec 2020 13:18:58 GMT",
             "text": "Norwich City FC (İngiltere) - Sonuçlar, İstatistikler, Kadro, Fikstürler FootyStats",
+            "language": "tr",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Millwall FC (İngiltere) - Sonuçlar, İstatistikler, Kadro, Fikstürler - FootyStats",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JaVlYZlVoTFFOWmdQV3hQb2xld0VIa0RRU1hFaFl5VkFhUlprTFI0dEFNdGJKbkhaSmdWaEJwTko1STNQdlkxRjJ4TEc0MWxxSE53UzZZWExpOEk?oc=5",
+            "published": "Sat, 05 Dec 2020 22:19:59 GMT",
+            "text": "Millwall FC (İngiltere) - Sonuçlar, İstatistikler, Kadro, Fikstürler FootyStats",
             "language": "tr",
             "sentiment": 0.0
           },
