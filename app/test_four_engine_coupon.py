@@ -1,4 +1,6 @@
 import unittest
+from datetime import datetime, timedelta, timezone
+from app.run_four_engine_coupon import footystats_snapshot_freshness
 from app.four_engine_fusion import fuse_market
 from app.coupon_engine_v5 import build_candidates,build_coupon
 
@@ -11,6 +13,14 @@ class FourEngineTests(unittest.TestCase):
         self.dc={"home_win":.68,"draw":.20,"away_win":.12,"btts_yes":.63,"btts_no":.37,"over_2_5":.66,"under_2_5":.34}
         self.fs={"btts_rate":.67,"over_05_rate":.92,"over_15_rate":.78,"over_25_rate":.68,"over_35_rate":.42,
                  "corners_avg":10.2,"home_xg":1.8,"away_xg":1.1}
+
+    def test_footystats_snapshot_must_be_fresh(self):
+        now=datetime.now(timezone.utc)
+        fresh=[{"snapshot_collected_at_utc":(now-timedelta(minutes=30)).isoformat()}]
+        stale=[{"snapshot_collected_at_utc":(now-timedelta(hours=7)).isoformat()}]
+        self.assertEqual(footystats_snapshot_freshness(fresh,now)["status"],"FRESH")
+        self.assertEqual(footystats_snapshot_freshness(stale,now)["status"],"STALE")
+        self.assertEqual(footystats_snapshot_freshness([],now)["status"],"MISSING")
 
     def test_fusion_probability_is_bounded(self):
         out=fuse_market("home_win",footystats=self.fs,home_form=self.hf,away_form=self.af,dixon_coles=self.dc)
