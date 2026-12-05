@@ -31,7 +31,8 @@ def _passes_model_gate(fused):
     engines=int(fused.get("engine_count",0))
     agreement=int(fused.get("agreement",0))
     return (p>=MIN_PROBABILITY and quality>=MIN_DATA_QUALITY
-            and engines>=3 and agreement>=max(2,engines-1))
+            and engines==4 and bool(fused.get("all_engines_available"))
+            and agreement>=3)
 
 def build_candidates(fixtures:list[dict[str,Any]],*,max_candidates=20)->list[dict[str,Any]]:
     candidates=[]
@@ -51,7 +52,7 @@ def build_candidates(fixtures:list[dict[str,Any]],*,max_candidates=20)->list[dic
             if quality<MIN_DATA_QUALITY: continue
             engines=int(fused.get("engine_count",0))
             agreement=int(fused.get("agreement",0))
-            if engines<3 or agreement<max(2,engines-1): continue
+            if engines != 4 or not fused.get("all_engines_available") or agreement < 3: continue
             fixture_id=f.get("fixture_id") or f"{f.get('home')}|{f.get('away')}|{f.get('fixture_date')}"
             candidates.append({
                 "fixture_id":fixture_id,"home":f.get("home"),"away":f.get("away"),
