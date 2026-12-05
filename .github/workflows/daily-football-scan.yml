@@ -91,7 +91,7 @@ jobs:
             mkdir -p reports
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add reports/latest_auto_analysis.json
+            git add reports/latest_auto_analysis.json reports/latest_four_engine_coupon.json reports/latest_four_engine_coupon.md
             if ! git diff --cached --quiet; then
               git commit -m "Update latest automated analysis [skip ci]"
               git push
@@ -104,5 +104,8 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: daily-football-analysis
-          path: reports/latest_auto_analysis.json
+          path: |
+            reports/latest_auto_analysis.json
+            reports/latest_four_engine_coupon.json
+            reports/latest_four_engine_coupon.md
           if-no-files-found: ignore
