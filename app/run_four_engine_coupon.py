@@ -47,7 +47,9 @@ def run(snapshot_path="data/footystats_snapshot.json"):
         if min(hf.get("matches",0),af.get("matches",0))<5: continue
         fs=find_fs_row(fs_rows,fixture["home"],fixture["away"])
         odds_record=fixture_odds_record(fixture["home"],fixture["away"],day)
-        odds=dict(odds_record.get("odds") or {})
+        # Only the timestamped public Nesine bulletin is eligible for value math.
+        # football-data CSV prices remain visible in the audit but are historical/reference data.
+        odds=dict(odds_record.get("odds") or {}) if odds_record.get("source") == "Nesine public bulletin" else {}
         dc=dixon_coles_predict(matches,fixture["home"],fixture["away"],day)
         # IMPORTANT: odds are optional. The model must still analyze a fixture
         # when no bookmaker/FootyStats price is available.
@@ -99,6 +101,7 @@ def run(snapshot_path="data/footystats_snapshot.json"):
                             "matches_with_all_four_engines":full_engine_markets,
                             "market_votes_are_individually_recorded":True},
             "odds_audit":{"matches_with_odds":sum(1 for x in enriched if x.get("odds")),
+                          "matches_with_historical_reference_odds":sum(1 for x in enriched if x.get("odds_record",{}).get("source") == "football-data.co.uk CSV"),
                           "sources":sorted({x["odds_record"].get("source") for x in enriched if x.get("odds_record",{}).get("source")}),
                           "records":[{"match":f"{x['home']} - {x['away']}",**x.get("odds_record",{})} for x in enriched]},
             "xg_xga_audit":{"footystats_xg_pairs":sum(1 for x in enriched if x.get("footystats",{}).get("home_xg") is not None and x.get("footystats",{}).get("away_xg") is not None)},
