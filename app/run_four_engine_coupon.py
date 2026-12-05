@@ -1,7 +1,7 @@
 """Four-engine FootyStats coupon runner. Analysis only; never places bets."""
 from __future__ import annotations
 import argparse,json
-from datetime import datetime
+from datetime import datetime, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 import app.auto_match_selector as selector
@@ -23,6 +23,23 @@ def load_footystats_snapshot(path):
     try:return parse_snapshot(path)
     except Exception:return []
 
+def footystats_snapshot_freshness(rows, now, max_age_hours=6):
+    if not rows:
+        return {"status":"MISSING","collected_at_utc":None,"age_minutes":None}
+    stamp=rows[0].get("snapshot_collected_at_utc")
+    if not stamp:
+        return {"status":"TIMESTAMP_MISSING","collected_at_utc":None,"age_minutes":None}
+    try:
+        collected=datetime.fromisoformat(str(stamp).replace("Z","+00:00"))
+        if collected.tzinfo is None:
+            collected=collected.replace(tzinfo=timezone.utc)
+        age_seconds=(now.astimezone(timezone.utc)-collected.astimezone(timezone.utc)).total_seconds()
+    except (TypeError,ValueError):
+        return {"status":"INVALID_TIMESTAMP","collected_at_utc":str(stamp),"age_minutes":None}
+    if age_seconds < -300 or age_seconds > max_age_hours*3600:
+        return {"status":"STALE","collected_at_utc":str(stamp),"age_minutes":round(age_seconds/60,1)}
+    return {"status":"FRESH","collected_at_utc":str(stamp),"age_minutes":round(max(0,age_seconds)/60,1)}
+
 def find_fs_row(rows,home,away):
     h,a=norm(home),norm(away)
     for row in rows:
@@ -38,7 +55,10 @@ def merge_odds(base,fs):
 
 def run(snapshot_path="data/footystats_snapshot.json"):
     now=datetime.now(LOCAL_TZ); fixtures=selector.discover_fixtures(now)
-    fs_rows=load_footystats_snapshot(snapshot_path); matches=selector._OPEN_MATCHES
+    fs_rows_raw=load_footystats_snapshot(snapshot_path)
+    fs_freshness=footystats_snapshot_freshness(fs_rows_raw,now)
+    fs_rows=fs_rows_raw if fs_freshness["status"]=="FRESH" else []
+    matches=selector._OPEN_MATCHES
     enriched=[]
     from app.dixon_coles_model import predict as dixon_coles_predict
     for fixture in fixtures:
@@ -94,8 +114,9 @@ def run(snapshot_path="data/footystats_snapshot.json"):
             "snapshot":snapshot_path,"fixtures_scanned":len(fixtures),
             "fixtures_enriched":len(enriched),
             "matches_with_odds":sum(1 for x in enriched if x.get("odds")),
-            "footystats_source":{"status":"AVAILABLE" if any(x.get("footystats_matched") for x in enriched) else ("ROWS_WITHOUT_FIXTURE_MATCH" if fs_rows else "MISSING"),
-                                 "snapshot_exists":fs_path.exists(),"rows":len(fs_rows),
+            "footystats_source":{"status":"AVAILABLE" if any(x.get("footystats_matched") for x in enriched) else (("ROWS_WITHOUT_FIXTURE_MATCH" if fs_rows else fs_freshness["status"])),
+                                 "snapshot_exists":fs_path.exists(),"rows":len(fs_rows_raw),
+                                 "freshness":fs_freshness,
                                  "matched_fixtures":sum(1 for x in enriched if x.get("footystats_matched"))},
             "engine_audit":{"required":["FOOTYSTATS","ENSEMBLE_FORM","POISSON_ELO_DIXON_COLES","FOOTBALL_STATS"],
                             "matches_with_all_four_engines":full_engine_markets,
