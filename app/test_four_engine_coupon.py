@@ -15,7 +15,8 @@ class FourEngineTests(unittest.TestCase):
     def test_fusion_probability_is_bounded(self):
         out=fuse_market("home_win",footystats=self.fs,home_form=self.hf,away_form=self.af,dixon_coles=self.dc)
         self.assertGreaterEqual(out["probability"],.01); self.assertLessEqual(out["probability"],.99)
-        self.assertGreaterEqual(out["engine_count"],3)
+        self.assertEqual(out["engine_count"],4)
+        self.assertTrue(out["all_engines_available"])
 
     def test_goal_and_corner_markets(self):
         for market in ("over_1_5","over_2_5","over_95_corners"):
@@ -23,6 +24,14 @@ class FourEngineTests(unittest.TestCase):
             self.assertGreater(out["engine_count"],0)
             self.assertGreaterEqual(out["probability"],.01)
             self.assertLessEqual(out["probability"],.99)
+
+    def test_corner_votes_require_real_corner_samples(self):
+        out=fuse_market("over_85_corners",footystats=self.fs,home_form=self.hf,away_form=self.af,dixon_coles=self.dc)
+        self.assertFalse(out["all_engines_available"])
+        self.assertEqual(out["engine_count"],1)
+        unavailable = {v["engine"]: v for v in out["votes"] if not v["available"]}
+        self.assertIn("ENSEMBLE_FORM", unavailable)
+        self.assertIn("FOOTBALL_STATS", unavailable)
 
     def test_missing_footystats_data_is_not_falsely_counted(self):
         out=fuse_market("home_win",footystats={},home_form=self.hf,away_form=self.af,dixon_coles=self.dc)
