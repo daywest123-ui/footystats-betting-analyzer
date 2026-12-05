@@ -87,11 +87,12 @@ def run(snapshot_path="data/footystats_snapshot.json"):
         if any(v.get("all_engines_available") for v in item.get("fusion",{}).values())
     )
     report={"generated_at":now.isoformat(),"engine":"FOUR_ENGINE_COUPON_V4_STRICT",
-            "run_status":"OK" if fs_rows else "DEGRADED_DATA_SOURCE",
+            "run_status":"OK" if any(x.get("footystats_matched") for x in enriched) and full_engine_markets else "DEGRADED_DATA_SOURCE",
             "decision_status":"VALUE_CANDIDATES" if coupon.get("legs") else "NO_BET",
             "snapshot":snapshot_path,"fixtures_scanned":len(fixtures),
             "fixtures_enriched":len(enriched),
-            "footystats_source":{"status":"AVAILABLE" if fs_rows else "MISSING",
+            "matches_with_odds":sum(1 for x in enriched if x.get("odds")),
+            "footystats_source":{"status":"AVAILABLE" if any(x.get("footystats_matched") for x in enriched) else ("ROWS_WITHOUT_FIXTURE_MATCH" if fs_rows else "MISSING"),
                                  "snapshot_exists":fs_path.exists(),"rows":len(fs_rows),
                                  "matched_fixtures":sum(1 for x in enriched if x.get("footystats_matched"))},
             "engine_audit":{"required":["FOOTYSTATS","ENSEMBLE_FORM","POISSON_ELO_DIXON_COLES","FOOTBALL_STATS"],
@@ -101,6 +102,7 @@ def run(snapshot_path="data/footystats_snapshot.json"):
                           "sources":sorted({x["odds_record"].get("source") for x in enriched if x.get("odds_record",{}).get("source")}),
                           "records":[{"match":f"{x['home']} - {x['away']}",**x.get("odds_record",{})} for x in enriched]},
             "xg_xga_audit":{"footystats_xg_pairs":sum(1 for x in enriched if x.get("footystats",{}).get("home_xg") is not None and x.get("footystats",{}).get("away_xg") is not None)},
+            "xga_status":"NOT_AVAILABLE_IN_CURRENT_FOOTYSTATS_SNAPSHOT",
             "h2h_status":"NOT_INDEPENDENTLY_FETCHED",
             "candidate_count":len(candidates),
             "model_only_candidate_count":len(model_candidates),
