@@ -37,6 +37,8 @@ jobs:
         run: python -m app.nesine_browser_odds
       - name: Run automatic fixture scan
         run: python -m app.auto_match_selector
+      - name: Run strict four-engine FootyStats analysis
+        run: python -m app.run_four_engine_coupon
       - name: Cross-check free prediction sites
         run: python -m app.multi_source_consensus
       - name: Sync analysis to Coda
@@ -47,6 +49,9 @@ jobs:
         run: |
           echo "## ⚽ Ultimate Betting Analyzer — Son Tarama" >> "$GITHUB_STEP_SUMMARY"
           echo "" >> "$GITHUB_STEP_SUMMARY"
+          if [ -f reports/latest_four_engine_coupon.md ]; then
+            cat reports/latest_four_engine_coupon.md >> "$GITHUB_STEP_SUMMARY"
+          fi
           if [ -f reports/latest_auto_analysis.json ]; then
             python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
           import json
