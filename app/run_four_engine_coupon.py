@@ -5,7 +5,7 @@ from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 import app.auto_match_selector as selector
-from app.football_data_client import fixture_odds
+from app.football_data_client import fixture_odds_record
 from app.footystats_parser import parse_snapshot
 from app.four_engine_fusion import fuse_market
 from app.coupon_engine_v5 import build_candidates,build_coupon,build_model_candidates,build_model_coupon,MARKETS
@@ -46,13 +46,16 @@ def run(snapshot_path="data/footystats_snapshot.json"):
         hf=selector._recent_form(fixture["home"],day); af=selector._recent_form(fixture["away"],day)
         if min(hf.get("matches",0),af.get("matches",0))<5: continue
         fs=find_fs_row(fs_rows,fixture["home"],fixture["away"])
-        odds=merge_odds(fixture_odds(fixture["home"],fixture["away"],day),fs)
+        odds_record=fixture_odds_record(fixture["home"],fixture["away"],day)
+        odds=dict(odds_record.get("odds") or {})
         dc=dixon_coles_predict(matches,fixture["home"],fixture["away"],day)
         # IMPORTANT: odds are optional. The model must still analyze a fixture
         # when no bookmaker/FootyStats price is available.
         fusion={m:fuse_market(m,footystats=fs,home_form=hf,away_form=af,dixon_coles=dc)
                 for m in MARKETS}
-        enriched.append({**fixture,"odds":odds,"footystats":fs,"fusion":fusion})
+        enriched.append({**fixture,"odds":odds,"odds_record":odds_record,
+                         "footystats":fs,"footystats_matched":bool(fs),"home_form":hf,
+                         "away_form":af,"dixon_coles":dc,"fusion":fusion})
 
     for item in enriched:
         try:
@@ -78,15 +81,37 @@ def run(snapshot_path="data/footystats_snapshot.json"):
                 "fixture_date":item["fixture_date"],**opp})
     special.sort(key=lambda x:x.get("model_probability",0),reverse=True)
 
-    report={"generated_at":now.isoformat(),"engine":"FOUR_ENGINE_COUPON_V3",
+    fs_path=Path(snapshot_path)
+    full_engine_markets=sum(
+        1 for item in enriched
+        if any(v.get("all_engines_available") for v in item.get("fusion",{}).values())
+    )
+    report={"generated_at":now.isoformat(),"engine":"FOUR_ENGINE_COUPON_V4_STRICT",
+            "run_status":"OK" if fs_rows else "DEGRADED_DATA_SOURCE",
+            "decision_status":"VALUE_CANDIDATES" if coupon.get("legs") else "NO_BET",
             "snapshot":snapshot_path,"fixtures_scanned":len(fixtures),
             "fixtures_enriched":len(enriched),
-            "matches_with_odds":sum(1 for x in enriched if x.get("odds")),
+            "footystats_source":{"status":"AVAILABLE" if fs_rows else "MISSING",
+                                 "snapshot_exists":fs_path.exists(),"rows":len(fs_rows),
+                                 "matched_fixtures":sum(1 for x in enriched if x.get("footystats_matched"))},
+            "engine_audit":{"required":["FOOTYSTATS","ENSEMBLE_FORM","POISSON_ELO_DIXON_COLES","FOOTBALL_STATS"],
+                            "matches_with_all_four_engines":full_engine_markets,
+                            "market_votes_are_individually_recorded":True},
+            "odds_audit":{"matches_with_odds":sum(1 for x in enriched if x.get("odds")),
+                          "sources":sorted({x["odds_record"].get("source") for x in enriched if x.get("odds_record",{}).get("source")}),
+                          "records":[{"match":f"{x['home']} - {x['away']}",**x.get("odds_record",{})} for x in enriched]},
+            "xg_xga_audit":{"footystats_xg_pairs":sum(1 for x in enriched if x.get("footystats",{}).get("home_xg") is not None and x.get("footystats",{}).get("away_xg") is not None)},
+            "h2h_status":"NOT_INDEPENDENTLY_FETCHED",
             "candidate_count":len(candidates),
             "model_only_candidate_count":len(model_candidates),
             "candidate_markets":sorted({x["market"] for x in candidates}),
             "winning_coupon_memory":winning_coupon_memory_stats(),
             "model_only_markets":sorted({x["market"] for x in model_candidates}),
+            "matches":[{"home":x["home"],"away":x["away"],"league":x.get("league"),
+                        "fixture_date":x.get("fixture_date"),"form":{"home":x.get("home_form"),"away":x.get("away_form")},
+                        "footystats_matched":x.get("footystats_matched",False),
+                        "footystats_xg":{"home":x.get("footystats",{}).get("home_xg"),"away":x.get("footystats",{}).get("away_xg")},
+                        "odds_record":x.get("odds_record"),"markets":x.get("fusion",{})} for x in enriched],
             "coupon":coupon,"model_only_coupon":model_coupon,
             "open_source_special_opportunities":special[:20],
             "external_prediction_sources":{
@@ -97,6 +122,10 @@ def run(snapshot_path="data/footystats_snapshot.json"):
                 "Odds, when present, are used only for separate value/EV qualification.",
                 "Model-only candidates use probability, fair odds, data quality and multi-engine agreement.",
                 "No bookmaker price is invented; fair odds are 1/model_probability.",
+                "A FootyStats vote is unavailable unless a matching FootyStats snapshot row and market feature exist.",
+                "Coupon candidates require all four named engine votes and at least 3/4 agreement.",
+                "Odds provenance and retrieval time are stored per fixture; CSV quote timestamps are explicitly unknown.",
+                "H2H is not claimed unless independently fetched and recorded.",
                 "One selection per fixture with market-family diversification.",
                 "No leg is forced when model gates fail.",
                 "DataFC/Sofascore supplies a separate historical HT/FT opportunity layer; H2H is secondary evidence.",
@@ -110,7 +139,10 @@ def run(snapshot_path="data/footystats_snapshot.json"):
 
 def render_markdown(report):
     c=report["coupon"]; mc=report["model_only_coupon"]
-    lines=["# FOUR-ENGINE FOOTYSTATS COUPON V3",f"- Generated: {report['generated_at']}",
+    lines=["# FOUR-ENGINE FOOTYSTATS COUPON V4 STRICT",f"- Generated: {report['generated_at']}",
+           f"- Run status: {report.get('run_status')}",
+           f"- FootyStats: {report.get('footystats_source',{}).get('status')} ({report.get('footystats_source',{}).get('rows',0)} rows)",
+           f"- Markets with all four engine votes: {report.get('engine_audit',{}).get('matches_with_all_four_engines',0)}",
            f"- Fixtures scanned: {report['fixtures_scanned']}",
            f"- Enriched: {report['fixtures_enriched']}",
            f"- With odds: {report['matches_with_odds']}",
