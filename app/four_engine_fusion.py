@@ -142,6 +142,9 @@ def _ensemble_probability(market, hf, af):
         else:
             return _missing("ENSEMBLE_FORM", "This goal line is not present in the rolling-form schema")
     elif market.endswith("_corners"):
+        corner_samples = int(hf.get("corner_samples", 0)) + int(af.get("corner_samples", 0))
+        if corner_samples < 5:
+            return _missing("ENSEMBLE_FORM", "At least five observed team corner samples are required")
         vals = [hf.get("corners_over8_5_rate"), af.get("corners_over8_5_rate")]
         p = _mean(vals)
         if p is None:
@@ -183,6 +186,9 @@ def _football_stats_probability(market, hf, af):
         return EngineVote("FOOTBALL_STATS", probs[market], 0.15, True,
                           "football-data historical goals-for/against score matrix")
     if market.endswith("_corners"):
+        corner_samples = int(hf.get("corner_samples", 0)) + int(af.get("corner_samples", 0))
+        if corner_samples < 5:
+            return _missing("FOOTBALL_STATS", "At least five observed historical corner samples are required")
         vals = [hf.get("corners_over8_5_rate"), af.get("corners_over8_5_rate")]
         p = _mean(vals)
         if p is None:
