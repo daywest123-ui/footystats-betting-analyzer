@@ -13,7 +13,7 @@ Historical football bookmaker-odds research module integrated into FootyStats Be
 ## Run locally
 ```bash
 pip install -r requirements.txt
-python -m app.odds_hunter_x --download --start-year 2015
+python -m app.odds_hunter_x --download --start-year 2000
 ```
 
 To analyze already downloaded files without network access:
