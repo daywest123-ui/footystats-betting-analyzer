@@ -1,10 +1,6 @@
 name: ODDS HUNTER X Historical Research
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - "app/odds_hunter_x.py"
   workflow_dispatch:
     inputs:
       start_year:
