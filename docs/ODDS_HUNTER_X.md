@@ -37,3 +37,20 @@ The free primary archive contains reliable bookmaker odds mainly for 1X2 and O/U
 - Source attribution: football-data.co.uk.
 
 No automatic betting or wagering is performed.
+
+## Supplementary market imports
+
+To analyze historical prices for BTTS, HT/FT, corners, cards, correct score, double chance, team goals, Asian handicap or other markets, place CSV files in `data/odds_hunter/import/` using this exact normalized schema:
+
+```csv
+date,league,home_team,away_team,bookmaker,market,selection,odds,won,source
+2024-08-01,Example League,Home FC,Away FC,BookA,BTTS,Yes,1.85,1,licensed-or-public-source-name
+2024-08-01,Example League,Home FC,Away FC,BookA,HT/FT,1/X,18.0,0,licensed-or-public-source-name
+```
+
+- `date`: YYYY-MM-DD (or a recognized day/month date)
+- `odds`: actual decimal bookmaker price greater than 1.00
+- `won`: settled outcome, exactly 1 or 0
+- `source`: dataset/source attribution
+
+The importer validates prices and settled outcomes. It does not derive a price from a score, and it does not treat result-only datasets as odds datasets. Keep the source's license and attribution terms with every imported file.
