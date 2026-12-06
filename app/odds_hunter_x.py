@@ -626,6 +626,9 @@ def chronological_holdout(bets: list[dict[str, Any]], width: float = 0.10,
             "market": market, "selection": selection, "unique_matches": len(items),
             "profit_units": round(market_profit, 3),
             "roi_pct": round(100 * market_profit / len(items), 4),
+            "bootstrap_95pct_ci": _bootstrap_roi_by_date(
+                items, iterations=1000,
+                seed=20261206 + sum(ord(ch) for ch in (market + selection))),
         })
     decision = ("HOLDOUT_POSITIVE_REQUIRES_CONFIRMATION"
                 if n >= min_test and roi > 0 and ci["roi_ci95_low_pct"] is not None
