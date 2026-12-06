@@ -36,9 +36,11 @@ LEAGUES = {
 }
 BOOKMAKERS = {
     "B365": ("B365H", "B365D", "B365A", "B365>2.5", "B365<2.5"),
-    "BW": ("BWH", "BWD", "BWA", "BbMx>2.5", "BbMx<2.5"),
-    "IW": ("IWH", "IWD", "IWA", "BbAv>2.5", "BbAv<2.5"),
+    "BW": ("BWH", "BWD", "BWA", None, None),
+    "IW": ("IWH", "IWD", "IWA", None, None),
     "PS": ("PSH", "PSD", "PSA", "P>2.5", "P<2.5"),
+    "MAX": (None, None, None, "Max>2.5", "Max<2.5"),
+    "AVG": (None, None, None, "Avg>2.5", "Avg<2.5"),
     "WH": ("WHH", "WHD", "WHA", None, None),
     "VC": ("VCH", "VCD", "VCA", None, None),
 }
