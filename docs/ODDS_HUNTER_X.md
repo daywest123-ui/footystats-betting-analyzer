@@ -28,7 +28,7 @@ python -m app.odds_hunter_x
 - `reports/odds_hunter_x_buckets.csv`
 - `reports/odds_hunter_x_observations.csv`
 
-The JSON report includes `chronological_holdout`, with train/test date boundaries, train sample sizes, holdout hit rates, Wilson lower bounds and holdout ROI. Buckets are selected using training data only; holdout metrics are not used to select them. The aggregate holdout gate returns `NO_BET` whenever the combined out-of-sample ROI is non-positive, even if isolated odds buckets show positive results.
+The JSON report includes `chronological_holdout`, with train/test date boundaries, train sample sizes, holdout hit rates, Wilson lower bounds and holdout ROI. Buckets are selected using training data only; holdout metrics are not used to select them. The aggregate holdout gate returns `NO_BET` whenever the combined out-of-sample ROI is non-positive, even if isolated odds buckets show positive results. `MAX` and `AVG` market aggregates are reported separately and excluded from executable bookmaker signals and holdout decisions.
 
 ## Data coverage and honesty
 The free primary archive contains reliable bookmaker odds mainly for 1X2 and O/U 2.5, with coverage varying by season and bookmaker. This module does NOT fabricate BTTS, HT/FT, corners, cards, correct-score or Asian-handicap prices. Those markets can be added through a second normalized odds file once a lawful/free source supplies both the price and settled outcome. Match results alone are not enough to backtest a betting market's ROI.
