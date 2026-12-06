@@ -55,6 +55,15 @@ def _num(value: Any) -> float | None:
         return None
 
 
+def _score(value: Any) -> float | None:
+    """Parse a non-negative match statistic; odds minimums do not apply to scores."""
+    try:
+        x = float(str(value).strip().replace(",", "."))
+        return x if math.isfinite(x) and x >= 0 else None
+    except (TypeError, ValueError):
+        return None
+
+
 def _date(value: str) -> str:
     for fmt in ("%d/%m/%Y", "%d/%m/%y", "%Y-%m-%d"):
         try:
@@ -82,7 +91,7 @@ def row_to_bets(row: dict[str, Any], league: str, season: str) -> list[dict[str,
     """Create one observation per bookmaker/market/selection with a real price."""
     date = _date(str(row.get("Date", "")))
     home, away = str(row.get("HomeTeam", "")).strip(), str(row.get("AwayTeam", "")).strip()
-    hg, ag = _num(row.get("FTHG")), _num(row.get("FTAG"))
+    hg, ag = _score(row.get("FTHG")), _score(row.get("FTAG"))
     if not date or not home or not away or hg is None or ag is None:
         return []
     hg, ag = int(hg), int(ag)
