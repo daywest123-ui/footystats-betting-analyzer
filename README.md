@@ -99,3 +99,22 @@ The GitHub Actions scanner runs on a six-hour schedule, can be started manually,
 Changes to the HT/FT engine include regression tests in app/test_htft_matrix.py.
 
 The CI pipeline must pass unit tests before downstream analysis stages are trusted.
+
+## ODDS HUNTER X — historical bookmaker odds research
+
+A dedicated research module has been added to the existing project.
+
+- Downloads free historical match/odds CSVs from football-data.co.uk (default seasons 2000 onward, 19 supported divisions).
+- Evaluates 1X2 and Over/Under 2.5 prices where actual bookmaker quotes exist.
+- Separates bookmaker quotes from market maximum/average aggregates.
+- Compares the best and worst quoted price for the same match/market/selection.
+- Measures odds-band sample size, hit rate, Wilson 95% lower bound and flat-stake ROI.
+- Imports other historical markets (BTTS, HT/FT, corners, cards, correct score, double chance, team goals and handicaps) from the normalized CSV schema described in docs/ODDS_HUNTER_X.md.
+- Never invents missing prices or treats result-only data as a historical odds record.
+
+Run locally:
+```bash
+python -m app.odds_hunter_x --download --start-year 2000
+```
+
+The GitHub Actions workflow `ODDS HUNTER X Historical Research` runs monthly and can also be started manually from the Actions tab. Unit tests run automatically when the module changes.
