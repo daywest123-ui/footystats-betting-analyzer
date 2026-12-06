@@ -183,7 +183,7 @@ def download_archive(start_year: int = 2000, end_year: int | None = None,
         if path.exists() and path.stat().st_size > 100:
             return ("cached", f"{league}_{season}")
         url = BASE_URL.format(season=season, league=league)
-        headers = {"User-Agent": "ODDS-HUNTER-X/1.1 (historical research; football-data.co.uk attribution)"}
+        headers = {"User-Agent": "ODDS-HUNTER-X/1.3 (historical research; football-data.co.uk attribution)"}
         for attempt in range(2):
             try:
                 response = requests.get(url, headers=headers, timeout=(5, 18))
@@ -632,7 +632,7 @@ def chronological_holdout(bets: list[dict[str, Any]], width: float = 0.10,
                 and ci["roi_ci95_low_pct"] > 0 else "NO_BET")
     return {
         "status": "ok", "split_method": "chronological by match date",
-        "portfolio_rule": "one bet per fixture; training-positive bookmaker/market/selection/odds buckets only; choose signal by training ROI and best eligible quote",
+        "portfolio_rule": "one bet per fixture; training-positive bookmaker/market/selection/odds buckets only; choose signal by training ROI and best eligible listed quote; archived early snapshot is not a guaranteed fill",
         "excluded_non_executable_price_sources": ["MAX", "AVG"],
         "train_fraction": train_fraction, "train_matches_dates": len(train_dates),
         "test_matches_dates": len(test_dates), "train_start": min(train_dates),
@@ -671,7 +671,7 @@ def summarize(bets: list[dict[str, Any]], coverage: dict[str, int],
     holdout = chronological_holdout(bets, width, min_samples, max(30, min_samples // 2))
     portfolio_picks = holdout.pop("portfolio_picks", [])
     return {
-        "system": "ODDS HUNTER X", "version": "1.3.0",
+        "system": "ODDS HUNTER X", "version": "1.3.1",
         "source": "football-data.co.uk (free historical CSV archive; attribution required)",
         "generated_at_utc": datetime.utcnow().isoformat(timespec="seconds") + "Z",
         "matches_with_odds": len({(x["date"], x["home_team"], x["away_team"], x["league"]) for x in bets}),
@@ -681,11 +681,11 @@ def summarize(bets: list[dict[str, Any]], coverage: dict[str, int],
         "markets_available_in_all_loaded_data": sorted({x["market"] for x in bets}),
         "markets_not_claimed_as_available": [m for m in OPTIONAL_MARKETS if m.casefold() not in {x.casefold() for x in {b["market"] for b in bets}}],
         "methodology": {
-            "stake": "flat 1 unit per observation",
+            "stake": "flat 1 unit per unique fixture in the holdout portfolio; exploratory buckets are descriptive observations",
             "odds_bucket_width": width, "minimum_sample_per_bookmaker": min_samples,
             "confidence_interval": "Wilson 95% lower bound; each bookmaker bucket counts a fixture once",
-            "roi": "sum(net return) / total stake; excludes account-specific promotions and taxes",
-            "limitations": "No bucket is a guarantee. Historical ROI is not a future forecast. Primary archive coverage varies by league, season and bookmaker.",
+            "roi": "sum(net return) / total stake; holdout portfolio counts one bet per fixture; excludes account-specific promotions, taxes, price movement and execution failures",
+            "limitations": "Unsuffixed odds are archived pre-closing snapshots, not guaranteed executable fills. Closing odds are available only in later seasons/selected books. No bucket is a guarantee; historical ROI is not a future forecast.",
         },
         "price_comparison_count": len(price_comparisons),
         "best_price_comparisons": price_comparisons[:100],
@@ -703,11 +703,12 @@ def summarize(bets: list[dict[str, Any]], coverage: dict[str, int],
 def write_reports(report: dict[str, Any], bets: list[dict[str, Any]]) -> None:
     REPORT_DIR.mkdir(parents=True, exist_ok=True)
     (REPORT_DIR / "odds_hunter_x.json").write_text(json.dumps({k: v for k, v in report.items() if k != "portfolio_picks"}, ensure_ascii=False, indent=2), encoding="utf-8")
-    if report.get("portfolio_picks"):
-        with (REPORT_DIR / "odds_hunter_x_portfolio.csv").open("w", encoding="utf-8-sig", newline="") as f:
-            writer = csv.DictWriter(f, fieldnames=list(report["portfolio_picks"][0]))
-            writer.writeheader()
-            writer.writerows(report["portfolio_picks"])
+    portfolio_fields = ["date", "league", "home_team", "away_team", "market", "selection",
+                        "bookmaker", "odds", "won", "train_roi_pct", "profit_units"]
+    with (REPORT_DIR / "odds_hunter_x_portfolio.csv").open("w", encoding="utf-8-sig", newline="") as f:
+        writer = csv.DictWriter(f, fieldnames=portfolio_fields)
+        writer.writeheader()
+        writer.writerows(report.get("portfolio_picks", []))
     if report["all_buckets"]:
         with (REPORT_DIR / "odds_hunter_x_buckets.csv").open("w", encoding="utf-8-sig", newline="") as f:
             writer = csv.DictWriter(f, fieldnames=list(report["all_buckets"][0]))
