@@ -69,7 +69,7 @@ def _score(value: Any) -> float | None:
 
 
 def _date(value: str) -> str:
-    for fmt in ("%d/%m/%Y", "%d/%m/%y", "%Y-%m-%d"):
+    for fmt in ("%d/%m/%Y", "%d/%m/%y", "%Y-%m-%d", "%d-%m-%Y %H:%M", "%d-%m-%y %H:%M", "%d-%m-%Y", "%d-%m-%y"):
         try:
             return datetime.strptime(value.strip(), fmt).date().isoformat()
         except (ValueError, AttributeError):
@@ -230,13 +230,73 @@ def load_normalized_import(path: Path) -> list[dict[str, Any]]:
     return output
 
 
+def load_footiqo_import(path: Path) -> list[dict[str, Any]]:
+    """Convert a manually exported Footiqo league CSV into real priced bets.
+
+    Footiqo's public league pages expose 1xBet closing odds for 1X2,
+    goal totals 0.5-4.5 and BTTS. No prices are generated when a column is absent.
+    """
+    output: list[dict[str, Any]] = []
+    try:
+        with path.open("r", encoding="utf-8-sig", newline="") as handle:
+            reader = csv.DictReader(handle)
+            fields = set(reader.fieldnames or [])
+            required = {"matchDate", "homeTeam", "awayTeam", "FTHG", "FTAG", "H", "D", "A"}
+            if not required.issubset(fields):
+                return []
+            for row in reader:
+                date = _date(str(row.get("matchDate", "")))
+                home = str(row.get("homeTeam", "")).strip()
+                away = str(row.get("awayTeam", "")).strip()
+                hg, ag = _score(row.get("FTHG")), _score(row.get("FTAG"))
+                if not date or not home or not away or hg is None or ag is None:
+                    continue
+                hg, ag = int(hg), int(ag)
+                country = str(row.get("Country", "")).strip()
+                league_name = str(row.get("League", "")).strip()
+                league = " ".join(x for x in (country, league_name) if x) or "Footiqo league"
+                season = str(row.get("Season", "")).strip()
+                markets = [
+                    ("1X2", "1", "H", hg > ag),
+                    ("1X2", "X", "D", hg == ag),
+                    ("1X2", "2", "A", hg < ag),
+                ]
+                for line, suffix in ((0.5, "05"), (1.5, "15"), (2.5, "25"), (3.5, "35"), (4.5, "45")):
+                    total = hg + ag
+                    markets.extend([
+                        (f"OU{line}", f"Over {line}", f"O{suffix}", total > line),
+                        (f"OU{line}", f"Under {line}", f"U{suffix}", total < line),
+                    ])
+                btts = hg > 0 and ag > 0
+                markets.extend([
+                    ("BTTS", "Yes", "BTTSY", btts),
+                    ("BTTS", "No", "BTTSN", not btts),
+                ])
+                for market, selection, column, won in markets:
+                    odds = _num(row.get(column))
+                    if odds is None:
+                        continue
+                    output.append({
+                        "date": date, "league": league, "season": season,
+                        "home_team": home, "away_team": away, "bookmaker": "1xBet",
+                        "market": market, "selection": selection, "odds": odds,
+                        "won": int(won), "source": "Footiqo public CSV export",
+                    })
+    except (OSError, UnicodeError, csv.Error):
+        return []
+    return output
+
+
 def load_supplementary_imports() -> list[dict[str, Any]]:
     """Load optional BTTS/HTFT/corners/cards/etc. odds files without inventing prices."""
     if not IMPORT_DIR.exists():
         return []
     rows: list[dict[str, Any]] = []
     for path in sorted(IMPORT_DIR.glob("*.csv")):
-        rows.extend(load_normalized_import(path))
+        imported = load_normalized_import(path)
+        if not imported:
+            imported = load_footiqo_import(path)
+        rows.extend(imported)
     return rows
 
 
@@ -411,7 +471,9 @@ def summarize(bets: list[dict[str, Any]], coverage: dict[str, int],
         "generated_at_utc": datetime.utcnow().isoformat(timespec="seconds") + "Z",
         "matches_with_odds": len({(x["date"], x["home_team"], x["away_team"], x["league"]) for x in bets}),
         "bet_observations": len(bets), "league_match_coverage": coverage,
-        "markets_available_from_primary_source": sorted({x["market"] for x in bets}),
+        "markets_available_from_primary_source": sorted({x["market"] for x in bets if x.get("source") == "football-data.co.uk"}),
+        "markets_available_from_supplementary_imports": sorted({x["market"] for x in bets if x.get("source") != "football-data.co.uk"}),
+        "markets_available_in_all_loaded_data": sorted({x["market"] for x in bets}),
         "markets_not_claimed_as_available": [m for m in OPTIONAL_MARKETS if m.casefold() not in {x.casefold() for x in {b["market"] for b in bets}}],
         "methodology": {
             "stake": "flat 1 unit per observation",
