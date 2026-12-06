@@ -11,6 +11,7 @@ import argparse
 import csv
 import json
 import math
+import random
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from collections import defaultdict
@@ -47,6 +48,14 @@ BOOKMAKERS = {
     "AVG": (None, None, None, None, None),
     "WH": ("WHH", "WHD", "WHA", None, None),
     "VC": ("VCH", "VCD", "VCA", None, None),
+}
+CLOSING_1X2 = {
+    "B365": ("B365CH", "B365CD", "B365CA"),
+    "BW": ("BWCH", "BWCD", "BWCA"),
+    "IW": ("IWCH", "IWCD", "IWCA"),
+    "PS": ("PSCH", "PSCD", "PSCA"),
+    "WH": ("WHCH", "WHCD", "WHCA"),
+    "VC": ("VCCH", "VCCD", "VCCA"),
 }
 MIN_ODDS, MAX_ODDS = 1.01, 1000.0
 
@@ -92,7 +101,7 @@ def _result(home: int, away: int, selection: str) -> bool:
 
 
 def row_to_bets(row: dict[str, Any], league: str, season: str) -> list[dict[str, Any]]:
-    """Create one observation per bookmaker/market/selection with a real price."""
+    """Create opening-price observations and attach same-book closing 1X2 odds."""
     date = _date(str(row.get("Date", "")))
     home, away = str(row.get("HomeTeam", "")).strip(), str(row.get("AwayTeam", "")).strip()
     hg, ag = _score(row.get("FTHG")), _score(row.get("FTAG"))
@@ -102,19 +111,25 @@ def row_to_bets(row: dict[str, Any], league: str, season: str) -> list[dict[str,
     output: list[dict[str, Any]] = []
     for book, cols in BOOKMAKERS.items():
         h, d, a, over, under = cols
-        for market, selection, col in (
-            ("1X2", "1", h), ("1X2", "X", d), ("1X2", "2", a),
-            ("OU2.5", "Over 2.5", over), ("OU2.5", "Under 2.5", under),
+        closing_cols = CLOSING_1X2.get(book, (None, None, None))
+        for market, selection, col, close_col in (
+            ("1X2", "1", h, closing_cols[0]),
+            ("1X2", "X", d, closing_cols[1]),
+            ("1X2", "2", a, closing_cols[2]),
+            ("OU2.5", "Over 2.5", over, None),
+            ("OU2.5", "Under 2.5", under, None),
         ):
             if not col:
                 continue
             odds = _num(row.get(col))
             if odds is None:
                 continue
+            closing_odds = _num(row.get(close_col)) if close_col else None
             output.append({
                 "date": date, "league": league, "season": season,
                 "home_team": home, "away_team": away, "bookmaker": book,
                 "market": market, "selection": selection, "odds": odds,
+                "closing_odds": closing_odds,
                 "won": int(_result(hg, ag, selection)),
                 "source": "football-data.co.uk",
             })
@@ -143,11 +158,11 @@ def row_to_bets(row: dict[str, Any], league: str, season: str) -> list[dict[str,
                     "date": date, "league": league, "season": season,
                     "home_team": home, "away_team": away, "bookmaker": source,
                     "market": market, "selection": selection, "odds": odds,
+                    "closing_odds": None,
                     "won": int(_result(hg, ag, selection)),
                     "source": "football-data.co.uk",
                 })
     return output
-
 
 def download_archive(start_year: int = 2000, end_year: int | None = None,
                      leagues: list[str] | None = None, workers: int = 6) -> dict[str, int]:
@@ -338,6 +353,88 @@ def wilson_lower(wins: int, n: int, z: float = 1.96) -> float:
     return max(0.0, (center - spread) / den)
 
 
+def closing_line_value_report(bets: list[dict[str, Any]]) -> dict[str, Any]:
+    """Compare the recorded pre-closing snapshot with same-book 1X2 closing prices.
+
+    Closing implied probabilities are de-vigged proportionally within the same
+    bookmaker and fixture. This is a market-efficiency diagnostic, not a future
+    betting signal because the closing price is not known at bet time.
+    """
+    grouped: dict[tuple[str, str, str, str, str], dict[str, dict[str, Any]]] = defaultdict(dict)
+    for item in bets:
+        if item.get("market") != "1X2" or item.get("bookmaker") in {"MAX", "AVG"}:
+            continue
+        if _num(item.get("closing_odds")) is None:
+            continue
+        key = (str(item["date"]), str(item["league"]), str(item["home_team"]),
+               str(item["away_team"]), str(item["bookmaker"]))
+        grouped[key][str(item["selection"])] = item
+    observations = []
+    incomplete = 0
+    for key, outcomes in grouped.items():
+        if not all(x in outcomes for x in ("1", "X", "2")):
+            incomplete += 1
+            continue
+        inv = {sel: 1.0 / float(outcomes[sel]["closing_odds"]) for sel in ("1", "X", "2")}
+        total = sum(inv.values())
+        if total <= 0:
+            continue
+        for selection in ("1", "X", "2"):
+            item = outcomes[selection]
+            fair_close_probability = inv[selection] / total
+            clv_ratio = float(item["odds"]) * fair_close_probability
+            observations.append({
+                "date": key[0], "league": key[1], "home_team": key[2],
+                "away_team": key[3], "bookmaker": key[4], "selection": selection,
+                "opening_odds": float(item["odds"]),
+                "closing_odds": float(item["closing_odds"]),
+                "closing_fair_probability": fair_close_probability,
+                "clv_pct": (clv_ratio - 1.0) * 100.0,
+                "clv_log": math.log(clv_ratio),
+                "won": int(item["won"]),
+                "profit_units": float(item["odds"]) - 1.0 if int(item["won"]) else -1.0,
+            })
+    by_book_selection: dict[tuple[str, str], list[dict[str, Any]]] = defaultdict(list)
+    by_clv_band: dict[tuple[str, str, int], list[dict[str, Any]]] = defaultdict(list)
+    for item in observations:
+        key = (item["bookmaker"], item["selection"])
+        by_book_selection[key].append(item)
+        band = math.floor((item["clv_pct"] + 1e-10) / 2.0)
+        by_clv_band[(item["bookmaker"], item["selection"], band)].append(item)
+    summaries = []
+    for (book, selection), rows in sorted(by_book_selection.items()):
+        n = len(rows)
+        profit = sum(x["profit_units"] for x in rows)
+        clv_values = sorted(x["clv_pct"] for x in rows)
+        summaries.append({
+            "bookmaker": book, "selection": selection, "samples": n,
+            "mean_clv_pct": round(sum(clv_values) / n, 4),
+            "median_clv_pct": round(clv_values[n // 2], 4),
+            "positive_clv_pct": round(100 * sum(x > 0 for x in clv_values) / n, 2),
+            "roi_pct": round(100 * profit / n, 4),
+            "profit_units": round(profit, 3),
+        })
+    bands = []
+    for (book, selection, band), rows in sorted(by_clv_band.items()):
+        n = len(rows)
+        profit = sum(x["profit_units"] for x in rows)
+        bands.append({
+            "bookmaker": book, "selection": selection,
+            "clv_low_pct": band * 2.0, "clv_high_pct": (band + 1) * 2.0,
+            "samples": n, "mean_clv_pct": round(sum(x["clv_pct"] for x in rows) / n, 4),
+            "roi_pct": round(100 * profit / n, 4), "profit_units": round(profit, 3),
+        })
+    return {
+        "method": "same-book closing 1X2 odds; proportional de-vig",
+        "interpretation": "Positive CLV means the recorded early price was better than the same bookmaker's de-vigged closing fair price. It is a diagnostic, not a pre-match signal.",
+        "complete_match_book_sets": len(observations) // 3,
+        "clv_observations": len(observations),
+        "incomplete_match_book_sets": incomplete,
+        "bookmaker_selection_summary": summaries,
+        "clv_bands": bands,
+    }
+
+
 def analyze_buckets(bets: list[dict[str, Any]], width: float = 0.10,
                     min_samples: int = 100) -> list[dict[str, Any]]:
     """Evaluate each bookmaker independently; one fixture counts once per bucket."""
@@ -414,12 +511,12 @@ def compare_prices(bets: list[dict[str, Any]]) -> list[dict[str, Any]]:
 def chronological_holdout(bets: list[dict[str, Any]], width: float = 0.10,
                          min_train: int = 100, min_test: int = 30,
                          train_fraction: float = 0.80) -> dict[str, Any]:
-    """Discover candidate odds buckets on earlier dates and evaluate only later dates."""
-    # MAX/AVG are market aggregates, not executable bookmaker quotes.
+    """Select rules on earlier dates; evaluate one executable bet per fixture later."""
     executable_bets = [x for x in bets if str(x.get("bookmaker", "")) not in {"MAX", "AVG"}]
     dates = sorted({str(x.get("date", "")) for x in executable_bets if str(x.get("date", ""))})
     if len(dates) < 5:
-        return {"status": "insufficient_dates", "dates": len(dates), "candidates": []}
+        return {"status": "insufficient_dates", "dates": len(dates), "candidates": [],
+                "portfolio_picks": []}
     split_at = max(1, min(len(dates) - 1, int(len(dates) * train_fraction)))
     train_dates, test_dates = set(dates[:split_at]), set(dates[split_at:])
     train = [x for x in executable_bets if str(x.get("date", "")) in train_dates]
@@ -439,55 +536,97 @@ def chronological_holdout(bets: list[dict[str, Any]], width: float = 0.10,
             "bookmaker": item["bookmaker"], "odds_low": item["odds_low"],
             "odds_high": item["odds_high"], "train_samples": item["samples"],
             "train_roi_pct": item["roi_pct"],
-            "test_samples": held["samples"] if held else 0,
-            "test_hit_rate": held["hit_rate"] if held else None,
-            "test_wilson95_lower": held["wilson95_lower"] if held else None,
-            "test_roi_pct": held["roi_pct"] if held else None,
-            "test_profit_units": held["profit_units"] if held else None,
+            "test_bucket_samples": held["samples"] if held else 0,
+            "test_bucket_roi_pct": held["roi_pct"] if held else None,
+            "test_bucket_profit_units": held["profit_units"] if held else None,
             "eligible_test_sample": bool(held and held["eligible_min_sample"]),
         })
-    tested = [x for x in candidates if x["eligible_test_sample"]]
-    total_test_samples = sum(x["test_samples"] for x in tested)
-    total_test_profit = sum(float(x["test_profit_units"] or 0.0) for x in tested)
-    weighted_roi = 100 * total_test_profit / total_test_samples if total_test_samples else 0.0
-    positive_buckets = sum(x["test_roi_pct"] > 0 for x in tested)
+    eligible_rules = {
+        (x["market"], x["selection"], x["bookmaker"], x["odds_low"]): x
+        for x in candidates if x["eligible_test_sample"]
+    }
+    fixture_signals: dict[tuple[str, str, str, str], dict[tuple[str, str], list[tuple[dict[str, Any], dict[str, Any]]]]] = defaultdict(lambda: defaultdict(list))
+    for bet in test:
+        odds = _num(bet.get("odds"))
+        if odds is None:
+            continue
+        low = round(math.floor((odds + 1e-10) / width) * width, 4)
+        rule_key = (str(bet["market"]), str(bet["selection"]),
+                    str(bet["bookmaker"]), low)
+        rule = eligible_rules.get(rule_key)
+        if not rule:
+            continue
+        fixture = (str(bet["date"]), str(bet["league"]),
+                   str(bet["home_team"]), str(bet["away_team"]))
+        signal = (str(bet["market"]), str(bet["selection"]))
+        fixture_signals[fixture][signal].append((bet, rule))
+    portfolio_picks = []
+    for fixture, signals in fixture_signals.items():
+        # Choose the signal with the strongest training-period ROI; then take
+        # the best actual quote among eligible bookmakers for that same signal.
+        ranked = []
+        for signal, quotes in signals.items():
+            score = max(rule["train_roi_pct"] for _, rule in quotes)
+            best_quote = max(quotes, key=lambda pair: (float(pair[0]["odds"]), pair[1]["train_roi_pct"]))
+            ranked.append((score, signal, best_quote))
+        _, signal, (bet, rule) = max(ranked, key=lambda x: (x[0], float(x[2][0]["odds"])))
+        won = int(bet["won"])
+        odds = float(bet["odds"])
+        portfolio_picks.append({
+            "date": fixture[0], "league": fixture[1],
+            "home_team": fixture[2], "away_team": fixture[3],
+            "market": signal[0], "selection": signal[1],
+            "bookmaker": bet["bookmaker"], "odds": odds, "won": won,
+            "train_roi_pct": rule["train_roi_pct"],
+            "profit_units": round(odds - 1.0, 4) if won else -1.0,
+        })
+    portfolio_picks.sort(key=lambda x: (x["date"], x["league"], x["home_team"], x["away_team"]))
+    n = len(portfolio_picks)
+    wins = sum(x["won"] for x in portfolio_picks)
+    profit = sum(x["profit_units"] for x in portfolio_picks)
+    roi = 100.0 * profit / n if n else 0.0
+    ci = _bootstrap_roi_by_date(portfolio_picks)
+    eligible_bucket_tests = [x for x in candidates if x["eligible_test_sample"]]
     by_market: dict[tuple[str, str], list[dict[str, Any]]] = defaultdict(list)
-    for item in tested:
+    for item in portfolio_picks:
         by_market[(item["market"], item["selection"])].append(item)
     market_summary = []
     for (market, selection), items in sorted(by_market.items()):
-        n = sum(x["test_samples"] for x in items)
-        profit = sum(float(x["test_profit_units"] or 0.0) for x in items)
+        market_profit = sum(x["profit_units"] for x in items)
         market_summary.append({
-            "market": market, "selection": selection,
-            "eligible_buckets": len(items), "test_samples": n,
-            "test_profit_units": round(profit, 3),
-            "weighted_roi_pct": round(100 * profit / n, 4) if n else 0.0,
-            "positive_buckets": sum(x["test_roi_pct"] > 0 for x in items),
+            "market": market, "selection": selection, "unique_matches": len(items),
+            "profit_units": round(market_profit, 3),
+            "roi_pct": round(100 * market_profit / len(items), 4),
         })
-    decision = "NO_BET" if total_test_samples < min_test or weighted_roi <= 0 else "HOLDOUT_POSITIVE_REQUIRES_CONFIRMATION"
+    decision = ("HOLDOUT_POSITIVE_REQUIRES_CONFIRMATION"
+                if n >= min_test and roi > 0 and ci["roi_ci95_low_pct"] is not None
+                and ci["roi_ci95_low_pct"] > 0 else "NO_BET")
     return {
         "status": "ok", "split_method": "chronological by match date",
+        "portfolio_rule": "one bet per fixture; training-positive bookmaker/market/selection/odds buckets only; choose signal by training ROI and best eligible quote",
         "excluded_non_executable_price_sources": ["MAX", "AVG"],
         "train_fraction": train_fraction, "train_matches_dates": len(train_dates),
         "test_matches_dates": len(test_dates), "train_start": min(train_dates),
         "train_end": max(train_dates), "test_start": min(test_dates),
         "test_end": max(test_dates), "train_min_samples": min_train,
-        "test_min_samples": min_test, "train_positive_roi_candidates": len(candidates),
-        "test_eligible_candidates": len(tested),
+        "test_min_bucket_samples": min_test,
+        "train_positive_roi_candidates": len(candidates),
+        "test_eligible_candidates": len(eligible_bucket_tests),
+        "eligible_bucket_test_observations": sum(x["test_bucket_samples"] for x in eligible_bucket_tests),
         "holdout_aggregate": {
-            "decision": decision, "eligible_buckets": len(tested),
-            "positive_buckets": positive_buckets,
-            "negative_buckets": len(tested) - positive_buckets,
-            "positive_bucket_rate_pct": round(100 * positive_buckets / len(tested), 2) if tested else 0.0,
-            "test_samples": total_test_samples,
-            "test_profit_units": round(total_test_profit, 3),
-            "weighted_roi_pct": round(weighted_roi, 4),
+            "decision": decision, "unique_test_matches": n,
+            "wins": wins, "losses": n - wins,
+            "hit_rate_pct": round(100 * wins / n, 3) if n else 0.0,
+            "test_profit_units": round(profit, 3),
+            "weighted_roi_pct": round(roi, 4),
+            "bootstrap_95pct_ci": ci,
         },
         "by_market_selection": market_summary,
-        "top_holdout_roi": sorted(tested, key=lambda x: x["test_roi_pct"], reverse=True)[:30],
+        "top_holdout_roi": sorted(eligible_bucket_tests,
+                                  key=lambda x: x["test_bucket_roi_pct"], reverse=True)[:30],
         "candidates": candidates,
-        "warning": "Training-period buckets are selected before evaluation. A non-positive aggregate holdout ROI means NO BET even if isolated buckets look profitable. Holdout results are historical, not a future guarantee.",
+        "portfolio_picks": portfolio_picks,
+        "warning": "The portfolio takes at most one bet per fixture and is selected only from training-period rules. NO_BET applies unless unique-match holdout ROI is positive and its date-cluster bootstrap 95% lower bound is above zero. This is still historical evidence, not a future guarantee.",
     }
 
 def summarize(bets: list[dict[str, Any]], coverage: dict[str, int],
@@ -499,8 +638,11 @@ def summarize(bets: list[dict[str, Any]], coverage: dict[str, int],
     eligible = [x for x in executable_buckets if x["eligible_min_sample"]]
     best_roi = sorted(eligible, key=lambda x: x["roi_pct"], reverse=True)[:30]
     best_hit = sorted(eligible, key=lambda x: (x["hit_rate"], x["wilson95_lower"]), reverse=True)[:30]
+    clv = closing_line_value_report(bets)
+    holdout = chronological_holdout(bets, width, min_samples, max(30, min_samples // 2))
+    portfolio_picks = holdout.pop("portfolio_picks", [])
     return {
-        "system": "ODDS HUNTER X", "version": "1.2.2",
+        "system": "ODDS HUNTER X", "version": "1.3.0",
         "source": "football-data.co.uk (free historical CSV archive; attribution required)",
         "generated_at_utc": datetime.utcnow().isoformat(timespec="seconds") + "Z",
         "matches_with_odds": len({(x["date"], x["home_team"], x["away_team"], x["league"]) for x in bets}),
@@ -523,13 +665,20 @@ def summarize(bets: list[dict[str, Any]], coverage: dict[str, int],
         "top_hit_rate_buckets": best_hit,
         "top_roi_buckets": best_roi,
         "market_aggregate_buckets": market_aggregate_buckets,
-        "chronological_holdout": chronological_holdout(bets, width, min_samples, max(30, min_samples // 2)),
+        "closing_line_value": clv,
+        "chronological_holdout": holdout,
+        "portfolio_picks": portfolio_picks,
         "all_buckets": buckets,
     }
 
 def write_reports(report: dict[str, Any], bets: list[dict[str, Any]]) -> None:
     REPORT_DIR.mkdir(parents=True, exist_ok=True)
-    (REPORT_DIR / "odds_hunter_x.json").write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
+    (REPORT_DIR / "odds_hunter_x.json").write_text(json.dumps({k: v for k, v in report.items() if k != "portfolio_picks"}, ensure_ascii=False, indent=2), encoding="utf-8")
+    if report.get("portfolio_picks"):
+        with (REPORT_DIR / "odds_hunter_x_portfolio.csv").open("w", encoding="utf-8-sig", newline="") as f:
+            writer = csv.DictWriter(f, fieldnames=list(report["portfolio_picks"][0]))
+            writer.writeheader()
+            writer.writerows(report["portfolio_picks"])
     if report["all_buckets"]:
         with (REPORT_DIR / "odds_hunter_x_buckets.csv").open("w", encoding="utf-8-sig", newline="") as f:
             writer = csv.DictWriter(f, fieldnames=list(report["all_buckets"][0]))
@@ -562,6 +711,8 @@ def main() -> None:
         "bet_observations": report["bet_observations"],
         "markets": report["markets_available_from_primary_source"],
         "eligible_buckets": sum(x["eligible_min_sample"] and x["bookmaker"] not in {"MAX", "AVG"} for x in report["all_buckets"]),
+        "holdout_portfolio": report["chronological_holdout"].get("holdout_aggregate"),
+        "closing_line_value_observations": report["closing_line_value"].get("clv_observations"),
         "report": "reports/odds_hunter_x.json",
     }, ensure_ascii=False, indent=2))
 
