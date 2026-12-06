@@ -45,6 +45,19 @@ class OddsHunterTests(unittest.TestCase):
         self.assertEqual(sum(x["samples"] for x in result), 3)
         self.assertTrue(any(x["eligible_min_sample"] for x in result))
 
+    def test_bookmaker_buckets_are_separate_and_duplicate_fixtures_do_not_inflate_n(self):
+        base = {"date":"2024-01-01","league":"L","home_team":"A","away_team":"B",
+                "market":"1X2","selection":"1","odds":2.05,"won":1}
+        rows = [
+            dict(base, bookmaker="B365"),
+            dict(base, bookmaker="B365"),
+            dict(base, bookmaker="Pinnacle", won=0),
+        ]
+        result = analyze_buckets(rows, width=0.10, min_samples=1)
+        self.assertEqual(len(result), 2)
+        self.assertEqual({x["bookmaker"] for x in result}, {"B365", "Pinnacle"})
+        self.assertEqual([x["samples"] for x in result], [1, 1])
+
     def test_normalized_import_accepts_other_real_markets(self):
         with tempfile.TemporaryDirectory() as folder:
             path = Path(folder) / "extra_markets.csv"
