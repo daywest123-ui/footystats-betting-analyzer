@@ -327,9 +327,38 @@ def analyze_buckets(bets: list[dict[str, Any]], width: float = 0.10,
     return sorted(rows, key=lambda x: (x["market"], x["selection"], x["odds_low"]))
 
 
+
+def compare_prices(bets: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Compare quoted prices for the same settled fixture/market/selection."""
+    groups: dict[tuple[str, str, str, str, str], list[dict[str, Any]]] = defaultdict(list)
+    for bet in bets:
+        book = str(bet.get("bookmaker", ""))
+        if book in {"MAX", "AVG"}:
+            continue
+        key = (str(bet["date"]), str(bet["home_team"]), str(bet["away_team"]),
+               str(bet["market"]), str(bet["selection"]))
+        groups[key].append(bet)
+    rows = []
+    for key, quotes in groups.items():
+        if len(quotes) < 2:
+            continue
+        ordered = sorted(quotes, key=lambda x: float(x["odds"]), reverse=True)
+        best, worst = ordered[0], ordered[-1]
+        rows.append({
+            "date": key[0], "home_team": key[1], "away_team": key[2],
+            "market": key[3], "selection": key[4], "quote_count": len(quotes),
+            "best_bookmaker": best.get("bookmaker"), "best_odds": float(best["odds"]),
+            "lowest_bookmaker": worst.get("bookmaker"), "lowest_odds": float(worst["odds"]),
+            "price_spread": round(float(best["odds"]) - float(worst["odds"]), 4),
+            "price_spread_pct": round(100 * (float(best["odds"]) / float(worst["odds"]) - 1), 3),
+        })
+    return sorted(rows, key=lambda x: (x["price_spread_pct"], x["quote_count"]), reverse=True)
+
+
 def summarize(bets: list[dict[str, Any]], coverage: dict[str, int],
               width: float = 0.10, min_samples: int = 100) -> dict[str, Any]:
     buckets = analyze_buckets(bets, width, min_samples)
+    price_comparisons = compare_prices(bets)
     eligible = [x for x in buckets if x["eligible_min_sample"]]
     # Rank by observed ROI only after a minimum sample gate; hit-rate ranking alone
     # is deliberately not presented as a profitable strategy.
@@ -350,6 +379,8 @@ def summarize(bets: list[dict[str, Any]], coverage: dict[str, int],
             "roi": "sum(net return) / total stake; excludes account-specific promotions and taxes",
             "limitations": "No bucket is a guarantee. Historical ROI is not a future forecast. Primary archive coverage varies by league, season and bookmaker.",
         },
+        "price_comparison_count": len(price_comparisons),
+        "best_price_comparisons": price_comparisons[:100],
         "top_hit_rate_buckets": best_hit,
         "top_roi_buckets": best_roi,
         "all_buckets": buckets,
