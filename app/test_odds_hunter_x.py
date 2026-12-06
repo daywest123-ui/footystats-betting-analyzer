@@ -1,7 +1,7 @@
 import unittest
 import tempfile
 from pathlib import Path
-from app.odds_hunter_x import row_to_bets, analyze_buckets, wilson_lower, load_normalized_import, compare_prices, chronological_holdout, load_footiqo_import
+from app.odds_hunter_x import row_to_bets, analyze_buckets, wilson_lower, load_normalized_import, compare_prices, chronological_holdout, load_footiqo_import, closing_line_value_report
 
 class OddsHunterTests(unittest.TestCase):
     def setUp(self):
@@ -110,14 +110,33 @@ class OddsHunterTests(unittest.TestCase):
                     "market": "1X2", "selection": "1", "bookmaker": "B365",
                     "odds": 2.05, "won": 0 if idx % 5 == 0 else 1,
                 })
+                bets.append({
+                    "date": f"2024-01-{day + 1:02d}", "league": "L",
+                    "home_team": f"Home{idx}", "away_team": f"Away{idx}",
+                    "market": "1X2", "selection": "1", "bookmaker": "Pinnacle",
+                    "odds": 2.15, "won": 0 if idx % 5 == 0 else 1,
+                })
         report = chronological_holdout(bets, width=0.10, min_train=100, min_test=30)
         self.assertEqual(report["status"], "ok")
         self.assertLess(report["train_end"], report["test_start"])
         self.assertEqual(report["train_positive_roi_candidates"], 1)
         self.assertEqual(report["top_holdout_roi"][0]["train_samples"], 160)
-        self.assertEqual(report["top_holdout_roi"][0]["test_samples"], 40)
+        self.assertEqual(report["top_holdout_roi"][0]["test_bucket_samples"], 40)
         self.assertGreater(report["holdout_aggregate"]["weighted_roi_pct"], 0)
         self.assertEqual(report["holdout_aggregate"]["decision"], "HOLDOUT_POSITIVE_REQUIRES_CONFIRMATION")
+        self.assertEqual(report["holdout_aggregate"]["unique_test_matches"], 40)
+        self.assertEqual(len(report["portfolio_picks"]), 40)
+        self.assertEqual({x["bookmaker"] for x in report["portfolio_picks"]}, {"Pinnacle"})
+
+    def test_clv_uses_same_book_complete_closing_market(self):
+        row = dict(self.row, B365CH="1.70", B365CD="3.80", B365CA="5.20")
+        bets = row_to_bets(row, "England Premier League", "2425")
+        report = closing_line_value_report(bets)
+        self.assertEqual(report["clv_observations"], 3)
+        self.assertEqual(report["complete_match_book_sets"], 1)
+        home = next(x for x in report["bookmaker_selection_summary"]
+                    if x["bookmaker"] == "B365" and x["selection"] == "1")
+        self.assertGreater(home["mean_clv_pct"], 0)
 
     def test_holdout_excludes_max_avg_market_aggregates_from_bet_signals(self):
         bets = []
