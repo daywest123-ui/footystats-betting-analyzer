@@ -415,13 +415,15 @@ def chronological_holdout(bets: list[dict[str, Any]], width: float = 0.10,
                          min_train: int = 100, min_test: int = 30,
                          train_fraction: float = 0.80) -> dict[str, Any]:
     """Discover candidate odds buckets on earlier dates and evaluate only later dates."""
-    dates = sorted({str(x.get("date", "")) for x in bets if str(x.get("date", ""))})
+    # MAX/AVG are market aggregates, not executable bookmaker quotes.
+    executable_bets = [x for x in bets if str(x.get("bookmaker", "")) not in {"MAX", "AVG"}]
+    dates = sorted({str(x.get("date", "")) for x in executable_bets if str(x.get("date", ""))})
     if len(dates) < 5:
         return {"status": "insufficient_dates", "dates": len(dates), "candidates": []}
     split_at = max(1, min(len(dates) - 1, int(len(dates) * train_fraction)))
     train_dates, test_dates = set(dates[:split_at]), set(dates[split_at:])
-    train = [x for x in bets if str(x.get("date", "")) in train_dates]
-    test = [x for x in bets if str(x.get("date", "")) in test_dates]
+    train = [x for x in executable_bets if str(x.get("date", "")) in train_dates]
+    test = [x for x in executable_bets if str(x.get("date", "")) in test_dates]
     train_buckets = analyze_buckets(train, width, min_train)
     test_buckets = analyze_buckets(test, width, min_test)
     test_map = {(x["market"], x["selection"], x["bookmaker"], x["odds_low"]): x
@@ -466,6 +468,7 @@ def chronological_holdout(bets: list[dict[str, Any]], width: float = 0.10,
     decision = "NO_BET" if total_test_samples < min_test or weighted_roi <= 0 else "HOLDOUT_POSITIVE_REQUIRES_CONFIRMATION"
     return {
         "status": "ok", "split_method": "chronological by match date",
+        "excluded_non_executable_price_sources": ["MAX", "AVG"],
         "train_fraction": train_fraction, "train_matches_dates": len(train_dates),
         "test_matches_dates": len(test_dates), "train_start": min(train_dates),
         "train_end": max(train_dates), "test_start": min(test_dates),
@@ -491,7 +494,9 @@ def summarize(bets: list[dict[str, Any]], coverage: dict[str, int],
               width: float = 0.10, min_samples: int = 100) -> dict[str, Any]:
     buckets = analyze_buckets(bets, width, min_samples)
     price_comparisons = compare_prices(bets)
-    eligible = [x for x in buckets if x["eligible_min_sample"]]
+    executable_buckets = [x for x in buckets if x["bookmaker"] not in {"MAX", "AVG"}]
+    market_aggregate_buckets = [x for x in buckets if x["bookmaker"] in {"MAX", "AVG"}]
+    eligible = [x for x in executable_buckets if x["eligible_min_sample"]]
     best_roi = sorted(eligible, key=lambda x: x["roi_pct"], reverse=True)[:30]
     best_hit = sorted(eligible, key=lambda x: (x["hit_rate"], x["wilson95_lower"]), reverse=True)[:30]
     return {
@@ -513,8 +518,11 @@ def summarize(bets: list[dict[str, Any]], coverage: dict[str, int],
         },
         "price_comparison_count": len(price_comparisons),
         "best_price_comparisons": price_comparisons[:100],
+        "executable_bookmaker_bucket_count": len(executable_buckets),
+        "market_aggregate_bucket_count": len(market_aggregate_buckets),
         "top_hit_rate_buckets": best_hit,
         "top_roi_buckets": best_roi,
+        "market_aggregate_buckets": market_aggregate_buckets,
         "chronological_holdout": chronological_holdout(bets, width, min_samples, max(30, min_samples // 2)),
         "all_buckets": buckets,
     }
@@ -553,7 +561,7 @@ def main() -> None:
         "matches_with_odds": report["matches_with_odds"],
         "bet_observations": report["bet_observations"],
         "markets": report["markets_available_from_primary_source"],
-        "eligible_buckets": sum(x["eligible_min_sample"] for x in report["all_buckets"]),
+        "eligible_buckets": sum(x["eligible_min_sample"] and x["bookmaker"] not in {"MAX", "AVG"} for x in report["all_buckets"]),
         "report": "reports/odds_hunter_x.json",
     }, ensure_ascii=False, indent=2))
 
