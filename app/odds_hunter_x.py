@@ -20,7 +20,9 @@ import requests
 
 ROOT = Path(__file__).resolve().parents[1]
 RAW_DIR = ROOT / "data" / "odds_hunter" / "raw"
-REPORT_DIR = ROOT / "reports"\nIMPORT_DIR = ROOT / "data" / "odds_hunter" / "import"\nOPTIONAL_MARKETS = ["BTTS", "HT/FT", "Corners", "Cards", "Correct Score", "Double Chance", "Team Goals", "Asian Handicap", "First Half", "OU1.5", "OU3.5", "OU4.5"]
+REPORT_DIR = ROOT / "reports"
+IMPORT_DIR = ROOT / "data" / "odds_hunter" / "import"
+OPTIONAL_MARKETS = ["BTTS", "HT/FT", "Corners", "Cards", "Correct Score", "Double Chance", "Team Goals", "Asian Handicap", "First Half", "OU1.5", "OU3.5", "OU4.5"]\nIMPORT_DIR = ROOT / "data" / "odds_hunter" / "import"\nOPTIONAL_MARKETS = ["BTTS", "HT/FT", "Corners", "Cards", "Correct Score", "Double Chance", "Team Goals", "Asian Handicap", "First Half", "OU1.5", "OU3.5", "OU4.5"]
 BASE_URL = "https://www.football-data.co.uk/mmz4281/{season}/{league}.csv"
 LEAGUES = {
     "E0": "England Premier League", "E1": "England Championship",
@@ -212,6 +214,50 @@ def load_supplementary_imports() -> list[dict[str, Any]]:
     return rows
 
 
+
+def load_normalized_import(path: Path) -> list[dict[str, Any]]:
+    """Load supplementary historical market prices in the documented neutral schema.
+
+    Required CSV columns: date, league, home_team, away_team, bookmaker,
+    market, selection, odds, won. The 'won' field must be a settled 1/0 outcome.
+    """
+    required = {"date", "league", "home_team", "away_team", "bookmaker", "market", "selection", "odds", "won"}
+    output: list[dict[str, Any]] = []
+    try:
+        with path.open("r", encoding="utf-8-sig", newline="") as handle:
+            reader = csv.DictReader(handle)
+            if not reader.fieldnames or not required.issubset(set(reader.fieldnames)):
+                return []
+            for row in reader:
+                odds = _num(row.get("odds"))
+                won_raw = str(row.get("won", "")).strip()
+                if odds is None or won_raw not in {"0", "1"}:
+                    continue
+                date = _date(str(row.get("date", ""))) or str(row.get("date", "")).strip()
+                if not date or not row.get("market") or not row.get("selection"):
+                    continue
+                output.append({
+                    "date": date, "league": row["league"].strip(),
+                    "home_team": row["home_team"].strip(), "away_team": row["away_team"].strip(),
+                    "bookmaker": row["bookmaker"].strip(), "market": row["market"].strip(),
+                    "selection": row["selection"].strip(), "odds": odds,
+                    "won": int(won_raw), "source": (row.get("source") or path.stem).strip(),
+                })
+    except (OSError, UnicodeError, csv.Error):
+        return []
+    return output
+
+
+def load_supplementary_imports() -> list[dict[str, Any]]:
+    """Load optional BTTS/HTFT/corners/cards/etc. odds files without inventing prices."""
+    if not IMPORT_DIR.exists():
+        return []
+    rows: list[dict[str, Any]] = []
+    for path in sorted(IMPORT_DIR.glob("*.csv")):
+        rows.extend(load_normalized_import(path))
+    return rows
+
+
 def load_archive() -> tuple[list[dict[str, Any]], dict[str, int]]:
     bets: list[dict[str, Any]] = []
     match_keys: set[tuple[str, str, str, str]] = set()
@@ -232,6 +278,10 @@ def load_archive() -> tuple[list[dict[str, Any]], dict[str, int]]:
                         coverage[league] += 1
         except (OSError, UnicodeError, csv.Error):
             continue
+    supplementary = load_supplementary_imports()
+    bets.extend(supplementary)
+    if supplementary:
+        coverage["supplementary_imports"] = len({(x["date"], x["home_team"], x["away_team"], x["league"]) for x in supplementary})
     return bets, dict(coverage)
 
 
