@@ -127,6 +127,7 @@ class OddsHunterTests(unittest.TestCase):
         self.assertEqual(report["holdout_aggregate"]["unique_test_matches"], 40)
         self.assertEqual(len(report["portfolio_picks"]), 40)
         self.assertEqual({x["bookmaker"] for x in report["portfolio_picks"]}, {"Pinnacle"})
+        self.assertIsNotNone(report["by_market_selection"][0]["bootstrap_95pct_ci"]["roi_ci95_low_pct"])
 
     def test_clv_uses_same_book_complete_closing_market(self):
         row = dict(self.row, B365CH="1.70", B365CD="3.80", B365CA="5.20")
