@@ -508,6 +508,35 @@ def compare_prices(bets: list[dict[str, Any]]) -> list[dict[str, Any]]:
         })
     return sorted(rows, key=lambda x: (x["price_spread_pct"], x["quote_count"]), reverse=True)
 
+def _bootstrap_roi_by_date(picks: list[dict[str, Any]], iterations: int = 1000,
+                          seed: int = 20261206) -> dict[str, Any]:
+    """Cluster bootstrap by match date to preserve same-day result dependence."""
+    daily: dict[str, list[float]] = defaultdict(lambda: [0.0, 0.0])
+    for item in picks:
+        day = str(item["date"])
+        daily[day][0] += float(item["profit_units"])
+        daily[day][1] += 1.0
+    days = list(daily.values())
+    if len(days) < 2:
+        return {"method": "date-cluster bootstrap", "iterations": 0,
+                "roi_ci95_low_pct": None, "roi_ci95_high_pct": None}
+    rng = random.Random(seed)
+    estimates = []
+    for _ in range(iterations):
+        profit = stake = 0.0
+        for _ in range(len(days)):
+            p, n = days[rng.randrange(len(days))]
+            profit += p
+            stake += n
+        if stake:
+            estimates.append(100.0 * profit / stake)
+    estimates.sort()
+    lo = estimates[int(0.025 * (len(estimates) - 1))]
+    hi = estimates[int(0.975 * (len(estimates) - 1))]
+    return {"method": "date-cluster bootstrap", "iterations": iterations,
+            "roi_ci95_low_pct": round(lo, 4), "roi_ci95_high_pct": round(hi, 4)}
+
+
 def chronological_holdout(bets: list[dict[str, Any]], width: float = 0.10,
                          min_train: int = 100, min_test: int = 30,
                          train_fraction: float = 0.80) -> dict[str, Any]:
