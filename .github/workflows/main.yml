@@ -136,16 +136,16 @@ jobs:
         if: always()
         run: |
           echo "## Football Analysis" >> "$GITHUB_STEP_SUMMARY"
-          if [ -f reports/latest_auto_analysis.json ]; then cat reports/latest_auto_analysis.json >> "$GITHUB_STEP_SUMMARY"; else echo "latest_auto_analysis.json oluşturulamadı." >> "$GITHUB_STEP_SUMMARY"; fi
+          if [ -f reports/latest_auto_analysis.json ]; then echo "JSON raporu artifact olarak kaydedildi ($(wc -c < reports/latest_auto_analysis.json) bayt)." >> "$GITHUB_STEP_SUMMARY"; else echo "latest_auto_analysis.json oluşturulamadı." >> "$GITHUB_STEP_SUMMARY"; fi
           echo "" >> "$GITHUB_STEP_SUMMARY"
           echo "## Four-Engine Coupon" >> "$GITHUB_STEP_SUMMARY"
-          if [ -f reports/latest_four_engine_coupon.md ]; then cat reports/latest_four_engine_coupon.md >> "$GITHUB_STEP_SUMMARY"; else echo "latest_four_engine_coupon.md oluşturulamadı." >> "$GITHUB_STEP_SUMMARY"; fi
+          if [ -f reports/latest_four_engine_coupon.md ]; then head -c 4000 reports/latest_four_engine_coupon.md >> "$GITHUB_STEP_SUMMARY"; else echo "latest_four_engine_coupon.md oluşturulamadı." >> "$GITHUB_STEP_SUMMARY"; fi
           echo "" >> "$GITHUB_STEP_SUMMARY"
           echo "## Learning Memory" >> "$GITHUB_STEP_SUMMARY"
-          if [ -f reports/learning_summary.json ]; then cat reports/learning_summary.json >> "$GITHUB_STEP_SUMMARY"; else echo "learning_summary.json oluşturulamadı." >> "$GITHUB_STEP_SUMMARY"; fi
+          if [ -f reports/learning_summary.json ]; then echo "Öğrenme özeti artifact olarak kaydedildi ($(wc -c < reports/learning_summary.json) bayt)." >> "$GITHUB_STEP_SUMMARY"; else echo "learning_summary.json oluşturulamadı." >> "$GITHUB_STEP_SUMMARY"; fi
           echo "" >> "$GITHUB_STEP_SUMMARY"
           echo "## Historical Calibration / Backtest" >> "$GITHUB_STEP_SUMMARY"
-          if [ -f reports/historical_calibration_backtest.json ]; then cat reports/historical_calibration_backtest.json >> "$GITHUB_STEP_SUMMARY"; else echo "historical-calibration-backtest oluşturulamadı." >> "$GITHUB_STEP_SUMMARY"; fi
+          if [ -f reports/historical_calibration_backtest.json ]; then echo "Kalibrasyon raporu artifact olarak kaydedildi ($(wc -c < reports/historical_calibration_backtest.json) bayt)." >> "$GITHUB_STEP_SUMMARY"; else echo "historical-calibration-backtest oluşturulamadı." >> "$GITHUB_STEP_SUMMARY"; fi
       - name: Save analysis report
         uses: actions/upload-artifact@v4
         with:
