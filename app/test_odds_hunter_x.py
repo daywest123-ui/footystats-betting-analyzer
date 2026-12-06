@@ -1,7 +1,7 @@
 import unittest
 import tempfile
 from pathlib import Path
-from app.odds_hunter_x import row_to_bets, analyze_buckets, wilson_lower, load_normalized_import
+from app.odds_hunter_x import row_to_bets, analyze_buckets, wilson_lower, load_normalized_import, compare_prices
 
 class OddsHunterTests(unittest.TestCase):
     def setUp(self):
@@ -48,6 +48,19 @@ class OddsHunterTests(unittest.TestCase):
             rows = load_normalized_import(path)
             self.assertEqual(len(rows), 2)
             self.assertEqual({x["market"] for x in rows}, {"BTTS", "HT/FT"})
+
+    def test_compares_prices_for_same_market_outcome(self):
+        common = {"date":"2024-08-01","home_team":"Alpha","away_team":"Beta",
+                  "market":"1X2","selection":"1","won":1}
+        rows = [
+            dict(common, bookmaker="B365", odds=1.85),
+            dict(common, bookmaker="Pinnacle", odds=1.92),
+            dict(common, bookmaker="William Hill", odds=1.80),
+        ]
+        comparison = compare_prices(rows)
+        self.assertEqual(len(comparison), 1)
+        self.assertEqual(comparison[0]["best_bookmaker"], "Pinnacle")
+        self.assertAlmostEqual(comparison[0]["best_odds"], 1.92)
 
     def test_wilson_bound_is_below_observed_rate(self):
         self.assertLess(wilson_lower(8, 10), 0.8)
