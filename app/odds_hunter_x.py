@@ -12,6 +12,7 @@ import csv
 import json
 import math
 import time
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from collections import defaultdict
 from datetime import datetime
 from pathlib import Path
@@ -149,40 +150,52 @@ def row_to_bets(row: dict[str, Any], league: str, season: str) -> list[dict[str,
 
 
 def download_archive(start_year: int = 2000, end_year: int | None = None,
-                     leagues: list[str] | None = None, delay: float = 0.15) -> dict[str, int]:
-    """Download missing league-season CSVs; 404s are normal for absent seasons."""
+                     leagues: list[str] | None = None, workers: int = 6) -> dict[str, int]:
+    """Download missing league-season CSVs concurrently; 404s are normal."""
     end_year = end_year or datetime.utcnow().year
     leagues = leagues or list(LEAGUES)
     RAW_DIR.mkdir(parents=True, exist_ok=True)
     stats = {"downloaded": 0, "cached": 0, "missing": 0, "errors": 0}
-    session = requests.Session()
-    session.headers.update({"User-Agent": "ODDS-HUNTER-X/1.0 (historical research; football-data.co.uk attribution)"})
+    tasks = []
     for year in range(start_year, end_year + 1):
         season = f"{year % 100:02d}{(year + 1) % 100:02d}"
         for league in leagues:
-            if league not in LEAGUES:
-                continue
-            path = RAW_DIR / f"{league}_{season}.csv"
-            if path.exists() and path.stat().st_size > 100:
-                stats["cached"] += 1
-                continue
+            if league in LEAGUES:
+                tasks.append((league, season, RAW_DIR / f"{league}_{season}.csv"))
+
+    def fetch_one(item: tuple[str, str, Path]) -> tuple[str, str]:
+        league, season, path = item
+        if path.exists() and path.stat().st_size > 100:
+            return ("cached", f"{league}_{season}")
+        url = BASE_URL.format(season=season, league=league)
+        headers = {"User-Agent": "ODDS-HUNTER-X/1.1 (historical research; football-data.co.uk attribution)"}
+        for attempt in range(2):
             try:
-                response = session.get(BASE_URL.format(season=season, league=league), timeout=25)
+                response = requests.get(url, headers=headers, timeout=(5, 18))
                 if response.status_code == 404:
-                    stats["missing"] += 1
-                else:
-                    response.raise_for_status()
-                    if len(response.content) > 30:
-                        path.write_bytes(response.content)
-                        stats["downloaded"] += 1
-                    else:
-                        stats["missing"] += 1
+                    return ("missing", f"{league}_{season}")
+                if response.status_code == 429 or response.status_code >= 500:
+                    if attempt == 0:
+                        time.sleep(0.8)
+                        continue
+                response.raise_for_status()
+                if len(response.content) > 30:
+                    path.write_bytes(response.content)
+                    return ("downloaded", f"{league}_{season}")
+                return ("missing", f"{league}_{season}")
             except requests.RequestException:
-                stats["errors"] += 1
-            time.sleep(delay)
+                if attempt == 0:
+                    time.sleep(0.8)
+                    continue
+                return ("errors", f"{league}_{season}")
+        return ("errors", f"{league}_{season}")
+
+    with ThreadPoolExecutor(max_workers=max(1, min(workers, 10))) as pool:
+        futures = [pool.submit(fetch_one, item) for item in tasks]
+        for future in as_completed(futures):
+            key, _ = future.result()
+            stats[key] += 1
     return stats
-
-
 
 def load_normalized_import(path: Path) -> list[dict[str, Any]]:
     """Load supplementary historical market prices in the documented neutral schema.
@@ -267,56 +280,70 @@ def wilson_lower(wins: int, n: int, z: float = 1.96) -> float:
 
 def analyze_buckets(bets: list[dict[str, Any]], width: float = 0.10,
                     min_samples: int = 100) -> list[dict[str, Any]]:
-    """Evaluate flat 1-unit bets by market, selection and decimal-odds bucket."""
-    groups: dict[tuple[str, str, float], list[dict[str, Any]]] = defaultdict(list)
+    """Evaluate each bookmaker independently; one fixture counts once per bucket."""
+    groups: dict[tuple[str, str, str, float], list[dict[str, Any]]] = defaultdict(list)
     for bet in bets:
         odds = _num(bet.get("odds"))
         if odds is None:
             continue
         low = math.floor((odds + 1e-10) / width) * width
-        groups[(str(bet["market"]), str(bet["selection"]), round(low, 4))].append(bet)
+        groups[(str(bet["market"]), str(bet["selection"]),
+                str(bet.get("bookmaker", "UNKNOWN")), round(low, 4))].append(bet)
     rows = []
-    for (market, selection, low), sample in groups.items():
+    for (market, selection, bookmaker, low), raw_sample in groups.items():
+        # Repeated imports of the same fixture/book/market must not inflate n.
+        sample, seen = [], set()
+        for item in raw_sample:
+            match_key = (str(item.get("date", "")), str(item.get("league", "")),
+                         str(item.get("home_team", "")), str(item.get("away_team", "")))
+            if match_key in seen:
+                continue
+            seen.add(match_key)
+            sample.append(item)
         n = len(sample)
+        if not n:
+            continue
         wins = sum(int(x["won"]) for x in sample)
-        stake = float(n)
         profit = sum((float(x["odds"]) - 1.0) if int(x["won"]) else -1.0 for x in sample)
         hit = wins / n
         avg_odds = sum(float(x["odds"]) for x in sample) / n
         rows.append({
-            "market": market, "selection": selection,
+            "market": market, "selection": selection, "bookmaker": bookmaker,
             "odds_low": round(low, 2), "odds_high": round(low + width, 2),
-            "samples": n, "wins": wins, "losses": n - wins,
+            "samples": n, "unique_matches": n, "wins": wins, "losses": n - wins,
             "hit_rate": round(hit, 6), "wilson95_lower": round(wilson_lower(wins, n), 6),
-            "avg_odds": round(avg_odds, 4), "roi_pct": round(100 * profit / stake, 4),
+            "avg_odds": round(avg_odds, 4), "roi_pct": round(100 * profit / n, 4),
             "profit_units": round(profit, 3),
             "source_count": len({x.get("source", "") for x in sample}),
-            "bookmakers": sorted({x.get("bookmaker", "") for x in sample}),
             "eligible_min_sample": n >= min_samples,
         })
-    return sorted(rows, key=lambda x: (x["market"], x["selection"], x["odds_low"]))
-
-
+    return sorted(rows, key=lambda x: (x["market"], x["selection"], x["bookmaker"], x["odds_low"]))
 
 def compare_prices(bets: list[dict[str, Any]]) -> list[dict[str, Any]]:
     """Compare quoted prices for the same settled fixture/market/selection."""
-    groups: dict[tuple[str, str, str, str, str], list[dict[str, Any]]] = defaultdict(list)
+    groups: dict[tuple[str, str, str, str, str, str], list[dict[str, Any]]] = defaultdict(list)
     for bet in bets:
         book = str(bet.get("bookmaker", ""))
         if book in {"MAX", "AVG"}:
             continue
-        key = (str(bet["date"]), str(bet["home_team"]), str(bet["away_team"]),
+        key = (str(bet.get("date", "")), str(bet.get("league", "")),
+               str(bet["home_team"]), str(bet["away_team"]),
                str(bet["market"]), str(bet["selection"]))
         groups[key].append(bet)
     rows = []
     for key, quotes in groups.items():
+        # Keep one quote per bookmaker if source imports accidentally repeat a row.
+        unique = {}
+        for quote in quotes:
+            unique.setdefault(str(quote.get("bookmaker", "")), quote)
+        quotes = list(unique.values())
         if len(quotes) < 2:
             continue
         ordered = sorted(quotes, key=lambda x: float(x["odds"]), reverse=True)
         best, worst = ordered[0], ordered[-1]
         rows.append({
-            "date": key[0], "home_team": key[1], "away_team": key[2],
-            "market": key[3], "selection": key[4], "quote_count": len(quotes),
+            "date": key[0], "league": key[1], "home_team": key[2], "away_team": key[3],
+            "market": key[4], "selection": key[5], "quote_count": len(quotes),
             "best_bookmaker": best.get("bookmaker"), "best_odds": float(best["odds"]),
             "lowest_bookmaker": worst.get("bookmaker"), "lowest_odds": float(worst["odds"]),
             "price_spread": round(float(best["odds"]) - float(worst["odds"]), 4),
@@ -324,18 +351,62 @@ def compare_prices(bets: list[dict[str, Any]]) -> list[dict[str, Any]]:
         })
     return sorted(rows, key=lambda x: (x["price_spread_pct"], x["quote_count"]), reverse=True)
 
+def chronological_holdout(bets: list[dict[str, Any]], width: float = 0.10,
+                         min_train: int = 100, min_test: int = 30,
+                         train_fraction: float = 0.80) -> dict[str, Any]:
+    """Discover candidate odds buckets on earlier dates and evaluate only later dates."""
+    dates = sorted({str(x.get("date", "")) for x in bets if str(x.get("date", ""))})
+    if len(dates) < 5:
+        return {"status": "insufficient_dates", "dates": len(dates), "candidates": []}
+    split_at = max(1, min(len(dates) - 1, int(len(dates) * train_fraction)))
+    train_dates, test_dates = set(dates[:split_at]), set(dates[split_at:])
+    train = [x for x in bets if str(x.get("date", "")) in train_dates]
+    test = [x for x in bets if str(x.get("date", "")) in test_dates]
+    train_buckets = analyze_buckets(train, width, min_train)
+    test_buckets = analyze_buckets(test, width, min_test)
+    test_map = {(x["market"], x["selection"], x["bookmaker"], x["odds_low"]): x
+                for x in test_buckets}
+    candidates = []
+    for item in train_buckets:
+        if not item["eligible_min_sample"] or item["roi_pct"] <= 0:
+            continue
+        key = (item["market"], item["selection"], item["bookmaker"], item["odds_low"])
+        held = test_map.get(key)
+        candidates.append({
+            "market": item["market"], "selection": item["selection"],
+            "bookmaker": item["bookmaker"], "odds_low": item["odds_low"],
+            "odds_high": item["odds_high"], "train_samples": item["samples"],
+            "train_roi_pct": item["roi_pct"],
+            "test_samples": held["samples"] if held else 0,
+            "test_hit_rate": held["hit_rate"] if held else None,
+            "test_wilson95_lower": held["wilson95_lower"] if held else None,
+            "test_roi_pct": held["roi_pct"] if held else None,
+            "test_profit_units": held["profit_units"] if held else None,
+            "eligible_test_sample": bool(held and held["eligible_min_sample"]),
+        })
+    tested = [x for x in candidates if x["eligible_test_sample"]]
+    return {
+        "status": "ok", "split_method": "chronological by match date",
+        "train_fraction": train_fraction, "train_matches_dates": len(train_dates),
+        "test_matches_dates": len(test_dates), "train_start": min(train_dates),
+        "train_end": max(train_dates), "test_start": min(test_dates),
+        "test_end": max(test_dates), "train_min_samples": min_train,
+        "test_min_samples": min_test, "train_positive_roi_candidates": len(candidates),
+        "test_eligible_candidates": len(tested),
+        "top_holdout_roi": sorted(tested, key=lambda x: x["test_roi_pct"], reverse=True)[:30],
+        "candidates": candidates,
+        "warning": "Training-period buckets are selected before evaluation. Holdout results are historical, not a future guarantee.",
+    }
 
 def summarize(bets: list[dict[str, Any]], coverage: dict[str, int],
               width: float = 0.10, min_samples: int = 100) -> dict[str, Any]:
     buckets = analyze_buckets(bets, width, min_samples)
     price_comparisons = compare_prices(bets)
     eligible = [x for x in buckets if x["eligible_min_sample"]]
-    # Rank by observed ROI only after a minimum sample gate; hit-rate ranking alone
-    # is deliberately not presented as a profitable strategy.
     best_roi = sorted(eligible, key=lambda x: x["roi_pct"], reverse=True)[:30]
     best_hit = sorted(eligible, key=lambda x: (x["hit_rate"], x["wilson95_lower"]), reverse=True)[:30]
     return {
-        "system": "ODDS HUNTER X", "version": "1.0.0",
+        "system": "ODDS HUNTER X", "version": "1.2.0",
         "source": "football-data.co.uk (free historical CSV archive; attribution required)",
         "generated_at_utc": datetime.utcnow().isoformat(timespec="seconds") + "Z",
         "matches_with_odds": len({(x["date"], x["home_team"], x["away_team"], x["league"]) for x in bets}),
@@ -344,8 +415,8 @@ def summarize(bets: list[dict[str, Any]], coverage: dict[str, int],
         "markets_not_claimed_as_available": [m for m in OPTIONAL_MARKETS if m.casefold() not in {x.casefold() for x in {b["market"] for b in bets}}],
         "methodology": {
             "stake": "flat 1 unit per observation",
-            "odds_bucket_width": width, "minimum_sample": min_samples,
-            "confidence_interval": "Wilson 95% lower bound for hit rate",
+            "odds_bucket_width": width, "minimum_sample_per_bookmaker": min_samples,
+            "confidence_interval": "Wilson 95% lower bound; each bookmaker bucket counts a fixture once",
             "roi": "sum(net return) / total stake; excludes account-specific promotions and taxes",
             "limitations": "No bucket is a guarantee. Historical ROI is not a future forecast. Primary archive coverage varies by league, season and bookmaker.",
         },
@@ -353,9 +424,9 @@ def summarize(bets: list[dict[str, Any]], coverage: dict[str, int],
         "best_price_comparisons": price_comparisons[:100],
         "top_hit_rate_buckets": best_hit,
         "top_roi_buckets": best_roi,
+        "chronological_holdout": chronological_holdout(bets, width, min_samples, max(30, min_samples // 2)),
         "all_buckets": buckets,
     }
-
 
 def write_reports(report: dict[str, Any], bets: list[dict[str, Any]]) -> None:
     REPORT_DIR.mkdir(parents=True, exist_ok=True)
