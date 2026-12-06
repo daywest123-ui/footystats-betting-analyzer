@@ -1,0 +1,42 @@
+name: ODDS HUNTER X Historical Research
+
+on:
+  workflow_dispatch:
+    inputs:
+      start_year:
+        description: "First season start year"
+        required: false
+        default: "2015"
+  schedule:
+    - cron: "23 3 1 * *"
+
+permissions:
+  contents: read
+
+jobs:
+  historical-odds-research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install project dependencies
+        run: pip install -r requirements.txt
+      - name: Download free historical odds and analyze
+        env:
+          START_YEAR: ${{ github.event.inputs.start_year || '2015' }}
+        run: python -m app.odds_hunter_x --download --start-year "$START_YEAR"
+      - name: Run ODDS HUNTER tests
+        run: python -m unittest app.test_odds_hunter_x -v
+      - name: Upload ODDS HUNTER reports
+        uses: actions/upload-artifact@v4
+        with:
+          name: odds-hunter-x-historical-report
+          path: |
+            reports/odds_hunter_x.json
+            reports/odds_hunter_x_buckets.csv
+            reports/odds_hunter_x_observations.csv
+          if-no-files-found: error
+          retention-days: 90
