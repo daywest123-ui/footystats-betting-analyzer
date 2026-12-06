@@ -24,7 +24,7 @@ ROOT = Path(__file__).resolve().parents[1]
 RAW_DIR = ROOT / "data" / "odds_hunter" / "raw"
 REPORT_DIR = ROOT / "reports"
 IMPORT_DIR = ROOT / "data" / "odds_hunter" / "import"
-OPTIONAL_MARKETS = ["BTTS", "HT/FT", "Corners", "Cards", "Correct Score", "Double Chance", "Team Goals", "Asian Handicap", "First Half", "OU1.5", "OU3.5", "OU4.5"]
+OPTIONAL_MARKETS = ["BTTS", "HT/FT", "Corners", "Cards", "Correct Score", "Double Chance", "Team Goals", "Asian Handicap", "First Half", "OU0.5", "OU1.5", "OU3.5", "OU4.5"]
 BASE_URL = "https://www.football-data.co.uk/mmz4281/{season}/{league}.csv"
 LEAGUES = {
     "E0": "England Premier League", "E1": "England Championship",
