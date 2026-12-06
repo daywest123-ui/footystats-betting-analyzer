@@ -1,5 +1,7 @@
 import unittest
-from app.odds_hunter_x import row_to_bets, analyze_buckets, wilson_lower
+import tempfile
+from pathlib import Path
+from app.odds_hunter_x import row_to_bets, analyze_buckets, wilson_lower, load_normalized_import
 
 class OddsHunterTests(unittest.TestCase):
     def setUp(self):
@@ -33,6 +35,19 @@ class OddsHunterTests(unittest.TestCase):
         result = analyze_buckets(bets, width=0.2, min_samples=2)
         self.assertEqual(sum(x["samples"] for x in result), 3)
         self.assertTrue(any(x["eligible_min_sample"] for x in result))
+
+    def test_normalized_import_accepts_other_real_markets(self):
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / "extra_markets.csv"
+            path.write_text(
+                "date,league,home_team,away_team,bookmaker,market,selection,odds,won,source\\n"
+                "2024-08-01,Test League,Alpha,Beta,BookA,BTTS,Yes,1.85,1,source-a\\n"
+                "2024-08-01,Test League,Alpha,Beta,BookA,HT/FT,1/X,18.0,0,source-a\\n",
+                encoding="utf-8",
+            )
+            rows = load_normalized_import(path)
+            self.assertEqual(len(rows), 2)
+            self.assertEqual({x["market"] for x in rows}, {"BTTS", "HT/FT"})
 
     def test_wilson_bound_is_below_observed_rate(self):
         self.assertLess(wilson_lower(8, 10), 0.8)
