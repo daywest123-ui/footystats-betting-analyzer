@@ -445,6 +445,25 @@ def chronological_holdout(bets: list[dict[str, Any]], width: float = 0.10,
             "eligible_test_sample": bool(held and held["eligible_min_sample"]),
         })
     tested = [x for x in candidates if x["eligible_test_sample"]]
+    total_test_samples = sum(x["test_samples"] for x in tested)
+    total_test_profit = sum(float(x["test_profit_units"] or 0.0) for x in tested)
+    weighted_roi = 100 * total_test_profit / total_test_samples if total_test_samples else 0.0
+    positive_buckets = sum(x["test_roi_pct"] > 0 for x in tested)
+    by_market: dict[tuple[str, str], list[dict[str, Any]]] = defaultdict(list)
+    for item in tested:
+        by_market[(item["market"], item["selection"])].append(item)
+    market_summary = []
+    for (market, selection), items in sorted(by_market.items()):
+        n = sum(x["test_samples"] for x in items)
+        profit = sum(float(x["test_profit_units"] or 0.0) for x in items)
+        market_summary.append({
+            "market": market, "selection": selection,
+            "eligible_buckets": len(items), "test_samples": n,
+            "test_profit_units": round(profit, 3),
+            "weighted_roi_pct": round(100 * profit / n, 4) if n else 0.0,
+            "positive_buckets": sum(x["test_roi_pct"] > 0 for x in items),
+        })
+    decision = "NO_BET" if total_test_samples < min_test or weighted_roi <= 0 else "HOLDOUT_POSITIVE_REQUIRES_CONFIRMATION"
     return {
         "status": "ok", "split_method": "chronological by match date",
         "train_fraction": train_fraction, "train_matches_dates": len(train_dates),
@@ -453,9 +472,19 @@ def chronological_holdout(bets: list[dict[str, Any]], width: float = 0.10,
         "test_end": max(test_dates), "train_min_samples": min_train,
         "test_min_samples": min_test, "train_positive_roi_candidates": len(candidates),
         "test_eligible_candidates": len(tested),
+        "holdout_aggregate": {
+            "decision": decision, "eligible_buckets": len(tested),
+            "positive_buckets": positive_buckets,
+            "negative_buckets": len(tested) - positive_buckets,
+            "positive_bucket_rate_pct": round(100 * positive_buckets / len(tested), 2) if tested else 0.0,
+            "test_samples": total_test_samples,
+            "test_profit_units": round(total_test_profit, 3),
+            "weighted_roi_pct": round(weighted_roi, 4),
+        },
+        "by_market_selection": market_summary,
         "top_holdout_roi": sorted(tested, key=lambda x: x["test_roi_pct"], reverse=True)[:30],
         "candidates": candidates,
-        "warning": "Training-period buckets are selected before evaluation. Holdout results are historical, not a future guarantee.",
+        "warning": "Training-period buckets are selected before evaluation. A non-positive aggregate holdout ROI means NO BET even if isolated buckets look profitable. Holdout results are historical, not a future guarantee.",
     }
 
 def summarize(bets: list[dict[str, Any]], coverage: dict[str, int],
