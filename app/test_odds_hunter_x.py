@@ -40,9 +40,9 @@ class OddsHunterTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as folder:
             path = Path(folder) / "extra_markets.csv"
             path.write_text(
-                "date,league,home_team,away_team,bookmaker,market,selection,odds,won,source\\n"
-                "2024-08-01,Test League,Alpha,Beta,BookA,BTTS,Yes,1.85,1,source-a\\n"
-                "2024-08-01,Test League,Alpha,Beta,BookA,HT/FT,1/X,18.0,0,source-a\\n",
+                "date,league,home_team,away_team,bookmaker,market,selection,odds,won,source\n"
+                "2024-08-01,Test League,Alpha,Beta,BookA,BTTS,Yes,1.85,1,source-a\n"
+                "2024-08-01,Test League,Alpha,Beta,BookA,HT/FT,1/X,18.0,0,source-a\n",
                 encoding="utf-8",
             )
             rows = load_normalized_import(path)
