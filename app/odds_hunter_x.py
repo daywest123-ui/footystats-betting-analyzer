@@ -674,7 +674,7 @@ def summarize(bets: list[dict[str, Any]], coverage: dict[str, int],
     holdout = chronological_holdout(bets, width, min_samples, max(30, min_samples // 2))
     portfolio_picks = holdout.pop("portfolio_picks", [])
     return {
-        "system": "ODDS HUNTER X", "version": "1.3.1",
+        "system": "ODDS HUNTER X", "version": "1.3.2",
         "source": "football-data.co.uk (free historical CSV archive; attribution required)",
         "odds_timing_note": "Unsuffixed bookmaker odds are archived pre-closing snapshots; C-suffixed 1X2 odds are closing prices. Snapshot prices are not guaranteed execution fills.",
         "generated_at_utc": datetime.utcnow().isoformat(timespec="seconds") + "Z",
