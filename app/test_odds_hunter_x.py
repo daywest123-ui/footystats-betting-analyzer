@@ -1,7 +1,7 @@
 import unittest
 import tempfile
 from pathlib import Path
-from app.odds_hunter_x import row_to_bets, analyze_buckets, wilson_lower, load_normalized_import, compare_prices, chronological_holdout
+from app.odds_hunter_x import row_to_bets, analyze_buckets, wilson_lower, load_normalized_import, compare_prices, chronological_holdout, load_footiqo_import
 
 class OddsHunterTests(unittest.TestCase):
     def setUp(self):
@@ -44,6 +44,21 @@ class OddsHunterTests(unittest.TestCase):
         result = analyze_buckets(bets, width=0.2, min_samples=2)
         self.assertEqual(sum(x["samples"] for x in result), 3)
         self.assertTrue(any(x["eligible_min_sample"] for x in result))
+
+    def test_footiqo_export_imports_btts_and_multiple_goal_lines(self):
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / "footiqo_export.csv"
+            path.write_text(
+                "matchDate,Country,League,Season,homeTeam,awayTeam,FTHG,FTAG,FTR,H,D,A,O25,U25,BTTSY,BTTSN\\n"
+                "08-08-15 13:45,England,Premier League,2015/2016,Manchester Utd,Tottenham,1,0,H,1.80,3.50,4.50,1.90,1.95,1.85,1.95\\n",
+                encoding="utf-8",
+            )
+            rows = load_footiqo_import(path)
+            self.assertEqual(len(rows), 7)
+            self.assertEqual({x["source"] for x in rows}, {"Footiqo public CSV export"})
+            self.assertEqual(next(x for x in rows if x["selection"] == "1")["won"], 1)
+            self.assertEqual(next(x for x in rows if x["selection"] == "Under 2.5")["won"], 1)
+            self.assertEqual(next(x for x in rows if x["selection"] == "No" and x["market"] == "BTTS")["won"], 1)
 
     def test_bookmaker_buckets_are_separate_and_duplicate_fixtures_do_not_inflate_n(self):
         base = {"date":"2024-01-01","league":"L","home_team":"A","away_team":"B",
