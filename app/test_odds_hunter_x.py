@@ -20,6 +20,15 @@ class OddsHunterTests(unittest.TestCase):
         self.assertEqual(next(x for x in bets if x["selection"] == "Over 2.5")["won"], 1)
         self.assertEqual(next(x for x in bets if x["selection"] == "Under 2.5")["won"], 0)
 
+    def test_extracts_aggregate_1x2_prices_without_mislabelling_as_books(self):
+        row = dict(self.row, BbMxH="1.95", BbMxD="3.70", BbMxA="4.80",
+                   BbAvH="1.82", BbAvD="3.55", BbAvA="4.60")
+        bets = row_to_bets(row, "England Premier League", "2425")
+        aggregate = [x for x in bets if x["bookmaker"] in {"MAX", "AVG"} and x["market"] == "1X2"]
+        self.assertEqual(len(aggregate), 6)
+        self.assertEqual({x["bookmaker"] for x in aggregate}, {"MAX", "AVG"})
+        self.assertEqual(len(compare_prices(bets)), 0)
+
     def test_missing_market_prices_are_not_invented(self):
         row = dict(self.row)
         del row["B365>2.5"]
