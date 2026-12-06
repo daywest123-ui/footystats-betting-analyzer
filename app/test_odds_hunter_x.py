@@ -49,8 +49,8 @@ class OddsHunterTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as folder:
             path = Path(folder) / "footiqo_export.csv"
             path.write_text(
-                "matchDate,Country,League,Season,homeTeam,awayTeam,FTHG,FTAG,FTR,H,D,A,O25,U25,BTTSY,BTTSN\\n"
-                "08-08-15 13:45,England,Premier League,2015/2016,Manchester Utd,Tottenham,1,0,H,1.80,3.50,4.50,1.90,1.95,1.85,1.95\\n",
+                "matchDate,Country,League,Season,homeTeam,awayTeam,FTHG,FTAG,FTR,H,D,A,O25,U25,BTTSY,BTTSN\n"
+                "08-08-15 13:45,England,Premier League,2015/2016,Manchester Utd,Tottenham,1,0,H,1.80,3.50,4.50,1.90,1.95,1.85,1.95\n",
                 encoding="utf-8",
             )
             rows = load_footiqo_import(path)
