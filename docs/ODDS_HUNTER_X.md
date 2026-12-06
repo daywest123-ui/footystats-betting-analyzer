@@ -33,6 +33,10 @@ The JSON report includes `chronological_holdout`, with train/test date boundarie
 ## Data coverage and honesty
 The free primary archive contains reliable bookmaker odds mainly for 1X2 and O/U 2.5, with coverage varying by season and bookmaker. This module does NOT fabricate BTTS, HT/FT, corners, cards, correct-score or Asian-handicap prices. Those markets can be added through a second normalized odds file once a lawful/free source supplies both the price and settled outcome. Match results alone are not enough to backtest a betting market's ROI.
 
+### Additional free-market import: Footiqo
+
+For wider market coverage, manually export the **Odds** table as CSV from a public Footiqo league page and place the file in `data/odds_hunter/import/`. The adapter recognizes the public export columns for H/D/A, Over/Under 0.5–4.5 and BTTS Yes/No, calculates settled outcomes from the included full-time score, and labels the price source as 1xBet via Footiqo. It never invents a missing price. This is a manual export/import path, not an automated Footiqo scraper.
+
 ## Interpretation
 - A high hit rate at short odds can still lose money.
 - A positive historical ROI is not a guarantee or a forecast.
