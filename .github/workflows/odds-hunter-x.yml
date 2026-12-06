@@ -6,7 +6,7 @@ on:
       start_year:
         description: "First season start year"
         required: false
-        default: "2015"
+        default: "2000"
   schedule:
     - cron: "23 3 1 * *"
 
@@ -26,7 +26,7 @@ jobs:
         run: pip install -r requirements.txt
       - name: Download free historical odds and analyze
         env:
-          START_YEAR: ${{ github.event.inputs.start_year || '2015' }}
+          START_YEAR: ${{ github.event.inputs.start_year || '2000' }}
         run: python -m app.odds_hunter_x --download --start-year "$START_YEAR"
       - name: Run ODDS HUNTER tests
         run: python -m unittest app.test_odds_hunter_x -v
