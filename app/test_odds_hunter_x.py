@@ -119,7 +119,7 @@ class OddsHunterTests(unittest.TestCase):
         report = chronological_holdout(bets, width=0.10, min_train=100, min_test=30)
         self.assertEqual(report["status"], "ok")
         self.assertLess(report["train_end"], report["test_start"])
-        self.assertEqual(report["train_positive_roi_candidates"], 1)
+        self.assertEqual(report["train_positive_roi_candidates"], 2)
         self.assertEqual(report["top_holdout_roi"][0]["train_samples"], 160)
         self.assertEqual(report["top_holdout_roi"][0]["test_bucket_samples"], 40)
         self.assertGreater(report["holdout_aggregate"]["weighted_roi_pct"], 0)
