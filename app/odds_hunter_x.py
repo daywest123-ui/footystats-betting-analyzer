@@ -3,6 +3,7 @@
 Primary free source: football-data.co.uk CSV archive (attribution required).
 Only bookmaker prices actually present in source files are used. Missing markets
 are reported as unavailable; they are never inferred from match results.
+Individual bookmaker quotes and Max/Avg market aggregates remain distinct.
 """
 from __future__ import annotations
 
