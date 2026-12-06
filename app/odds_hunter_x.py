@@ -495,7 +495,7 @@ def summarize(bets: list[dict[str, Any]], coverage: dict[str, int],
     best_roi = sorted(eligible, key=lambda x: x["roi_pct"], reverse=True)[:30]
     best_hit = sorted(eligible, key=lambda x: (x["hit_rate"], x["wilson95_lower"]), reverse=True)[:30]
     return {
-        "system": "ODDS HUNTER X", "version": "1.2.0",
+        "system": "ODDS HUNTER X", "version": "1.2.1",
         "source": "football-data.co.uk (free historical CSV archive; attribution required)",
         "generated_at_utc": datetime.utcnow().isoformat(timespec="seconds") + "Z",
         "matches_with_odds": len({(x["date"], x["home_team"], x["away_team"], x["league"]) for x in bets}),
