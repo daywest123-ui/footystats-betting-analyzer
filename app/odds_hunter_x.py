@@ -116,19 +116,31 @@ def row_to_bets(row: dict[str, Any], league: str, season: str) -> list[dict[str,
                 "won": int(_result(hg, ag, selection)),
                 "source": "football-data.co.uk",
             })
-    # Aggregate maximum/average price columns are not bookmakers. Keep them
-    # explicitly labeled as market aggregates to avoid false bookmaker comparisons.
-    for source, aliases in (
-        ("MAX", {"Over 2.5": ("Max>2.5", "BbMx>2.5"), "Under 2.5": ("Max<2.5", "BbMx<2.5")}),
-        ("AVG", {"Over 2.5": ("Avg>2.5", "BbAv>2.5"), "Under 2.5": ("Avg<2.5", "BbAv<2.5")}),
-    ):
-        for selection, columns in aliases.items():
+    # Max/average columns are market aggregates, never individual bookmakers.
+    aggregate_columns = {
+        "MAX": {
+            ("1X2", "1"): ("MaxH", "BbMxH"),
+            ("1X2", "X"): ("MaxD", "BbMxD"),
+            ("1X2", "2"): ("MaxA", "BbMxA"),
+            ("OU2.5", "Over 2.5"): ("Max>2.5", "BbMx>2.5"),
+            ("OU2.5", "Under 2.5"): ("Max<2.5", "BbMx<2.5"),
+        },
+        "AVG": {
+            ("1X2", "1"): ("AvgH", "BbAvH"),
+            ("1X2", "X"): ("AvgD", "BbAvD"),
+            ("1X2", "2"): ("AvgA", "BbAvA"),
+            ("OU2.5", "Over 2.5"): ("Avg>2.5", "BbAv>2.5"),
+            ("OU2.5", "Under 2.5"): ("Avg<2.5", "BbAv<2.5"),
+        },
+    }
+    for source, markets in aggregate_columns.items():
+        for (market, selection), columns in markets.items():
             odds = next((_num(row.get(col)) for col in columns if _num(row.get(col)) is not None), None)
             if odds is not None:
                 output.append({
                     "date": date, "league": league, "season": season,
                     "home_team": home, "away_team": away, "bookmaker": source,
-                    "market": "OU2.5", "selection": selection, "odds": odds,
+                    "market": market, "selection": selection, "odds": odds,
                     "won": int(_result(hg, ag, selection)),
                     "source": "football-data.co.uk",
                 })
@@ -213,49 +225,6 @@ def load_supplementary_imports() -> list[dict[str, Any]]:
         rows.extend(load_normalized_import(path))
     return rows
 
-
-
-def load_normalized_import(path: Path) -> list[dict[str, Any]]:
-    """Load supplementary historical market prices in the documented neutral schema.
-
-    Required CSV columns: date, league, home_team, away_team, bookmaker,
-    market, selection, odds, won. The 'won' field must be a settled 1/0 outcome.
-    """
-    required = {"date", "league", "home_team", "away_team", "bookmaker", "market", "selection", "odds", "won"}
-    output: list[dict[str, Any]] = []
-    try:
-        with path.open("r", encoding="utf-8-sig", newline="") as handle:
-            reader = csv.DictReader(handle)
-            if not reader.fieldnames or not required.issubset(set(reader.fieldnames)):
-                return []
-            for row in reader:
-                odds = _num(row.get("odds"))
-                won_raw = str(row.get("won", "")).strip()
-                if odds is None or won_raw not in {"0", "1"}:
-                    continue
-                date = _date(str(row.get("date", ""))) or str(row.get("date", "")).strip()
-                if not date or not row.get("market") or not row.get("selection"):
-                    continue
-                output.append({
-                    "date": date, "league": row["league"].strip(),
-                    "home_team": row["home_team"].strip(), "away_team": row["away_team"].strip(),
-                    "bookmaker": row["bookmaker"].strip(), "market": row["market"].strip(),
-                    "selection": row["selection"].strip(), "odds": odds,
-                    "won": int(won_raw), "source": (row.get("source") or path.stem).strip(),
-                })
-    except (OSError, UnicodeError, csv.Error):
-        return []
-    return output
-
-
-def load_supplementary_imports() -> list[dict[str, Any]]:
-    """Load optional BTTS/HTFT/corners/cards/etc. odds files without inventing prices."""
-    if not IMPORT_DIR.exists():
-        return []
-    rows: list[dict[str, Any]] = []
-    for path in sorted(IMPORT_DIR.glob("*.csv")):
-        rows.extend(load_normalized_import(path))
-    return rows
 
 
 def load_archive() -> tuple[list[dict[str, Any]], dict[str, int]]:
