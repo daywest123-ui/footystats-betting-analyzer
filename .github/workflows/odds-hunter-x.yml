@@ -49,5 +49,6 @@ jobs:
             reports/odds_hunter_x.json
             reports/odds_hunter_x_buckets.csv
             reports/odds_hunter_x_observations.csv
+            reports/odds_hunter_x_portfolio.csv
           if-no-files-found: error
           retention-days: 90
