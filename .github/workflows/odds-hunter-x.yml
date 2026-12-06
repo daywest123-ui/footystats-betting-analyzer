@@ -15,6 +15,10 @@ on:
   schedule:
     - cron: "23 3 1 * *"
 
+concurrency:
+  group: odds-hunter-x-${{ github.ref }}
+  cancel-in-progress: true
+
 permissions:
   contents: read
 
