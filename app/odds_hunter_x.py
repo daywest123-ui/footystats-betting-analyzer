@@ -39,8 +39,8 @@ BOOKMAKERS = {
     "BW": ("BWH", "BWD", "BWA", None, None),
     "IW": ("IWH", "IWD", "IWA", None, None),
     "PS": ("PSH", "PSD", "PSA", "P>2.5", "P<2.5"),
-    "MAX": (None, None, None, "Max>2.5", "Max<2.5"),
-    "AVG": (None, None, None, "Avg>2.5", "Avg<2.5"),
+    "MAX": (None, None, None, None, None),
+    "AVG": (None, None, None, None, None),
     "WH": ("WHH", "WHD", "WHA", None, None),
     "VC": ("VCH", "VCD", "VCA", None, None),
 }
@@ -105,10 +105,26 @@ def row_to_bets(row: dict[str, Any], league: str, season: str) -> list[dict[str,
                 "won": int(_result(hg, ag, selection)),
                 "source": "football-data.co.uk",
             })
+    # Aggregate maximum/average price columns are not bookmakers. Keep them
+    # explicitly labeled as market aggregates to avoid false bookmaker comparisons.
+    for source, aliases in (
+        ("MAX", {"Over 2.5": ("Max>2.5", "BbMx>2.5"), "Under 2.5": ("Max<2.5", "BbMx<2.5")}),
+        ("AVG", {"Over 2.5": ("Avg>2.5", "BbAv>2.5"), "Under 2.5": ("Avg<2.5", "BbAv<2.5")}),
+    ):
+        for selection, columns in aliases.items():
+            odds = next((_num(row.get(col)) for col in columns if _num(row.get(col)) is not None), None)
+            if odds is not None:
+                output.append({
+                    "date": date, "league": league, "season": season,
+                    "home_team": home, "away_team": away, "bookmaker": source,
+                    "market": "OU2.5", "selection": selection, "odds": odds,
+                    "won": int(_result(hg, ag, selection)),
+                    "source": "football-data.co.uk",
+                })
     return output
 
 
-def download_archive(start_year: int = 2015, end_year: int | None = None,
+def download_archive(start_year: int = 2000, end_year: int | None = None,
                      leagues: list[str] | None = None, delay: float = 0.15) -> dict[str, int]:
     """Download missing league-season CSVs; 404s are normal for absent seasons."""
     end_year = end_year or datetime.utcnow().year
@@ -254,7 +270,7 @@ def write_reports(report: dict[str, Any], bets: list[dict[str, Any]]) -> None:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="ODDS HUNTER X historical odds analysis")
-    parser.add_argument("--start-year", type=int, default=2015)
+    parser.add_argument("--start-year", type=int, default=2000)
     parser.add_argument("--end-year", type=int, default=None)
     parser.add_argument("--download", action="store_true", help="download missing free archive CSVs")
     parser.add_argument("--bucket-width", type=float, default=0.10)
