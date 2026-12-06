@@ -116,6 +116,24 @@ class OddsHunterTests(unittest.TestCase):
         self.assertEqual(report["train_positive_roi_candidates"], 1)
         self.assertEqual(report["top_holdout_roi"][0]["train_samples"], 160)
         self.assertEqual(report["top_holdout_roi"][0]["test_samples"], 40)
+        self.assertGreater(report["holdout_aggregate"]["weighted_roi_pct"], 0)
+        self.assertEqual(report["holdout_aggregate"]["decision"], "HOLDOUT_POSITIVE_REQUIRES_CONFIRMATION")
+
+    def test_negative_holdout_forces_no_bet_even_when_training_roi_is_positive(self):
+        bets = []
+        for day in range(20):
+            for match in range(10):
+                idx = day * 10 + match
+                bets.append({
+                    "date": f"2024-01-{day + 1:02d}", "league": "L",
+                    "home_team": f"Home{idx}", "away_team": f"Away{idx}",
+                    "market": "1X2", "selection": "1", "bookmaker": "B365",
+                    "odds": 2.05, "won": 1 if day < 16 else 0,
+                })
+        report = chronological_holdout(bets, width=0.10, min_train=100, min_test=30)
+        self.assertGreater(report["candidates"][0]["train_roi_pct"], 0)
+        self.assertEqual(report["holdout_aggregate"]["weighted_roi_pct"], -100.0)
+        self.assertEqual(report["holdout_aggregate"]["decision"], "NO_BET")
 
     def test_wilson_bound_is_below_observed_rate(self):
         self.assertLess(wilson_lower(8, 10), 0.8)
