@@ -1,7 +1,7 @@
 import unittest
 import tempfile
 from pathlib import Path
-from app.odds_hunter_x import row_to_bets, analyze_buckets, wilson_lower, load_normalized_import, compare_prices
+from app.odds_hunter_x import row_to_bets, analyze_buckets, wilson_lower, load_normalized_import, compare_prices, chronological_holdout
 
 class OddsHunterTests(unittest.TestCase):
     def setUp(self):
@@ -37,9 +37,9 @@ class OddsHunterTests(unittest.TestCase):
 
     def test_bucket_roi_flat_stake(self):
         bets = [
-            {"market":"1X2","selection":"1","odds":2.0,"won":1,"bookmaker":"B365"},
-            {"market":"1X2","selection":"1","odds":2.1,"won":0,"bookmaker":"B365"},
-            {"market":"1X2","selection":"1","odds":2.05,"won":1,"bookmaker":"B365"},
+            {"date":"2024-01-01","league":"L","home_team":"A","away_team":"B","market":"1X2","selection":"1","odds":2.0,"won":1,"bookmaker":"B365"},
+            {"date":"2024-01-02","league":"L","home_team":"C","away_team":"D","market":"1X2","selection":"1","odds":2.1,"won":0,"bookmaker":"B365"},
+            {"date":"2024-01-03","league":"L","home_team":"E","away_team":"F","market":"1X2","selection":"1","odds":2.05,"won":1,"bookmaker":"B365"},
         ]
         result = analyze_buckets(bets, width=0.2, min_samples=2)
         self.assertEqual(sum(x["samples"] for x in result), 3)
@@ -70,6 +70,24 @@ class OddsHunterTests(unittest.TestCase):
         self.assertEqual(len(comparison), 1)
         self.assertEqual(comparison[0]["best_bookmaker"], "Pinnacle")
         self.assertAlmostEqual(comparison[0]["best_odds"], 1.92)
+
+    def test_chronological_holdout_uses_later_dates_only(self):
+        bets = []
+        for day in range(20):
+            for match in range(10):
+                idx = day * 10 + match
+                bets.append({
+                    "date": f"2024-01-{day + 1:02d}", "league": "L",
+                    "home_team": f"Home{idx}", "away_team": f"Away{idx}",
+                    "market": "1X2", "selection": "1", "bookmaker": "B365",
+                    "odds": 2.05, "won": 0 if idx % 5 == 0 else 1,
+                })
+        report = chronological_holdout(bets, width=0.10, min_train=100, min_test=30)
+        self.assertEqual(report["status"], "ok")
+        self.assertLess(report["train_end"], report["test_start"])
+        self.assertEqual(report["train_positive_roi_candidates"], 1)
+        self.assertEqual(report["top_holdout_roi"][0]["train_samples"], 160)
+        self.assertEqual(report["top_holdout_roi"][0]["test_samples"], 40)
 
     def test_wilson_bound_is_below_observed_rate(self):
         self.assertLess(wilson_lower(8, 10), 0.8)
