@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-09T06:41:38.809883+03:00",
+  "generated_at": "2026-12-09T23:44:41.422410+03:00",
   "run_status": "OK",
-  "decision_status": "BET_CANDIDATES",
+  "decision_status": "NO_BET",
   "data_sources": [
     "openfootball/football.json",
     "football-data.co.uk downloadable odds",
@@ -13,702 +13,10 @@
     "bounded web intelligence"
   ],
   "fixtures_scanned": 4,
-  "matches_with_odds": 3,
-  "eligible_matches": 1,
+  "matches_with_odds": 0,
+  "eligible_matches": 0,
   "model_notes": "Dixon-Coles adds Elo strength, time-decayed form and low-score correction. Full market layer covers MS 1/X/2, İY 1/X/2, KG VAR/YOK, ÜST/ALT 2.5, KG VAR+ÜST 2.5, Korner ÜST/ALT 8.5 and Kart ÜST/ALT 4.5. Probabilities are estimates, fair odds are 1/p, and value decisions require concrete bookmaker odds.",
-  "top_matches": [
-    {
-      "home": "Derby County FC",
-      "away": "Bristol City FC",
-      "league": "England Championship",
-      "fixture_date": "2026-12-09",
-      "fixture_id": "Derby County FC||Bristol City FC||2026-12-09",
-      "source": "openfootball/football.json",
-      "data_quality": {
-        "min_recent_matches": 8,
-        "status": "FULL_SAMPLE"
-      },
-      "form": {
-        "home": {
-          "matches": 8,
-          "points_per_game": 0.625,
-          "goal_diff_per_game": -0.875,
-          "goals_for_per_game": 0.875,
-          "goals_against_per_game": 1.75,
-          "over25_rate": 0.625,
-          "btts_rate": 0.5,
-          "ht_home_rate": 0.33,
-          "ht_draw_rate": 0.34,
-          "ht_away_rate": 0.33,
-          "corners_over8_5_rate": 0.5,
-          "cards_over4_5_rate": 0.5,
-          "corner_samples": 0,
-          "card_samples": 0,
-          "source": "openfootball+football-data.co.uk"
-        },
-        "away": {
-          "matches": 8,
-          "points_per_game": 0.625,
-          "goal_diff_per_game": -1.125,
-          "goals_for_per_game": 0.875,
-          "goals_against_per_game": 2.0,
-          "over25_rate": 0.5,
-          "btts_rate": 0.5,
-          "ht_home_rate": 0.125,
-          "ht_draw_rate": 0.5,
-          "ht_away_rate": 0.375,
-          "corners_over8_5_rate": 0.875,
-          "cards_over4_5_rate": 0.25,
-          "corner_samples": 8,
-          "card_samples": 8,
-          "source": "openfootball+football-data.co.uk"
-        }
-      },
-      "intelligence": {
-        "mentions": 0,
-        "web_score": 0.0,
-        "confidence": 0.0,
-        "sources": [],
-        "risk_flags": [
-          "web_data_unavailable"
-        ],
-        "home": "Derby County FC",
-        "away": "Bristol City FC"
-      },
-      "dixon_coles": {
-        "home_win": 0.31451590547197955,
-        "draw": 0.29158071177795186,
-        "away_win": 0.3939033827500687,
-        "btts_yes": 0.5543863834420122,
-        "btts_no": 0.4456136165579878,
-        "over_2_5": 0.4956347364811138,
-        "under_2_5": 0.5043652635188862,
-        "lambda_home": 1.2425943712780423,
-        "lambda_away": 1.4138516847146216,
-        "elo_home": 1448.868825722193,
-        "elo_away": 1504.5500727294504,
-        "rho": -0.13
-      },
-      "signal": {
-        "stat_probability": 0.4324,
-        "dixon_coles_probability": 0.3145,
-        "final_probability": 0.3891,
-        "category": "WATCH"
-      },
-      "model_markets": [
-        {
-          "market_key": "corners_over_8_5",
-          "market": "Korner ÜST 8.5",
-          "model_probability": 0.625,
-          "model_probability_pct": 62.5,
-          "fair_odds": 1.6,
-          "odds_required_for_value": 1.65
-        },
-        {
-          "market_key": "cards_under_4_5",
-          "market": "Kart ALT 4.5",
-          "model_probability": 0.583333,
-          "model_probability_pct": 58.33,
-          "fair_odds": 1.71,
-          "odds_required_for_value": 1.77
-        },
-        {
-          "market_key": "btts_yes",
-          "market": "KG VAR",
-          "model_probability": 0.534445,
-          "model_probability_pct": 53.44,
-          "fair_odds": 1.87,
-          "odds_required_for_value": 1.93
-        },
-        {
-          "market_key": "under_2_5",
-          "market": "ALT 2.5",
-          "model_probability": 0.500681,
-          "model_probability_pct": 50.07,
-          "fair_odds": 2.0,
-          "odds_required_for_value": 2.06
-        },
-        {
-          "market_key": "over_2_5",
-          "market": "ÜST 2.5",
-          "model_probability": 0.499319,
-          "model_probability_pct": 49.93,
-          "fair_odds": 2.0,
-          "odds_required_for_value": 2.06
-        },
-        {
-          "market_key": "btts_no",
-          "market": "KG YOK",
-          "model_probability": 0.465555,
-          "model_probability_pct": 46.56,
-          "fair_odds": 2.15,
-          "odds_required_for_value": 2.21
-        },
-        {
-          "market_key": "btts_over_2_5",
-          "market": "KG VAR + ÜST 2.5",
-          "model_probability": 0.445616,
-          "model_probability_pct": 44.56,
-          "fair_odds": 2.24,
-          "odds_required_for_value": 2.31
-        },
-        {
-          "market_key": "away_win",
-          "market": "MS 2",
-          "model_probability": 0.443415,
-          "model_probability_pct": 44.34,
-          "fair_odds": 2.26,
-          "odds_required_for_value": 2.32
-        },
-        {
-          "market_key": "cards_over_4_5",
-          "market": "Kart ÜST 4.5",
-          "model_probability": 0.416667,
-          "model_probability_pct": 41.67,
-          "fair_odds": 2.4,
-          "odds_required_for_value": 2.47
-        },
-        {
-          "market_key": "home_win",
-          "market": "MS 1",
-          "model_probability": 0.401075,
-          "model_probability_pct": 40.11,
-          "fair_odds": 2.49,
-          "odds_required_for_value": 2.57
-        },
-        {
-          "market_key": "first_half_draw",
-          "market": "İY X",
-          "model_probability": 0.383111,
-          "model_probability_pct": 38.31,
-          "fair_odds": 2.61,
-          "odds_required_for_value": 2.69
-        },
-        {
-          "market_key": "corners_under_8_5",
-          "market": "Korner ALT 8.5",
-          "model_probability": 0.375,
-          "model_probability_pct": 37.5,
-          "fair_odds": 2.67,
-          "odds_required_for_value": 2.75
-        },
-        {
-          "market_key": "draw",
-          "market": "MS X",
-          "model_probability": 0.359475,
-          "model_probability_pct": 35.95,
-          "fair_odds": 2.78,
-          "odds_required_for_value": 2.87
-        },
-        {
-          "market_key": "first_half_away",
-          "market": "İY 2",
-          "model_probability": 0.343861,
-          "model_probability_pct": 34.39,
-          "fair_odds": 2.91,
-          "odds_required_for_value": 3.0
-        },
-        {
-          "market_key": "first_half_home",
-          "market": "İY 1",
-          "model_probability": 0.273028,
-          "model_probability_pct": 27.3,
-          "fair_odds": 3.66,
-          "odds_required_for_value": 3.77
-        }
-      ],
-      "market_probability_engines": {
-        "home_win": [
-          0.3608869291039847,
-          0.3423385196511826,
-          0.5
-        ],
-        "draw": [
-          0.28684360501125905,
-          0.29158071177795186,
-          0.5
-        ],
-        "away_win": [
-          0.42042753706255154,
-          0.40981787533755837,
-          0.5
-        ],
-        "btts_yes": [
-          0.5543863834420122,
-          0.548947745097811,
-          0.5
-        ],
-        "btts_no": [
-          0.4456136165579878,
-          0.45105225490218903,
-          0.5
-        ],
-        "over_2_5": [
-          0.4956347364811138,
-          0.5023212628330024,
-          0.5
-        ],
-        "under_2_5": [
-          0.5043652635188862,
-          0.4976787371669976,
-          0.5
-        ],
-        "btts_over_2_5": [
-          0.41502506967209923,
-          0.4218230640983313,
-          0.5
-        ],
-        "corners_over_8_5": [
-          0.6875,
-          0.6875,
-          0.5
-        ],
-        "corners_under_8_5": [
-          0.3125,
-          0.3125,
-          0.5
-        ],
-        "cards_over_4_5": [
-          0.375,
-          0.375,
-          0.5
-        ],
-        "cards_under_4_5": [
-          0.625,
-          0.625,
-          0.5
-        ],
-        "first_half_home": [
-          0.2275,
-          0.25825,
-          0.3333333333333333
-        ],
-        "first_half_draw": [
-          0.42000000000000004,
-          0.396,
-          0.3333333333333333
-        ],
-        "first_half_away": [
-          0.35250000000000004,
-          0.34575,
-          0.3333333333333333
-        ]
-      },
-      "htft_matrix": [],
-      "market_analysis": [
-        {
-          "match": "Derby County FC vs Bristol City FC",
-          "market": "cards_under_4_5",
-          "odds": 1.72,
-          "odds_zone": "IDEAL",
-          "model_probability_pct": 60.0,
-          "implied_probability_pct": 58.1,
-          "market_probability_pct": 48.3,
-          "fair_odds": 1.67,
-          "value_edge_pct": 11.65,
-          "ev_pct": 3.2,
-          "calibration_gap_pct": 11.65,
-          "consensus": "2/3",
-          "confidence_10": 5.16,
-          "decision": "ANALYZE",
-          "reasons": [],
-          "engines": {
-            "statistical_pct": 62.5,
-            "prediction_pct": 62.5,
-            "intelligence_pct": 50.0,
-            "market_benchmark_pct": 48.3
-          }
-        },
-        {
-          "match": "Derby County FC vs Bristol City FC",
-          "market": "first_half_away",
-          "odds": 3.01,
-          "odds_zone": "HIGH_ODDS",
-          "model_probability_pct": 34.6,
-          "implied_probability_pct": 33.2,
-          "market_probability_pct": 27.7,
-          "fair_odds": 2.89,
-          "value_edge_pct": 6.96,
-          "ev_pct": 4.24,
-          "calibration_gap_pct": 6.96,
-          "consensus": "0/3",
-          "confidence_10": 3.04,
-          "decision": "NO BET",
-          "reasons": [
-            "Model olasılığı %55 altında",
-            "En az 2/3 motor consensus sağlamadı"
-          ],
-          "engines": {
-            "statistical_pct": 35.2,
-            "prediction_pct": 34.6,
-            "intelligence_pct": 33.3,
-            "market_benchmark_pct": 27.7
-          }
-        },
-        {
-          "match": "Derby County FC vs Bristol City FC",
-          "market": "away_win",
-          "odds": 2.38,
-          "odds_zone": "ACCEPTABLE",
-          "model_probability_pct": 43.3,
-          "implied_probability_pct": 42.0,
-          "market_probability_pct": 35.0,
-          "fair_odds": 2.31,
-          "value_edge_pct": 8.24,
-          "ev_pct": 2.97,
-          "calibration_gap_pct": 8.24,
-          "consensus": "0/3",
-          "confidence_10": 3.42,
-          "decision": "NO BET",
-          "reasons": [
-            "Model olasılığı %55 altında",
-            "Beklenen değer (EV) %3 altında",
-            "En az 2/3 motor consensus sağlamadı"
-          ],
-          "engines": {
-            "statistical_pct": 42.0,
-            "prediction_pct": 41.0,
-            "intelligence_pct": 50.0,
-            "market_benchmark_pct": 35.0
-          }
-        },
-        {
-          "match": "Derby County FC vs Bristol City FC",
-          "market": "draw",
-          "odds": 2.95,
-          "odds_zone": "HIGH_ODDS",
-          "model_probability_pct": 33.1,
-          "implied_probability_pct": 33.9,
-          "market_probability_pct": 28.3,
-          "fair_odds": 3.02,
-          "value_edge_pct": 4.86,
-          "ev_pct": -2.32,
-          "calibration_gap_pct": 4.86,
-          "consensus": "0/3",
-          "confidence_10": 2.62,
-          "decision": "NO BET",
-          "reasons": [
-            "Model olasılığı %55 altında",
-            "Beklenen değer (EV) %3 altında",
-            "En az 2/3 motor consensus sağlamadı"
-          ],
-          "engines": {
-            "statistical_pct": 28.7,
-            "prediction_pct": 29.2,
-            "intelligence_pct": 50.0,
-            "market_benchmark_pct": 28.3
-          }
-        },
-        {
-          "match": "Derby County FC vs Bristol City FC",
-          "market": "btts_over_2_5",
-          "odds": 2.02,
-          "odds_zone": "IDEAL",
-          "model_probability_pct": 43.4,
-          "implied_probability_pct": 49.5,
-          "market_probability_pct": 49.5,
-          "fair_odds": 2.3,
-          "value_edge_pct": -6.07,
-          "ev_pct": -12.25,
-          "calibration_gap_pct": -6.07,
-          "consensus": "0/3",
-          "confidence_10": 3.19,
-          "decision": "NO BET",
-          "reasons": [
-            "Model olasılığı %55 altında",
-            "Model-market olasılık farkı %2.5 altında",
-            "Beklenen değer (EV) %3 altında",
-            "En az 2/3 motor consensus sağlamadı"
-          ],
-          "engines": {
-            "statistical_pct": 41.5,
-            "prediction_pct": 42.2,
-            "intelligence_pct": 50.0,
-            "market_benchmark_pct": null
-          }
-        },
-        {
-          "match": "Derby County FC vs Bristol City FC",
-          "market": "over_2_5",
-          "odds": 1.74,
-          "odds_zone": "IDEAL",
-          "model_probability_pct": 49.9,
-          "implied_probability_pct": 57.5,
-          "market_probability_pct": 47.7,
-          "fair_odds": 2.0,
-          "value_edge_pct": 2.14,
-          "ev_pct": -13.2,
-          "calibration_gap_pct": 2.14,
-          "consensus": "0/3",
-          "confidence_10": 3.54,
-          "decision": "NO BET",
-          "reasons": [
-            "Model olasılığı %55 altında",
-            "Model-market olasılık farkı %2.5 altında",
-            "Beklenen değer (EV) %3 altında",
-            "En az 2/3 motor consensus sağlamadı"
-          ],
-          "engines": {
-            "statistical_pct": 49.6,
-            "prediction_pct": 50.2,
-            "intelligence_pct": 50.0,
-            "market_benchmark_pct": 47.7
-          }
-        },
-        {
-          "match": "Derby County FC vs Bristol City FC",
-          "market": "home_win",
-          "odds": 2.27,
-          "odds_zone": "ACCEPTABLE",
-          "model_probability_pct": 38.2,
-          "implied_probability_pct": 44.1,
-          "market_probability_pct": 36.7,
-          "fair_odds": 2.62,
-          "value_edge_pct": 1.5,
-          "ev_pct": -13.24,
-          "calibration_gap_pct": 1.5,
-          "consensus": "0/3",
-          "confidence_10": 2.9,
-          "decision": "NO BET",
-          "reasons": [
-            "Model olasılığı %55 altında",
-            "Model-market olasılık farkı %2.5 altında",
-            "Beklenen değer (EV) %3 altında",
-            "En az 2/3 motor consensus sağlamadı"
-          ],
-          "engines": {
-            "statistical_pct": 36.1,
-            "prediction_pct": 34.2,
-            "intelligence_pct": 50.0,
-            "market_benchmark_pct": 36.7
-          }
-        },
-        {
-          "match": "Derby County FC vs Bristol City FC",
-          "market": "corners_under_8_5",
-          "odds": 2.47,
-          "odds_zone": "ACCEPTABLE",
-          "model_probability_pct": 35.0,
-          "implied_probability_pct": 40.5,
-          "market_probability_pct": 32.7,
-          "fair_odds": 2.86,
-          "value_edge_pct": 2.3,
-          "ev_pct": -13.55,
-          "calibration_gap_pct": 2.3,
-          "consensus": "0/3",
-          "confidence_10": 2.72,
-          "decision": "NO BET",
-          "reasons": [
-            "Model olasılığı %55 altında",
-            "Model-market olasılık farkı %2.5 altında",
-            "Beklenen değer (EV) %3 altında",
-            "En az 2/3 motor consensus sağlamadı"
-          ],
-          "engines": {
-            "statistical_pct": 31.2,
-            "prediction_pct": 31.2,
-            "intelligence_pct": 50.0,
-            "market_benchmark_pct": 32.7
-          }
-        },
-        {
-          "match": "Derby County FC vs Bristol City FC",
-          "market": "btts_yes",
-          "odds": 1.56,
-          "odds_zone": "ACCEPTABLE",
-          "model_probability_pct": 54.2,
-          "implied_probability_pct": 64.1,
-          "market_probability_pct": 53.4,
-          "fair_odds": 1.85,
-          "value_edge_pct": 0.73,
-          "ev_pct": -15.51,
-          "calibration_gap_pct": 0.73,
-          "consensus": "1/3",
-          "confidence_10": 4.18,
-          "decision": "NO BET",
-          "reasons": [
-            "Model olasılığı %55 altında",
-            "Model-market olasılık farkı %2.5 altında",
-            "Beklenen değer (EV) %3 altında",
-            "En az 2/3 motor consensus sağlamadı"
-          ],
-          "engines": {
-            "statistical_pct": 55.4,
-            "prediction_pct": 54.9,
-            "intelligence_pct": 50.0,
-            "market_benchmark_pct": 53.4
-          }
-        },
-        {
-          "match": "Derby County FC vs Bristol City FC",
-          "market": "btts_no",
-          "odds": 1.79,
-          "odds_zone": "IDEAL",
-          "model_probability_pct": 45.8,
-          "implied_probability_pct": 55.9,
-          "market_probability_pct": 46.6,
-          "fair_odds": 2.18,
-          "value_edge_pct": -0.73,
-          "ev_pct": -17.95,
-          "calibration_gap_pct": -0.73,
-          "consensus": "0/3",
-          "confidence_10": 3.32,
-          "decision": "NO BET",
-          "reasons": [
-            "Model olasılığı %55 altında",
-            "Model-market olasılık farkı %2.5 altında",
-            "Beklenen değer (EV) %3 altında",
-            "En az 2/3 motor consensus sağlamadı"
-          ],
-          "engines": {
-            "statistical_pct": 44.6,
-            "prediction_pct": 45.1,
-            "intelligence_pct": 50.0,
-            "market_benchmark_pct": 46.6
-          }
-        },
-        {
-          "match": "Derby County FC vs Bristol City FC",
-          "market": "under_2_5",
-          "odds": 1.59,
-          "odds_zone": "ACCEPTABLE",
-          "model_probability_pct": 50.1,
-          "implied_probability_pct": 62.9,
-          "market_probability_pct": 52.3,
-          "fair_odds": 2.0,
-          "value_edge_pct": -2.14,
-          "ev_pct": -20.32,
-          "calibration_gap_pct": -2.14,
-          "consensus": "0/3",
-          "confidence_10": 3.56,
-          "decision": "NO BET",
-          "reasons": [
-            "Model olasılığı %55 altında",
-            "Model-market olasılık farkı %2.5 altında",
-            "Beklenen değer (EV) %3 altında",
-            "En az 2/3 motor consensus sağlamadı"
-          ],
-          "engines": {
-            "statistical_pct": 50.4,
-            "prediction_pct": 49.8,
-            "intelligence_pct": 50.0,
-            "market_benchmark_pct": 52.3
-          }
-        },
-        {
-          "match": "Derby County FC vs Bristol City FC",
-          "market": "corners_over_8_5",
-          "odds": 1.2,
-          "odds_zone": "ACCEPTABLE",
-          "model_probability_pct": 65.0,
-          "implied_probability_pct": 83.3,
-          "market_probability_pct": 67.3,
-          "fair_odds": 1.54,
-          "value_edge_pct": -2.3,
-          "ev_pct": -22.0,
-          "calibration_gap_pct": -2.3,
-          "consensus": "2/3",
-          "confidence_10": 5.17,
-          "decision": "NO BET",
-          "reasons": [
-            "Çok düşük oran (< 1.55)",
-            "Model-market olasılık farkı %2.5 altında",
-            "Beklenen değer (EV) %3 altında"
-          ],
-          "engines": {
-            "statistical_pct": 68.8,
-            "prediction_pct": 68.8,
-            "intelligence_pct": 50.0,
-            "market_benchmark_pct": 67.3
-          }
-        },
-        {
-          "match": "Derby County FC vs Bristol City FC",
-          "market": "first_half_draw",
-          "odds": 1.91,
-          "odds_zone": "IDEAL",
-          "model_probability_pct": 39.4,
-          "implied_probability_pct": 52.4,
-          "market_probability_pct": 43.6,
-          "fair_odds": 2.54,
-          "value_edge_pct": -4.18,
-          "ev_pct": -24.7,
-          "calibration_gap_pct": -4.18,
-          "consensus": "0/3",
-          "confidence_10": 2.97,
-          "decision": "NO BET",
-          "reasons": [
-            "Model olasılığı %55 altında",
-            "Model-market olasılık farkı %2.5 altında",
-            "Beklenen değer (EV) %3 altında",
-            "En az 2/3 motor consensus sağlamadı"
-          ],
-          "engines": {
-            "statistical_pct": 42.0,
-            "prediction_pct": 39.6,
-            "intelligence_pct": 33.3,
-            "market_benchmark_pct": 43.6
-          }
-        },
-        {
-          "match": "Derby County FC vs Bristol City FC",
-          "market": "first_half_home",
-          "odds": 2.9,
-          "odds_zone": "HIGH_ODDS",
-          "model_probability_pct": 25.9,
-          "implied_probability_pct": 34.5,
-          "market_probability_pct": 28.7,
-          "fair_odds": 3.85,
-          "value_edge_pct": -2.78,
-          "ev_pct": -24.77,
-          "calibration_gap_pct": -2.78,
-          "consensus": "0/3",
-          "confidence_10": 2.23,
-          "decision": "NO BET",
-          "reasons": [
-            "Model olasılığı %55 altında",
-            "Model-market olasılık farkı %2.5 altında",
-            "Beklenen değer (EV) %3 altında",
-            "En az 2/3 motor consensus sağlamadı"
-          ],
-          "engines": {
-            "statistical_pct": 22.8,
-            "prediction_pct": 25.8,
-            "intelligence_pct": 33.3,
-            "market_benchmark_pct": 28.7
-          }
-        },
-        {
-          "match": "Derby County FC vs Bristol City FC",
-          "market": "cards_over_4_5",
-          "odds": 1.61,
-          "odds_zone": "IDEAL",
-          "model_probability_pct": 40.0,
-          "implied_probability_pct": 62.1,
-          "market_probability_pct": 51.7,
-          "fair_odds": 2.5,
-          "value_edge_pct": -11.65,
-          "ev_pct": -35.6,
-          "calibration_gap_pct": -11.65,
-          "consensus": "0/3",
-          "confidence_10": 3.0,
-          "decision": "NO BET",
-          "reasons": [
-            "Model olasılığı %55 altında",
-            "Model-market olasılık farkı %2.5 altında",
-            "Beklenen değer (EV) %3 altında",
-            "En az 2/3 motor consensus sağlamadı"
-          ],
-          "engines": {
-            "statistical_pct": 37.5,
-            "prediction_pct": 37.5,
-            "intelligence_pct": 50.0,
-            "market_benchmark_pct": 51.7
-          }
-        }
-      ]
-    }
-  ],
+  "top_matches": [],
   "all_scanned": [
     {
       "home": "Southampton FC",
@@ -758,12 +66,520 @@
         }
       },
       "intelligence": {
-        "mentions": 0,
-        "web_score": 0.0,
-        "confidence": 0.0,
-        "sources": [],
+        "mentions": 56,
+        "web_score": -0.1071,
+        "confidence": 1.0,
+        "sources": [
+          "Google News RSS"
+        ],
         "risk_flags": [
-          "web_data_unavailable"
+          "multiple_injury_or_suspension_mentions"
+        ],
+        "items": [
+          {
+            "source": "Google News RSS",
+            "title": "TRAVELLING CLARETS INFORMATION: SOUTHAMPTON - Burnley FC",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdkdQd3JvR2FFYWRIX3FEMmI0UnJlSWVtRHRrTmx3UHAyaXQydVVhUU9VMW5xb1JON2FYRDVXV1BtX0dvUDEybk1EUXY3YzJNVlkwSUh4aV9icG5PNWdHV3hUeWtkbDhLSEg4dTdYcDhpang0bGk5UmVmUnhIT2hoMFNQREtzNm13MFhnZzVuZTY0ZkVwRWE4?oc=5",
+            "published": "Tue, 08 Dec 2026 23:03:54 GMT",
+            "text": "TRAVELLING CLARETS INFORMATION: SOUTHAMPTON Burnley FC",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Southampton vs Burnley Prediction: 9/4 Scienza to play his part - news.bet365.com",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZmZYTGJDMndpRHNmUVpsaVJ5UDJRM3J0YWlHeTY1cnFqZkZHQkVfSFUtb1VvaDFjbEs3X1U3RDlHOWpnaF9sS05KcHlmdm0zZGJLdFVGb2w2RXMxU05IaHlwR0NrS25qT2VuUng2T0NnS3BHQXMybDNIMHBPSTNpdFhwMjlFTnF2aW5hX3BiVnVKVWRKT3dXWVdEa2ZrMzFxMHk3RDJRNURFUQ?oc=5",
+            "published": "Wed, 09 Dec 2026 12:14:52 GMT",
+            "text": "Southampton vs Burnley Prediction: 9/4 Scienza to play his part news.bet365.com",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Southampton vs Burnley: Confirmed Lineups & Match Prediction - Oddschecker",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPenVQRy1PMEpXU2hIeF9henphQVlrQUpWQjY2Q3E5aDN3RHFoRFhNcnItWGZGaFJnaVNZWTUyRlBrN2FoMmp0NWNWSm13enkxMlNtWE9Ia2dpeXJ6NzZ3YkRlMENjcEt0d3ppbVE1MEU4emdUNTJxZ19ZaThhZzdJNXBYZmtmOHQzbjBsbDdKeDlqZFlObkE2ZFMzdGJqcThEWjhqSkRJLVZxUXpxZHl3S2pvM1ZsWkVGQ3c?oc=5",
+            "published": "Wed, 09 Dec 2026 18:56:00 GMT",
+            "text": "Southampton vs Burnley: Confirmed Lineups & Match Prediction Oddschecker",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "How to watch Southampton v Burnley: Live stream, TV channel and kick-off time - news.bet365.com",
+            "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQ0VsdW42NXE1VktxblRWVERaRm5TRGhkRG1od3A1SDJBSjJpQzd1M0FncUhtVnc2N0g5aTJlQzdEY3ZCb2RYUDdrZ0NzOXNqRkZEa3ZoN0FSTHNnUVpiYk9qUGRicm1mWFpNOWhIbFBsS3ZiRm9yVmU2MnRQSWhHM0pIcksydHp1SmlneFJXUC1HWFozSjVjUkFrU3ZkelYtb3lQd1RHVDFOR0FVYXVZQ0FXaWljbXRGb2ZpcDMzWERubnc0SjJHODExc2pOZw?oc=5",
+            "published": "Wed, 09 Dec 2026 10:54:42 GMT",
+            "text": "How to watch Southampton v Burnley: Live stream, TV channel and kick-off time news.bet365.com",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Southampton FC Results, Fixtures & Stats | Football.com Ghana - Football.com",
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBndDNubHRJV1JWQXBfb04xYjhkRXVMaWpaYWdFY0w5eUU0SjdiSENMVTdKWUJZa0FpX1BVSGtRMV94WXktZ0c3aG9IUjNQZzR6SlY4S18tNjdVX0JuMTZLUEpWSlpaakZISVE?oc=5",
+            "published": "Fri, 06 Nov 2026 00:36:54 GMT",
+            "text": "Southampton FC Results, Fixtures & Stats | Football.com Ghana Football.com",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "How to get Southampton vs Burnley tickets: Championship prices, fixture information, last-minute sales & more - Goal.com",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZHV2dFZ2X04tMEl0TWZ3Vk85WS0xYUtGNkgzMU91Uk94YlhFcGJLLWw3Mlc5a2lDYnpkMElrRmZJTFE0MTJMa0dDallCdWJlaU8xN1ZtSjM0TGFnYldGRjM5cS1xQS1hazFacG9UcU5kTDllXzhTUkFNeW5YdDdIcUYyUU14V3Btbkk4TjFBUXF3RElhMVY3cW82M2Y2QQ?oc=5",
+            "published": "Tue, 17 Nov 2026 08:00:00 GMT",
+            "text": "How to get Southampton vs Burnley tickets: Championship prices, fixture information, last-minute sales & more Goal.com",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Burnley FC Women vs Southampton FC Women live score, H2H and lineups - Sofascore",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSWlNQlF4czc5SFVBV05BYUNvWHRZU2pTaTcwQVh3a282YldOMlhmcWRsNFI4dDdhanh2MGJ4S3JwbldrZ3JscHRla2dwNnJhYjd4cUtsT19PblBwZTMxQW1GcHRuNlhRcnZ6MzIyT3dOOFBjT1BlRWE0UkUzWjJscmlIcnRfUnR2eVRQXzNKTFNGdw?oc=5",
+            "published": "Tue, 04 Aug 2026 23:32:43 GMT",
+            "text": "Burnley FC Women vs Southampton FC Women live score, H2H and lineups Sofascore",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "New partnerships highlight the diversification of football’s sponsorship market - SportsMint Media",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOS1CbUw3X0xhRzRGWDR0aU1FbGlUTGxXRlNNQlpPOUFIT0ktUWtZMDBIVkpvQkx2V2tZUmFlSTlZN2NjQ3FFLTJQeWVfWlZDOVlqa2ljX29IV3FMVVJZQVFpaVFHanExWnFRbTItT2wxZHp6RGU1cTd2Y2ozSXdyVFhfREZWRzVMdTVuWWRkMjdHcEF5ZzJsdElOSjJ4WEYtNTVUVFh4VjNDLVE?oc=5",
+            "published": "Tue, 08 Sep 2026 07:00:00 GMT",
+            "text": "New partnerships highlight the diversification of football’s sponsorship market SportsMint Media",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Reported Saints target Ahmedhodzic completes transfer to Championship rivals - Daily Echo",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQi01U1o2aUVrdXpQaV9BeVRJWjVGNUZuVjVnMkdNSV9HTGVNajQ3QWljenB2dWRFckhTelJMM1g4U3RpR0xFV2d0aUFIUU56TTNRYmhOeE95TEpmZFdwSDFtV1JNZVRNNlZ5OXdZOHhLVDdNX0Vuak9PWjc1UmZkVDIwTkNGN1J0WVZQcVRaQlVvblJ0Y0xPNGNpUmY5TEsyNlJGT2lrNUU4NnFHMVBZ?oc=5",
+            "published": "Thu, 20 Aug 2026 07:00:00 GMT",
+            "text": "Reported Saints target Ahmedhodzic completes transfer to Championship rivals Daily Echo",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Darren Mowbray Departs the Dons - Aberdeen FC",
+            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0zUmdPZUh6cmFYX2xWNVBRMDJIbGtKb0pqa1ZWLTkxeEF0TDBCN1M2aUQ2UDhBODlwUzRPOGUtZkQzdkpWUGlvQU1VM3psd3NHYzNnS0IzZW5EYV9TVF9XUmRGOXhKYzlWdkRxM0Rn?oc=5",
+            "published": "Thu, 09 Apr 2026 20:10:40 GMT",
+            "text": "Darren Mowbray Departs the Dons Aberdeen FC",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Women's Report: Burnley 0-5 Saints - Southampton FC Official Site",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaDNwdXpySDJJU2IyeUVSbTE5R19pTkpNVFRVM3dxQzUxeXNJb240aEtrVm9seDM3OWFWMzNWV1JJVDBibUxwcDI4S2dWWUpra3JiM1VJQW9haVN5TjJUdk41RTItMDdONEtmMDFHd3ZPazBPNm96VjlobVBuMVRTc0lqcTg?oc=5",
+            "published": "Sun, 15 Nov 2026 08:00:00 GMT",
+            "text": "Women's Report: Burnley 0-5 Saints Southampton FC Official Site",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Everton FC deducted 10 points by independent Commission - Premier League",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBhWUxVVkVTOWVPMFhmZ19McnpXMlR5Tl91aTFxN0UzUm43WUZVS1F2QjNRWG1kYmJfbzkteF9jb2FmNnFrckQ3VFlRUHl5b1VybVJnQnhVUEs?oc=5",
+            "published": "Tue, 14 Jul 2026 02:43:37 GMT",
+            "text": "Everton FC deducted 10 points by independent Commission Premier League",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Southampton 0-0 Burnley: Report, Ratings & Reaction as a Goalkeeping Masterclass Splits the Points - Sports Illustrated",
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOGVxR1R3eGdncTlxeVdRWmxESmpwZU9SclRqMEF2WlFQSkZIaVRSclNvQ3dxT1M1SGs0akNrdmpKdC1GUVNQMng1dFY0dHlkWFR2R0RPbm9RRGtqbEtFUGNHUTNSUjBOWHRyNW00R1dMTmZxU2lnTlJ5SUkxY0pZYWstb3JRaUYxSW0wamJ3a21tVl9YTlFTWXlNSVJEYzVNUmF6ZWRlTlBRbUY0YTFrbWNsQWtLN1RmemdYTjAyaw?oc=5",
+            "published": "Sun, 12 Aug 2018 07:00:00 GMT",
+            "text": "Southampton 0-0 Burnley: Report, Ratings & Reaction as a Goalkeeping Masterclass Splits the Points Sports Illustrated",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Another point edges Everton towards safety as Leeds and Burnley stagnate - The i Paper",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOS0paUUJadlRUNGtuNGhOemNDblh2WU5SY0h3ZDdWOUkyUVVHa3FlcWE3Qnc4WVJFWTFSWTVYaWpsc3g2bTNQcmpKQ3Bmajd1Wkp0YUgxN3lIRXhnVDd5ZWhRbl9ZbWcwTHRHT1VUckdUbVhpLUFVSk9faldoUDI3dFk3eUN0aTVYbHhRWnJkMnUxRnpIcDl5NFIxSFRNanVBdkRodnRPcGtYaGV0UU9YbFBLZ0dqcnc1?oc=5",
+            "published": "Tue, 10 May 2022 07:00:00 GMT",
+            "text": "Another point edges Everton towards safety as Leeds and Burnley stagnate The i Paper",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Southampton FC - Record vs Burnley FC - Transfermarkt",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNHRmQWFkM0pFa2ZVNUlBUk5NZ2pmU3dBTmN4OVhhZTZoNHctakVKQWJ4a0dIRlV5WVo4RkR4WUlYOTdoMFlMeEJva3g2RWxNQVJhT2ZSdER3NjJJRmhuanJQMEh0anZrbXdZUXIxVlB1Yl81cDFvUTFPTzZveHc5NEZDS0Y?oc=5",
+            "published": "Tue, 31 Jul 2018 07:51:49 GMT",
+            "text": "Southampton FC - Record vs Burnley FC Transfermarkt",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Southampton vs Burnley - Coinbase",
+            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUDVuSUViVkNrYWV4RnN5eTVBM3E3OG4yV1JmYm1GLWFmaV91MHBrNVZlN09ReEROWGZyc1dLeTk3ZzIwSG5YczF6YVA2aGtuMElZLV9PVUU1UzEySDR6WUo0TWhRZzlmaTNXVTBnb1NmSkYzV19uZzVMcXZRdzBYV280SldfWHEtaFVmc0M4Qk53SGhESkRPOFloQlJydXNCQ1VSMTBlSG10ZHFYc09DTlpLdFdNMVBsdGhseDgteTVjbWV1MGF1MmdLWS1lbGpHeE5LdA?oc=5",
+            "published": "Wed, 09 Dec 2026 07:58:36 GMT",
+            "text": "Southampton vs Burnley Coinbase",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Southampton vs Burnley predictions and betting tips: Saints set to make home advantage count - Squawka",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaXA3WGhWMWg0WFJ2ZkxNQmVSSVRBV2NmLVlMTk4td3g4WHFwbzhLcnNwcDMycXJPNzBVSGp2QmdBR2JMSHhrTjFSSE0tRHZkTTYxR0M3Wk55WFY4MC1WWTN0YjB5clFhU1NRZlZtazY1UnJiRk55bUtOUF9wTzI4US15NU9ka1lrVkhoM2NUYWVaQ2VaN0QzRWVSUVpGQWs?oc=5",
+            "published": "Mon, 07 Dec 2026 14:51:44 GMT",
+            "text": "Southampton vs Burnley predictions and betting tips: Saints set to make home advantage count Squawka",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "December 9, 2026: Southampton vs Burnley Soccer Prediction Market - Robinhood",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdXpBNHhwM0xGZkNnaEtheHh5Rk1Wa3E5MHNYUlZoOEJVV0J4UGFKblVvM2RBb3RzakJvZGJEbUJQbEVEWW5ONWtFVTJsZnNLejBmbnFuakF1QlBZeTJTOXhweFJBd05vX3hramFGTHR6elZkTXJVeVEzaFNoN1RsenRBUlNLendtMnFBYmx3RjBWOXUybG9GNUJ6bzg?oc=5",
+            "published": "Wed, 02 Dec 2026 01:17:02 GMT",
+            "text": "December 9, 2026: Southampton vs Burnley Soccer Prediction Market Robinhood",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Southampton v Burnley confirmed lineups and team news - news.bet365.com",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcjhwYmVaeHAxS1NPeU53TzVjQmg1YmFqRVB1MzMwMlhodzc5NUZDRUd4T3lsSmRHZzJPM2lLd1JfNDFReXkzWWI4UWxGY2FDQW9lNkptcDNwaXJGcnpxTU5aZUtqODd1aDE4a2FnaGxQX3VOZHk1ai1RWjhHaUNzN3ZQbEZFd1N0MTE1dXhjUnpsbzkwSUd2RXRkbEhIQW56dGtHMUNYQVY0QWQ1Qk5fNg?oc=5",
+            "published": "Wed, 09 Dec 2026 18:47:01 GMT",
+            "text": "Southampton v Burnley confirmed lineups and team news news.bet365.com",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Women's Subway Players Cup Preview: Ipswich vs Saints - Southampton FC Official Site",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbmVXNlBSVTJYNDZnS2RYakRWc05pOGF2N3owdkZJeU1NSTJ4XzF3R0NYdGRLdW1xdjQ5OWc5OFZGbXdHUmxJLWVtX0REaHFhS0pzUk44YzRrMlFHMHdUbEVQNmJfSkZQN2RNYjdZNzFYd2c5VFhqOG11UU9KaGVMalFZSEZQQnFiZklScVZUSHVMTk44M1RRYndocnJ1UQ?oc=5",
+            "published": "Sun, 22 Nov 2026 08:00:00 GMT",
+            "text": "Women's Subway Players Cup Preview: Ipswich vs Saints Southampton FC Official Site",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "2026/27 Championship betting tips: Title, promotion and relegation predictions - The Independent",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQWdGNVFQanBpRmVUOGxIQ1B1OWl4dWE0dllIX2pMYy1nUTNIYWE5eVpQWHI0czdKQ0tNS3dsbTJXTU1xNy1xR0paYkdfazB5TDlvenU5T1FLOTFKX3M1ak1VRUwxLVdDb2dLUE52a3FHVUJORWQ5MmlZdjBibFpXYUVlSGtwdTc2Z0pKVU05S0tJMm9YeE40?oc=5",
+            "published": "Thu, 06 Aug 2026 07:00:00 GMT",
+            "text": "2026/27 Championship betting tips: Title, promotion and relegation predictions The Independent",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Southampton vs Burnley Prediction, Betting Tips, Lineups & Odds | 09 Dec 2026 - Sportsgambler",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNFpYMnJyT0xTS19oRFFqQVNsc0xiaGUwR3ZQT0tzUjFrRE5LNTU0c2U1VU9aRGZ6b2NlUG5pZmptNmVJWjhpWi1BUy1laEluNmFkZ2V3YzRmUFdVcEtTcVRsbGM5V2M0NnJ1VHIyQlQ3RlZQaUpnVGtLWXYzUmFSOWpBdE5QUGxXeVhoN0VfQmtKVklseWlwVnBfTWRnWHRmclRXYjhFZGt4NTNaN2hJ?oc=5",
+            "published": "Wed, 09 Dec 2026 20:02:23 GMT",
+            "text": "Southampton vs Burnley Prediction, Betting Tips, Lineups & Odds | 09 Dec 2026 Sportsgambler",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "‘Another loss’: Southampton vs Burnley predictions - The72",
+            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBPdHlnblVpSFpQMnZ1a3dfVWpVYW1uVUEtRVdTWmsxelhxanJiS3BmYjFXa0VuYUliTEFPWlZHbVVzaWZOMklSNzhwM2MyZGJlRVJPbDIzbXJKb3kwSnFhVXN0M2x6dkl6N1ptdzFJenBENk9C?oc=5",
+            "published": "Tue, 08 Dec 2026 08:00:00 GMT",
+            "text": "‘Another loss’: Southampton vs Burnley predictions The72",
+            "language": "en",
+            "sentiment": -1.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Southampton FC - Burnley FC betting tip & best odds | 09.12.2026 - Futbol24",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbEw0cS1rdnQxQWhfaTJFeEJhNzNObW1BdmpnNUFXU1U4OVRSQUhQWXRQR2MxNDlvU0ZMejdlRFdSb0k4bldZdEZhejkyVExWb0JNWjVQQjZGWGg2QmRiX05HX3lxcmdvTzRhNEtWUnhjVi1vWmZ1NldITGQwSHNrelJ5YXpNODF1Qkg5Z2F1NXZlQmxTOERhTXQ3SQ?oc=5",
+            "published": "Wed, 09 Dec 2026 19:08:41 GMT",
+            "text": "Southampton FC - Burnley FC betting tip & best odds | 09.12.2026 Futbol24",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "‘Really impressed’: Burnley vs Preston North End predictions - The72",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBfREpGVDZHQU03dVRDXzJRLUQ2VDhPbmQwSE1VMnJ4TFNPWE9jdXA2TG53Wl9Velo5WXBReHQyOFZpaHZJVF9TVVVzdy1acldPV25JQXJkOFpORDlIVkw4Rm1nMmpXeERZaVZWTlAzOGxEdHREUXBub2t3V0s?oc=5",
+            "published": "Fri, 04 Dec 2026 07:35:00 GMT",
+            "text": "‘Really impressed’: Burnley vs Preston North End predictions The72",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Sheffield United FC - Burnley FC betting tip & best odds | 12.12.2026 - Futbol24",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZENKaDdIVFZGU2NLdWhOT1kxazNFaWl0Wjhhb1BGd2xGQjVuYkNiMWlkZ3lfUXFNNzlibUw1VW5HUXBKMldWYTZuV0ppOTJrLUVTSXpqVUVPQXBFZkl4MzcyYkNXNzlHS2FaZXpaTW1ESTkzSE9Lc3dzdzVjaHAtSW9XaU9sQUZYSmxpaWJjcFVUdC12WG1lRHo0MFdNREVYVVE?oc=5",
+            "published": "Wed, 09 Dec 2026 12:54:40 GMT",
+            "text": "Sheffield United FC - Burnley FC betting tip & best odds | 12.12.2026 Futbol24",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Cardiff City FC - Southampton FC betting tip & best odds | 12.12.2026 - Futbol24",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORFdmUU1UcjhxOVRXLTM1SXdJRTVVNXBxeUhWaDRFZGZpeWVaMEF5UmJId2RQZjZjNjZhR1dDUWx4TnZBc3h5aXM4TWhEWVk4Q0NkcDZQenJKcnFHTk16Z1lfV1V4Mnd0enBjUTNwaUR0c0g1cFlManhSb2hLci1SaW9BNV9yWlJjVWlVbFo1bjI3c1NVV21meV9QWk1wWWZ6Rnc?oc=5",
+            "published": "Wed, 09 Dec 2026 12:54:41 GMT",
+            "text": "Cardiff City FC - Southampton FC betting tip & best odds | 12.12.2026 Futbol24",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Why Is Rodri Not Playing Tonight for Manchester City vs Everton? - Yahoo Sports",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONng1ckZxaWpOanEtVlNiU0RXOXFZcDhLYm9hUVZmbFlXREdkd1Q1OWs1aTRseXljSjBIOENEa2RvbW1NbVlNMVVCcnE4LWFMQmtjcUdXM0VzNnZtVTJrV3ctaHd0S3ZSZ0xvX2hlcXJ4UVVuQS01M2RKVmwyRFM1WFh1cGQ?oc=5",
+            "published": "Mon, 04 May 2026 07:00:00 GMT",
+            "text": "Why Is Rodri Not Playing Tonight for Manchester City vs Everton? Yahoo Sports",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Sunderland injury latest: Mike Dodds issues positive update on long-term absentee - www.sunderlandafc.news",
+            "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPa3g1eFA0d3V4MGNGTXc3VGV1dnpwODVNWENJM1B6UnJZdUQwak1HOGVIcTlGTkY1emFtRmxiWFdYYnlFRncxalg3dWJwNVpZX3p6STJtRTM0Sk4xb2ZoN1ZvQ0ZuZlZ6VUpUenB3Rm1nRjdHY3h5cDJHWlpud3FqeTZMY1lXT2xNMDB4WEozVkFybTZ1eW5kQko0bTBQajRqXzVydWVmaVlqc0o4X1ZVTEZuT09pb3gzVnR3dEd3NUVPX1BhMmp6YnJNREhhTmZ1aUx5RmtiWkV2b1hSbG10UnJqT3Zob0RFUUE?oc=5",
+            "published": "Fri, 12 Apr 2024 07:00:00 GMT",
+            "text": "Sunderland injury latest: Mike Dodds issues positive update on long-term absentee www.sunderlandafc.news",
+            "language": "en",
+            "sentiment": -1.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Southampton vs Burnley Lineups | EFL Championship · 9 Dec 2026 - YSscores",
+            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1uYjZyOWdDVXV3d2N6bjE1NWMwZnRKa055eGo0QktjZTQtaE84cE1Tb1ZDOWFBOWY0bXlhWGZVazAyck9kZ3pNc1VDV1RHUjI3TGQ3X25kZHJUQTI5aUYwdF9xbmx5dF9uT0djZ2V2RG8xZzNJN3k2Vk1xZw?oc=5",
+            "published": "Wed, 09 Dec 2026 18:47:02 GMT",
+            "text": "Southampton vs Burnley Lineups | EFL Championship · 9 Dec 2026 YSscores",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Injuries have torn through QPR's defence - who should Julien Stephan start vs Wolves tonight? - The72",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBaWS14OFB0c1VpRUpTdTdzVU9Dak9fS2czVTlERExjdkNKSHQ0WTFiMnFBendaZ1liOTgwTU1abHRuR3Y4MHRKd0UtamVuMTRQZVk3aWlLUUV0bTNzV3FVbTB4OUNvUUVaWUxFUUsxZlJsU1FWVHdJWEloQzR0Zw?oc=5",
+            "published": "Tue, 08 Dec 2026 10:34:00 GMT",
+            "text": "Injuries have torn through QPR's defence - who should Julien Stephan start vs Wolves tonight? The72",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "QPR deliver injury latest with loan decision made as nervous Jimmy Dunne wait continues - The72",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQXlrM0Z0dlc5WUVLS0toZzBfUEY2b3BZdU1RaXVDbm1pV2gyVlg5dmg2WVpGUE9CRUpYMXZDS2hJbElrMEtsbGZPbG5ZNno1bExfSGZwSG9nRkJGZElMV0pVYml6dmpmS0IxUnRwMWhJUHBVNlRlQm9oVnlJVEpOZG1pd1QwTy1l?oc=5",
+            "published": "Mon, 07 Dec 2026 13:51:00 GMT",
+            "text": "QPR deliver injury latest with loan decision made as nervous Jimmy Dunne wait continues The72",
+            "language": "en",
+            "sentiment": -1.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "John Eustace confirms extent of David Ozoh's injury after Derby County fears over significant blow - The72",
+            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPczhQTEZSM0R3dVB1WjNneVp3cGVRZmJfUUI5UDRzMExfV21RTmtEOVFFbDRJdV9TcHpmc2JidzRsQ0xpd245cXF1NHpYQ1ZPRDN3UUZjRUZHWDRxMlA3ZXN3WUdXMDdQTDdMajMweVJtWFMzNW41SlVkQ2lWZzF1R0Y0b2FGdw?oc=5",
+            "published": "Mon, 07 Dec 2026 15:27:00 GMT",
+            "text": "John Eustace confirms extent of David Ozoh's injury after Derby County fears over significant blow The72",
+            "language": "en",
+            "sentiment": -1.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Birmingham City will be without Ethan Laird for six weeks - Who will replace him? - The72",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQWk3aF9tcnZTaFFuUTJHZXpaRWhRMHpGWmlVR3IxTDYtWmRIOTIyMS1hUVpmdl9SU2ZWRjlCRUpESzlKZzlDWVpSbFhNdUw3SktXdHZPM2J4WkxvU0N4ZFlVbHp2enp1QUtlczNjeTJ1bndyclYwcmxxM3owTWRXSV9LRklJM0s4Qi0xSUZzeWVtQQ?oc=5",
+            "published": "Mon, 07 Dec 2026 17:44:00 GMT",
+            "text": "Birmingham City will be without Ethan Laird for six weeks - Who will replace him? The72",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Wolves star set to miss Southampton clash despite Cesar Peixoto’s reassuring update - The72",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSEJMdW45ZUNyMTJmYVFHakI4WHRpeG96NzNGZWs4Mm1WeERBT2NXVjZVY2pqM1kzZlhCSnNxNXQ2SDk1OGZJZVVzSEJ3LWpPZ01sbkg3Mk0tTEkxbE42ajlFTEJNSzQ3aUtoWWpwVGZUYllqaVJuY29VV2pPTFNleXdXU2ZEc25jRTFYOHBIaDF2Ync3NDc3eF92OA?oc=5",
+            "published": "Fri, 04 Dec 2026 15:26:00 GMT",
+            "text": "Wolves star set to miss Southampton clash despite Cesar Peixoto’s reassuring update The72",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Blackburn Rovers sweat over key duo's availability against Burnley, but influential star is set to return - The72",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQb0NnYUVCOTJtV1g3bTZTeDZmQ3Mzd0tfZmt5Y09Pd18ySW92YUpPeEMtZFlscnpDU0xJblUwb2FtaVM3VGVqLTFpTmxRNDlLRVVLTTA5Tzh4Tm80eWpPMDZ3eVlMSXRoTDdPc0czeFYzYk11YmNUUGhWOGhYdUFOOVVOUEhKeXBQVC0xRXJB?oc=5",
+            "published": "Fri, 20 Nov 2026 08:00:00 GMT",
+            "text": "Blackburn Rovers sweat over key duo's availability against Burnley, but influential star is set to return The72",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "England team news: Predicted Nations League line up vs Croatia – FOUR stars withdraw - Daily Express",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSnJXQUsxcFhqMmlxdjl6RTdKYzJBbzlpUEVzWVVTeEp1MnpkdlFLS1htdmE5eUl4RDAwY1c1bjlPTlJtUlNjZUVxbWc4T1k1YXdlMU43eHFLaXRXck5RbVFMVGVhT3dsSEJycExidU13ZEcyNnl6cFBlbmJ2UDBKSHNCWF9icl9JanQtZUZfaWVZbHFHUHViYTdEMWZyUdIBowFBVV95cUxQMW9xa0F4Z0g2d0VsUktFYkE3X3l4WTJreWdscHJveFp1TGZrRFVVaW9BUVl3WXlXeVNTS25vNFJUNXQ0LXN2aFphYjRETkd2RS1KZHA3T3R0cjYzMFd6NlNHMEtZZWdxNmFQTWlFU1hPQmVEenVERWFJMTZtSnBMNE5qMWFxWk9kZVBGQWo1Q2RXQmJOVGtuLU54cDlCekhNdGo0?oc=5",
+            "published": "Fri, 12 Oct 2018 07:00:00 GMT",
+            "text": "England team news: Predicted Nations League line up vs Croatia – FOUR stars withdraw Daily Express",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Southampton should line up new loan exit for 2025 signing before the summer transfer window ends: Opinion - The72",
+            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZjdEUGh0aHVhLXdLMjNoSk1MX0p3M2xDeTRUaXRVVmZiajNYalJXMlh1WGZjLWg0dXNyLS1Vbnk4N1p4WVR1cXRKSFpZZ2htdkpfT29CbC05WTFZeVpvZG5ic3UtM2RuMWxfQzFwZERkbjFqUGVzSkV6bUZOZ0lpdQ?oc=5",
+            "published": "Sat, 29 Aug 2026 07:00:00 GMT",
+            "text": "Southampton should line up new loan exit for 2025 signing before the summer transfer window ends: Opinion The72",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Birmingham City to assess 22-year-old ahead of Millwall clash amid injury worry - The72",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaXY1Wl81Q0JYU21kRjhOU3Y4WC04YXl6WVhCRnQ4ZnpYQzkyWl9NeDU1SU5mU0pvSWVWbndjcElSZzlFWHJoR0VHTGR5c3ByS2ZIc01BYWh4X1Y5Z2NyMmFpM253dC0ybExYRTMxcTYzRTlVNzFBZkdxSHNSZDVLRmg2Y2x0MDgzTWVDVU1BNTU?oc=5",
+            "published": "Mon, 02 Nov 2026 08:00:00 GMT",
+            "text": "Birmingham City to assess 22-year-old ahead of Millwall clash amid injury worry The72",
+            "language": "en",
+            "sentiment": -1.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Middlesbrough injury update regarding summer signing emerges - The72",
+            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdEFIbHFONWg1NXN6QjVCcUVybWFOZEtsbkExT2t1SlEwU3VuR2xNMDZDV0VJZ1ppd29KNU82QUJfc3dWbzRjNTdSUVAxbTdxNHpOQVEzOFFVQ1Y3UzBRaEViV19nRW9PZVg5eVRueHVLUXVZYWxmYmJjVVZwNkZDdQ?oc=5",
+            "published": "Tue, 16 Dec 2025 08:00:00 GMT",
+            "text": "Middlesbrough injury update regarding summer signing emerges The72",
+            "language": "en",
+            "sentiment": -1.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "McBurnie decision made: Hull City team news and predicted XI to face Charlton Athletic - The72",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSlM4dnJBYVlaN3dUNk9Cb0xoUy1NVWNOY3U1d2VuYlpGSVgwaEQxZFhONGMweU5qRTdxOFd2UXJSdWRMcTRDYXJhanAySTd2ZlVHT3lBNC1uM0FUWjd5dGpqbTlHcVAxZkVNMXFhc2w4T255VTlic0hmRWVXWms0eVFoU25RbDloT1E?oc=5",
+            "published": "Fri, 24 Oct 2025 07:00:00 GMT",
+            "text": "McBurnie decision made: Hull City team news and predicted XI to face Charlton Athletic The72",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Southampton-Burnley biletleri nasıl alınır? Championship fiyatları, maç bilgileri, son dakika satışları ve daha fazlası - Goal.com",
+            "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNR1ZvWTFzWmV3OW1JR0dDb3ozbzV4c2dNTUJ3YjZBb05RT2hxaTlycHJ4eVRKMEp3S2lCS1RHeVlSNXVCRWNBNkNHRFFVcVFMM2k0X3FUSWljUkdWRDFsd3lUdW1CT25MV3I3QVpYVDluSlFITGd2WHp5QmhkMWtZNEJ6VWNLSHY0dnNmMWdGaVhqeUhLVDdtWTZVZS1VZ0owV1RhUUFGTXZxLTg3SDc2LVpkN0tyZ2pqeHdEb084emZ0MkJmQi1NSVRrR1NyLXBrbkpnSkFJbkNMVHhUT01EazlZU2Vhem1IejVKTDNwc1FWTW9hM1NMd3FTUGJ0Z3FlM3hKdTc2T2RlVWk4ZjM1dFNXRFVHTHJ4MEpPZg?oc=5",
+            "published": "Tue, 17 Nov 2026 08:00:00 GMT",
+            "text": "Southampton-Burnley biletleri nasıl alınır? Championship fiyatları, maç bilgileri, son dakika satışları ve daha fazlası Goal.com",
+            "language": "tr",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Chris Wood - Tüm goller - Transfermarkt",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5LVlZYVVlZTjdRM2VUOUk4bUVYX2tTazZjU250NXdaZ3AwSXRUdFlwSTFPUzFrOWx0TTRUbzI1X1FUeEstRlF6TWgyamRvdEJFQlBEc3p4aThQa2Vlajk0eF9ud1RQLU1fRTVOLWEtMlJGVmx5alE?oc=5",
+            "published": "Wed, 07 Oct 2026 07:00:00 GMT",
+            "text": "Chris Wood - Tüm goller Transfermarkt",
+            "language": "tr",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Nathan Tella - Sakatlık geçmişi - Transfermarkt",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByZHE5cThPbkdaSE5SZlhhaG1MMEhBTklJY19yckhOemdQVVpObUlMRTcyaHMwc2NYck4xTWxmNWg4U05tYmo5STNfVnBqeDZmNkNvbmllSk1fN05uOEVmNmF6YXdGOTRDV3ptanhaSjhlVHNmYWRMYlhCX0VuZw?oc=5",
+            "published": "Wed, 27 May 2026 07:00:00 GMT",
+            "text": "Nathan Tella - Sakatlık geçmişi Transfermarkt",
+            "language": "tr",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Burnley FC (İngiltere) - Sonuçlar, İstatistikler, Kadro, Fikstürler - FootyStats",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VNnhjVUZwUHRLMGRuWldOWEM1Ri05YTV6MGdDaXNLWmY1TnVRWmU1cm9ZMFQxVHJRZG0xM0RzZlVFbFBkMGtydzU0cHhWVXczd2ZydjN6RGR5Zw?oc=5",
+            "published": "Fri, 04 Dec 2020 13:29:24 GMT",
+            "text": "Burnley FC (İngiltere) - Sonuçlar, İstatistikler, Kadro, Fikstürler FootyStats",
+            "language": "tr",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Birmingham City FC (İngiltere) - Sonuçlar, İstatistikler, Kadro, Fikstürler - FootyStats",
+            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5JWXVKVEQyLUpsQ1ExSFl5MFQ3MDM0TF9hRG1KOFp1M09MYXJocWVVWWVZVjZpRjFHTzdObkgwMmV1eUJGNFU0LTV2eGlkSTd1MHpQQXl0aFRocFZTUkhjbnZUQ04?oc=5",
+            "published": "Sat, 05 Dec 2020 21:54:11 GMT",
+            "text": "Birmingham City FC (İngiltere) - Sonuçlar, İstatistikler, Kadro, Fikstürler FootyStats",
+            "language": "tr",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Tom Heaton - Transfermarkt",
+            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMXRtZEMyaE8tazdiVi1aM29iUjg1RTM2cktQSnJ3LUNaVkkzX1Q5Sk4zNkg4YmQ2dVpOMURTU0hRRXhHbTMydlNwQkhJRzA0VENhSWxYOV9DejhOUnBUR3lPTDg5UERXQ2VMQUdlVVRueU1jN2FkUkRCVVRQM1VfSg?oc=5",
+            "published": "Wed, 03 Jun 2026 07:00:00 GMT",
+            "text": "Tom Heaton Transfermarkt",
+            "language": "tr",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Bolton Wanderers FC (İngiltere) - Sonuçlar, İstatistikler, Kadro, Fikstürler - FootyStats",
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xUUxEbF9XWmVZd3FDZjdpV0d0SS1VV3ZRcXRoLUhCa014dWEyM1h4VG10VVFzdGFwaWZDb254WUhIMGhuNzFyM0ZfRHVZSzlLdTJJdmx4eTBVR1ltM0xYeFNZaDlaZw?oc=5",
+            "published": "Sat, 12 Dec 2020 21:29:26 GMT",
+            "text": "Bolton Wanderers FC (İngiltere) - Sonuçlar, İstatistikler, Kadro, Fikstürler FootyStats",
+            "language": "tr",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Southampton FC - Transfermarkt",
+            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBKWF84eDhzSlJZWTdVTV82aFpEOFVScjhWV1lXa09aX0RJb1R5dEVfMUJ5MVFybFlqNHRNeEdBTWt2SGRnWmhsWVc2QUlZMlZMcDBHTEJhczd2c2FOWUlPWmg3blFoSm0xS0hJRlZxck9KRXBrMDJBcQ?oc=5",
+            "published": "Fri, 24 May 2019 11:42:48 GMT",
+            "text": "Southampton FC Transfermarkt",
+            "language": "tr",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Premier League - Yaş ortalaması - Transfermarkt",
+            "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNd1RaWkJwZkV0TmFRcHRjUnNLaXJkQ2ZyYWZSN2NyMEE2S2M4UXp5UVkzN0VMOUdtVEFTTGJyRm9xWmlLRVlkd21hSEM1VFJieU1TSzhjb2oyWHJNVkJRLTRJekFKcV9va2RoWk5HNkJ2ckFFR180VlkyWm0ySUdieHpHUmlMWmpsZHotUUJGVzlwREFCR3ZGWC0xY2FlTks0RXNwQVVHRVdwT1VzZ2QyMlMyYVQ0a1JXWFEyYXZJMUNEQU9fYWlVa3RsVWlqNkV4b1JfYndVek5HUks3MHNmVDZZZTlVbFNrSG9LMkp3QlBZQ2FFdnNQUldKN3ZFbHZDamlwVm11aXZMNEE1?oc=5",
+            "published": "Wed, 21 Jan 2026 21:21:27 GMT",
+            "text": "Premier League - Yaş ortalaması Transfermarkt",
+            "language": "tr",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Burnley FC - Transfermarkt",
+            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5TQXlCZnlmSF82N0xYUm1TUlhGRU9qaVZQWS1IUnIxMlJuX2Z4TkFQUXVlSzBDZDhReW92UjJ3VGtXandEdDVkU3d4SS16WXYzOTZNNGp3TUZFdGhNb3FFUUZkSGh0Qms5NW1NWEp5T21rY3dt?oc=5",
+            "published": "Mon, 05 Jun 2017 04:40:18 GMT",
+            "text": "Burnley FC Transfermarkt",
+            "language": "tr",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Burnley FC - Transfermarkt",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBGQW5vZ2tpd0c2cTY5LVg0ckRUR2NXYnJMRHJ4dUFydEs0U3pBeDN4OTk0d1ZRazJaU1lPOEw2N0xZVjBWb011YjI2NmZSTU05ZzExTUdzTUxnYjg3WjJmZEZsX3l6ekFUaGJJb0hrNHg?oc=5",
+            "published": "Wed, 08 May 2019 16:49:15 GMT",
+            "text": "Burnley FC Transfermarkt",
+            "language": "tr",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Liverpool FC - Chelsea FC, 4 Mar 2021 - Premier League - İstatistik - Transfermarkt",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWl9XN19UVmdVSFpnX2VVNVRBOXZhWUw3aF9Sc3ZCSEN2UHFIdi1vTE1ORnhRSGh0cmdPTXBORjk0YkI1MnJzdEN6akJBM1JTTmZNc1gzd0FhT0hCVGVJN0p1WV84R2w5Wmh1TGNtSTFKWjRqVWxhbC1yTlJXZUcwOC01U0JWZzRSblZFX0J5ei0?oc=5",
+            "published": "Fri, 16 Feb 2024 07:15:11 GMT",
+            "text": "Liverpool FC - Chelsea FC, 4 Mar 2021 - Premier League - İstatistik Transfermarkt",
+            "language": "tr",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Nathaniel Clyne - Tüm goller - Transfermarkt",
+            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0yU01WcV9TRmxGdmhnWWFwOXFTN0ZTYXlpdkQyUk1ZaDFLSFh4S2dfdEtNam5LMkJ4WFFFT0JwVHNjakhnMkxPQ2tOWFlrQlJUY0VhdWpjd21uU1lCTUEzMVh4WGVsNllReHNYQThNTE9Rb3Z2cFQ5STJsUQ?oc=5",
+            "published": "Wed, 01 May 2019 09:32:32 GMT",
+            "text": "Nathaniel Clyne - Tüm goller Transfermarkt",
+            "language": "tr",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Nathan Redmond - Tüm goller - Transfermarkt",
+            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBBZjlEQUdmMDNxVW5oZHZXV2lyU3ZybTRzcE5CalFlVGU2eTkxbWltd3I0Um9MZXh6a1dHSFpfYnRTYXkyZ0JUVXVDR25Qb28tYTBRTmlubGdvazh6emx4X3VxYTgwMFBzdDVCRlZfMmJjYlVZM01VMmI4bw?oc=5",
+            "published": "Thu, 29 Jun 2017 14:17:19 GMT",
+            "text": "Nathan Redmond - Tüm goller Transfermarkt",
+            "language": "tr",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Lesley Ugochukwu - Tüm goller - Transfermarkt",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE10SkpqV3BEMHVOaVZSa3MwNVQxUE5BQUNhaS13WkJFZzNIb0ZaWFByVzdLS1k0UHMxZG9UaHlXcmI0eWpJSXFxLVJydDBRMjZoZTdhTW9obGROam1SaUQ3cE5pbVFCcEdoWkw0QnliVzFUdHpXQ1FadVpTdGUtdw?oc=5",
+            "published": "Wed, 03 Jun 2026 07:00:00 GMT",
+            "text": "Lesley Ugochukwu - Tüm goller Transfermarkt",
+            "language": "tr",
+            "sentiment": 0.0
+          }
         ],
         "home": "Southampton FC",
         "away": "Burnley FC"
@@ -988,415 +804,7 @@
         ]
       },
       "htft_matrix": [],
-      "market_analysis": [
-        {
-          "match": "Southampton FC vs Burnley FC",
-          "market": "away_win",
-          "odds": 4.26,
-          "odds_zone": "HIGH_ODDS",
-          "model_probability_pct": 28.6,
-          "implied_probability_pct": 23.5,
-          "market_probability_pct": 19.5,
-          "fair_odds": 3.5,
-          "value_edge_pct": 9.1,
-          "ev_pct": 21.81,
-          "calibration_gap_pct": 9.1,
-          "consensus": "0/3",
-          "confidence_10": 4.12,
-          "decision": "NO BET",
-          "reasons": [
-            "Model olasılığı %55 altında",
-            "En az 2/3 motor consensus sağlamadı"
-          ],
-          "engines": {
-            "statistical_pct": 24.4,
-            "prediction_pct": 21.8,
-            "intelligence_pct": 50.0,
-            "market_benchmark_pct": 19.5
-          }
-        },
-        {
-          "match": "Southampton FC vs Burnley FC",
-          "market": "first_half_away",
-          "odds": 4.47,
-          "odds_zone": "HIGH_ODDS",
-          "model_probability_pct": 26.8,
-          "implied_probability_pct": 22.4,
-          "market_probability_pct": 18.6,
-          "fair_odds": 3.73,
-          "value_edge_pct": 8.2,
-          "ev_pct": 19.92,
-          "calibration_gap_pct": 8.2,
-          "consensus": "0/3",
-          "confidence_10": 3.87,
-          "decision": "NO BET",
-          "reasons": [
-            "Model olasılığı %55 altında",
-            "En az 2/3 motor consensus sağlamadı"
-          ],
-          "engines": {
-            "statistical_pct": 25.0,
-            "prediction_pct": 26.6,
-            "intelligence_pct": 31.4,
-            "market_benchmark_pct": 18.6
-          }
-        },
-        {
-          "match": "Southampton FC vs Burnley FC",
-          "market": "draw",
-          "odds": 3.77,
-          "odds_zone": "HIGH_ODDS",
-          "model_probability_pct": 28.3,
-          "implied_probability_pct": 26.5,
-          "market_probability_pct": 22.0,
-          "fair_odds": 3.53,
-          "value_edge_pct": 6.28,
-          "ev_pct": 6.71,
-          "calibration_gap_pct": 6.28,
-          "consensus": "0/3",
-          "confidence_10": 2.89,
-          "decision": "NO BET",
-          "reasons": [
-            "Model olasılığı %55 altında",
-            "En az 2/3 motor consensus sağlamadı"
-          ],
-          "engines": {
-            "statistical_pct": 23.1,
-            "prediction_pct": 22.6,
-            "intelligence_pct": 50.0,
-            "market_benchmark_pct": 22.0
-          }
-        },
-        {
-          "match": "Southampton FC vs Burnley FC",
-          "market": "cards_under_4_5",
-          "odds": 1.7,
-          "odds_zone": "IDEAL",
-          "model_probability_pct": 60.0,
-          "implied_probability_pct": 58.8,
-          "market_probability_pct": 49.1,
-          "fair_odds": 1.67,
-          "value_edge_pct": 10.9,
-          "ev_pct": 2.0,
-          "calibration_gap_pct": 10.9,
-          "consensus": "2/3",
-          "confidence_10": 5.06,
-          "decision": "NO BET",
-          "reasons": [
-            "Beklenen değer (EV) %3 altında"
-          ],
-          "engines": {
-            "statistical_pct": 62.5,
-            "prediction_pct": 62.5,
-            "intelligence_pct": 50.0,
-            "market_benchmark_pct": 49.1
-          }
-        },
-        {
-          "match": "Southampton FC vs Burnley FC",
-          "market": "corners_under_8_5",
-          "odds": 2.49,
-          "odds_zone": "ACCEPTABLE",
-          "model_probability_pct": 35.0,
-          "implied_probability_pct": 40.2,
-          "market_probability_pct": 32.5,
-          "fair_odds": 2.86,
-          "value_edge_pct": 2.48,
-          "ev_pct": -12.85,
-          "calibration_gap_pct": 2.48,
-          "consensus": "0/3",
-          "confidence_10": 2.72,
-          "decision": "NO BET",
-          "reasons": [
-            "Model olasılığı %55 altında",
-            "Model-market olasılık farkı %2.5 altında",
-            "Beklenen değer (EV) %3 altında",
-            "En az 2/3 motor consensus sağlamadı"
-          ],
-          "engines": {
-            "statistical_pct": 31.2,
-            "prediction_pct": 31.2,
-            "intelligence_pct": 50.0,
-            "market_benchmark_pct": 32.5
-          }
-        },
-        {
-          "match": "Southampton FC vs Burnley FC",
-          "market": "under_2_5",
-          "odds": 2.12,
-          "odds_zone": "IDEAL",
-          "model_probability_pct": 40.1,
-          "implied_probability_pct": 47.2,
-          "market_probability_pct": 39.3,
-          "fair_odds": 2.5,
-          "value_edge_pct": 0.82,
-          "ev_pct": -15.04,
-          "calibration_gap_pct": 0.82,
-          "consensus": "0/3",
-          "confidence_10": 3.0,
-          "decision": "NO BET",
-          "reasons": [
-            "Model olasılığı %55 altında",
-            "Model-market olasılık farkı %2.5 altında",
-            "Beklenen değer (EV) %3 altında",
-            "En az 2/3 motor consensus sağlamadı"
-          ],
-          "engines": {
-            "statistical_pct": 37.0,
-            "prediction_pct": 38.3,
-            "intelligence_pct": 50.0,
-            "market_benchmark_pct": 39.3
-          }
-        },
-        {
-          "match": "Southampton FC vs Burnley FC",
-          "market": "btts_over_2_5",
-          "odds": 1.69,
-          "odds_zone": "IDEAL",
-          "model_probability_pct": 49.8,
-          "implied_probability_pct": 59.2,
-          "market_probability_pct": 59.2,
-          "fair_odds": 2.01,
-          "value_edge_pct": -9.32,
-          "ev_pct": -15.76,
-          "calibration_gap_pct": -9.32,
-          "consensus": "0/3",
-          "confidence_10": 3.54,
-          "decision": "NO BET",
-          "reasons": [
-            "Model olasılığı %55 altında",
-            "Model-market olasılık farkı %2.5 altında",
-            "Beklenen değer (EV) %3 altında",
-            "En az 2/3 motor consensus sağlamadı"
-          ],
-          "engines": {
-            "statistical_pct": 49.8,
-            "prediction_pct": 49.8,
-            "intelligence_pct": 50.0,
-            "market_benchmark_pct": null
-          }
-        },
-        {
-          "match": "Southampton FC vs Burnley FC",
-          "market": "btts_yes",
-          "odds": 1.43,
-          "odds_zone": "ACCEPTABLE",
-          "model_probability_pct": 58.5,
-          "implied_probability_pct": 69.9,
-          "market_probability_pct": 58.3,
-          "fair_odds": 1.71,
-          "value_edge_pct": 0.15,
-          "ev_pct": -16.4,
-          "calibration_gap_pct": 0.15,
-          "consensus": "2/3",
-          "confidence_10": 4.82,
-          "decision": "NO BET",
-          "reasons": [
-            "Çok düşük oran (< 1.55)",
-            "Model-market olasılık farkı %2.5 altında",
-            "Beklenen değer (EV) %3 altında"
-          ],
-          "engines": {
-            "statistical_pct": 60.2,
-            "prediction_pct": 61.1,
-            "intelligence_pct": 50.0,
-            "market_benchmark_pct": 58.3
-          }
-        },
-        {
-          "match": "Southampton FC vs Burnley FC",
-          "market": "btts_no",
-          "odds": 2.0,
-          "odds_zone": "IDEAL",
-          "model_probability_pct": 41.5,
-          "implied_probability_pct": 50.0,
-          "market_probability_pct": 41.7,
-          "fair_odds": 2.41,
-          "value_edge_pct": -0.15,
-          "ev_pct": -16.92,
-          "calibration_gap_pct": -0.15,
-          "consensus": "0/3",
-          "confidence_10": 3.08,
-          "decision": "NO BET",
-          "reasons": [
-            "Model olasılığı %55 altında",
-            "Model-market olasılık farkı %2.5 altında",
-            "Beklenen değer (EV) %3 altında",
-            "En az 2/3 motor consensus sağlamadı"
-          ],
-          "engines": {
-            "statistical_pct": 39.8,
-            "prediction_pct": 38.9,
-            "intelligence_pct": 50.0,
-            "market_benchmark_pct": 41.7
-          }
-        },
-        {
-          "match": "Southampton FC vs Burnley FC",
-          "market": "over_2_5",
-          "odds": 1.37,
-          "odds_zone": "ACCEPTABLE",
-          "model_probability_pct": 59.9,
-          "implied_probability_pct": 73.0,
-          "market_probability_pct": 60.7,
-          "fair_odds": 1.67,
-          "value_edge_pct": -0.82,
-          "ev_pct": -17.9,
-          "calibration_gap_pct": -0.82,
-          "consensus": "2/3",
-          "confidence_10": 4.9,
-          "decision": "NO BET",
-          "reasons": [
-            "Çok düşük oran (< 1.55)",
-            "Model-market olasılık farkı %2.5 altında",
-            "Beklenen değer (EV) %3 altında"
-          ],
-          "engines": {
-            "statistical_pct": 63.0,
-            "prediction_pct": 61.7,
-            "intelligence_pct": 50.0,
-            "market_benchmark_pct": 60.7
-          }
-        },
-        {
-          "match": "Southampton FC vs Burnley FC",
-          "market": "first_half_draw",
-          "odds": 2.26,
-          "odds_zone": "ACCEPTABLE",
-          "model_probability_pct": 36.0,
-          "implied_probability_pct": 44.2,
-          "market_probability_pct": 36.8,
-          "fair_odds": 2.77,
-          "value_edge_pct": -0.8,
-          "ev_pct": -18.54,
-          "calibration_gap_pct": -0.8,
-          "consensus": "0/3",
-          "confidence_10": 2.78,
-          "decision": "NO BET",
-          "reasons": [
-            "Model olasılığı %55 altında",
-            "Model-market olasılık farkı %2.5 altında",
-            "Beklenen değer (EV) %3 altında",
-            "En az 2/3 motor consensus sağlamadı"
-          ],
-          "engines": {
-            "statistical_pct": 37.5,
-            "prediction_pct": 36.4,
-            "intelligence_pct": 32.2,
-            "market_benchmark_pct": 36.8
-          }
-        },
-        {
-          "match": "Southampton FC vs Burnley FC",
-          "market": "home_win",
-          "odds": 1.42,
-          "odds_zone": "ACCEPTABLE",
-          "model_probability_pct": 57.2,
-          "implied_probability_pct": 70.4,
-          "market_probability_pct": 58.5,
-          "fair_odds": 1.75,
-          "value_edge_pct": -1.24,
-          "ev_pct": -18.72,
-          "calibration_gap_pct": -1.24,
-          "consensus": "2/3",
-          "confidence_10": 4.75,
-          "decision": "NO BET",
-          "reasons": [
-            "Çok düşük oran (< 1.55)",
-            "Model-market olasılık farkı %2.5 altında",
-            "Beklenen değer (EV) %3 altında"
-          ],
-          "engines": {
-            "statistical_pct": 59.0,
-            "prediction_pct": 59.2,
-            "intelligence_pct": 50.0,
-            "market_benchmark_pct": 58.5
-          }
-        },
-        {
-          "match": "Southampton FC vs Burnley FC",
-          "market": "corners_over_8_5",
-          "odds": 1.2,
-          "odds_zone": "ACCEPTABLE",
-          "model_probability_pct": 65.0,
-          "implied_probability_pct": 83.3,
-          "market_probability_pct": 67.5,
-          "fair_odds": 1.54,
-          "value_edge_pct": -2.48,
-          "ev_pct": -22.0,
-          "calibration_gap_pct": -2.48,
-          "consensus": "2/3",
-          "confidence_10": 5.17,
-          "decision": "NO BET",
-          "reasons": [
-            "Çok düşük oran (< 1.55)",
-            "Model-market olasılık farkı %2.5 altında",
-            "Beklenen değer (EV) %3 altında"
-          ],
-          "engines": {
-            "statistical_pct": 68.8,
-            "prediction_pct": 68.8,
-            "intelligence_pct": 50.0,
-            "market_benchmark_pct": 67.5
-          }
-        },
-        {
-          "match": "Southampton FC vs Burnley FC",
-          "market": "first_half_home",
-          "odds": 1.87,
-          "odds_zone": "IDEAL",
-          "model_probability_pct": 37.1,
-          "implied_probability_pct": 53.5,
-          "market_probability_pct": 44.5,
-          "fair_odds": 2.69,
-          "value_edge_pct": -7.4,
-          "ev_pct": -30.57,
-          "calibration_gap_pct": -7.4,
-          "consensus": "0/3",
-          "confidence_10": 2.84,
-          "decision": "NO BET",
-          "reasons": [
-            "Model olasılığı %55 altında",
-            "Model-market olasılık farkı %2.5 altında",
-            "Beklenen değer (EV) %3 altında",
-            "En az 2/3 motor consensus sağlamadı"
-          ],
-          "engines": {
-            "statistical_pct": 37.5,
-            "prediction_pct": 37.1,
-            "intelligence_pct": 36.4,
-            "market_benchmark_pct": 44.5
-          }
-        },
-        {
-          "match": "Southampton FC vs Burnley FC",
-          "market": "cards_over_4_5",
-          "odds": 1.64,
-          "odds_zone": "IDEAL",
-          "model_probability_pct": 40.0,
-          "implied_probability_pct": 61.0,
-          "market_probability_pct": 50.9,
-          "fair_odds": 2.5,
-          "value_edge_pct": -10.9,
-          "ev_pct": -34.4,
-          "calibration_gap_pct": -10.9,
-          "consensus": "0/3",
-          "confidence_10": 3.0,
-          "decision": "NO BET",
-          "reasons": [
-            "Model olasılığı %55 altında",
-            "Model-market olasılık farkı %2.5 altında",
-            "Beklenen değer (EV) %3 altında",
-            "En az 2/3 motor consensus sağlamadı"
-          ],
-          "engines": {
-            "statistical_pct": 37.5,
-            "prediction_pct": 37.5,
-            "intelligence_pct": 50.0,
-            "market_benchmark_pct": 50.9
-          }
-        }
-      ]
+      "market_analysis": []
     },
     {
       "home": "Derby County FC",
@@ -1446,12 +854,358 @@
         }
       },
       "intelligence": {
-        "mentions": 0,
-        "web_score": 0.0,
-        "confidence": 0.0,
-        "sources": [],
+        "mentions": 38,
+        "web_score": -0.1316,
+        "confidence": 1.0,
+        "sources": [
+          "Google News RSS"
+        ],
         "risk_flags": [
-          "web_data_unavailable"
+          "multiple_injury_or_suspension_mentions"
+        ],
+        "items": [
+          {
+            "source": "Google News RSS",
+            "title": "Derby County v Bristol City Prediction: 4/9 Robins can ease the pressure on Skubala - Sports & Betting News - bet365",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX29QcGJhMFVVRUd3Y3RpQS1xSjRzazFNc1NqUEpKNmEweEZ1dFJkY2xHcDIzVkRKd0h1dG9aclBENzBaS2xjZ3lQX0djaVJ2VEJmRTNrZTFCamFwMndZOE1FREF5emI0Z1duaE84NXVNZGVDTUpMV3NTMlZpdFRZRUZyaHFhSGtGRWpYTFY1dnlNZE9HbE1NZEFTWjZHRzN2ekNSaVA1OVlVMHFYMWdZSzhn?oc=5",
+            "published": "Wed, 09 Dec 2026 09:51:47 GMT",
+            "text": "Derby County v Bristol City Prediction: 4/9 Robins can ease the pressure on Skubala Sports & Betting News - bet365",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Derby County v Bristol City confirmed lineups and team news - news.bet365.com",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZi0yS2pDeDRGMkRoSTI0MWMyVm1DRDhFbzYyeGFRT2hlUV9WUnBmeGpfNFBMeXhQNmpLSHpaVUViVVh5MFV5cGRtMlBGa0tkbjIxbWRDeWFEWW5VbmtOWkJvOWdZejNhNkJ6NVo2cmhHWXBvbXl2azNsSy1ka05ZWVd3ZVUtRTdYOTl1MTVTZm1pTlRiZE1fcnFaVDFnSFRLM1RFVnVadlJGLTlTY2F2MUkwUGg4TkZR?oc=5",
+            "published": "Wed, 09 Dec 2026 18:32:28 GMT",
+            "text": "Derby County v Bristol City confirmed lineups and team news news.bet365.com",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "How to watch Derby County v Bristol City: Live stream, TV channel, kick-off time and head-to-head stats - news.bet365.com",
+            "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPWkxxNm1MYWZFODhRbkw1a0h0THYtSWdZak9FWVBnNGdjOWZjUFQ0THdBT3JaSS0yN2V0aTRqQzVYWi04QktqRFhJZzRqSjhXOS1UXzkzNnNGU3FCMGZHVkdpTm9uam1kM09nZVBudk1jMzNpZF9qWVJnYUxwM0p4VXc0b0ZxbHBkZHZyVkt1eWxILXp0TnUweXZvRFJIV19pUXZ1UkJQUTNxUjVrcHhsbkpLQWRzOEVRX3FITXBQVE5YTDd0NmQ0WDB0UV9KaEl5NmkwSGJWMWlPMTdubHhfQVZVcnlXV0x2MG1za3hpMA?oc=5",
+            "published": "Wed, 09 Dec 2026 09:43:46 GMT",
+            "text": "How to watch Derby County v Bristol City: Live stream, TV channel, kick-off time and head-to-head stats news.bet365.com",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Derby County vs Bristol City predictions and betting tips: Strugglers meet in a Pride Park relegation scrap - Squawka",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOWRUUDBqYjg2enYwVE1ycktVcG5fQldaLWhZUzYwVHZNVVB3V3FiS3QyWUx6VllHdXJTV3E1ZzJhblRyVlhrTHRPU0d3UHVLRVNpQmluSkhNM2xULWxaa2I0QVA3dTM3SWFSMWN6eDJBZThhOVFmWE5IQkRPcFpPQ2dxYU14eWRSelJwMGVOQkdpT21YVFRUcWFIZmN2dW9uNmNoTzN4UQ?oc=5",
+            "published": "Mon, 07 Dec 2026 14:51:47 GMT",
+            "text": "Derby County vs Bristol City predictions and betting tips: Strugglers meet in a Pride Park relegation scrap Squawka",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Pre-match Derby County vs Bristol City, Championship Round 20 - BeSoccer Livescore",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5fdVg3T1V2YVB4aHJNY2MxQnUzMDhaTTNkV3YtdkR2RlBzczRNRWlvQm9zMmw5YUxqVjVBQ0dwcWpUdmZQTXdKQk42MU1uVHdWRkZwTW9EOTVnVWhTWHNIV1g2eDdKRW80UEhYRU41eTJadzhKM3VjaEFpRnU?oc=5",
+            "published": "Sat, 12 Sep 2026 12:13:00 GMT",
+            "text": "Pre-match Derby County vs Bristol City, Championship Round 20 BeSoccer Livescore",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Callum Elder raves about Derby County summer signing after Cardiff City display - derbycounty.news",
+            "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTjMzcUlXbFdGMTAtOHVSMFVxMHlJT0ctMDJvQ1g0MDRpdGdEQUlkcFVYbWpPbG9Yc1NvWEltRGI4a0ViSm1lMWVDUGswVTVWeEh3cWRlVTlSZ0RRUmV4c0c5QTlYNnpWZ1Qta0g4bTc5N2J1NnEyZzZ4blNyVzc4Nm5xYmtsNWthSV9KVU5lMmpKa2J4ODJ2UkFLMGtHUHdkYjhpM0l0UHJOQnYwUWtnNkFNX0NvUkRXX21Hd2ZHTmhuZGltemtPVzVvdVBQQQ?oc=5",
+            "published": "Sat, 14 Sep 2024 07:00:00 GMT",
+            "text": "Callum Elder raves about Derby County summer signing after Cardiff City display derbycounty.news",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Lots of football left Weimann is relishing chance with Cheltenham - PressReader",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2YWFXWXZqUnp2TjJpSkV1bFhRWHBxTFZvNlV3UUFHcjY1NzRDbnJYX0VjbVJqekpUbnlwMVJLaGJ2eDlkZndTMWhGLXJkcGs5UjBJY0ZmXzhieng2NWxlRDBCRkNKLTRFWmhESl84RjdTcjdZZjZEY3lJY25iYkE?oc=5",
+            "published": "Thu, 20 Aug 2026 07:00:00 GMT",
+            "text": "Lots of football left Weimann is relishing chance with Cheltenham PressReader",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "EFL pundit now makes ‘massive’ Derby County admission amid Cardiff City prediction - www.derbycounty.news",
+            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeWFSOTlsQ0tJZlZaR21fMHlUcEFlNXl6cXlHS25XMnNaWENldlQ1R0w1bU5pVy1HRWxmWkZTbWtoSkFJY1hxNmdKVTczS1hZRGh5RlRyNzNGY241aEROcTZ4eHZkckU1MEVZemZ6alNqSWU5dXVNTEllVG9Oc2gxczNSV1R3NHItWERSZHBzcHZrWmlVSU1IRHlKcG9QSjBNcUdOVkR2UXhYTUVZZjNoWXdQZ1ppVFAycExBX3pJUEltNFE?oc=5",
+            "published": "Wed, 11 Sep 2024 07:00:00 GMT",
+            "text": "EFL pundit now makes ‘massive’ Derby County admission amid Cardiff City prediction www.derbycounty.news",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Kane Wilson buzzing for two Derby County teammates as they respond to ‘confidence boost’ - derbycounty.news",
+            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdWV3aElmU0JacmRtYWpXbDdESV9rZ2l1OXhBdTNDc2Z4VlhxVUJCT2pxUXMxdHlyblR4Y1lybE5NZElkSExoc19tOTNTMW1lZW43S19wYk1HdE96d2xaUUl0RC05Z25BSm9CVy1ELVdjREZjUHJianZxRWk1RnFrd0o0cW9sTWItZWdDUlZ0ZVMxc1lGSzNiWG1CSEIxUDVtVTNPVE5nN0ZvWGtPMXZKUWpsaWxkQnh2Ym5sVnNR?oc=5",
+            "published": "Sat, 26 Oct 2024 07:00:00 GMT",
+            "text": "Kane Wilson buzzing for two Derby County teammates as they respond to ‘confidence boost’ derbycounty.news",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Jerry Yates reveals what Paul Warne made him do before his Derby County debut - www.derbycounty.news",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNU1NwNWJCNVNHbkRQRDZUUkJqVnZrcE41T3haQjRmaHh0c295T09kd25xZjJZVzBESlREN2VlZUtYdl93Wjl3Zl9iZWltci1HYjZ6Sll1ZkR4TElQUm85elJYV28yakRVR18td0NqTGpkbUdGaEUyVnRQaVBNU0VQRV9HQmZKTGMzMUU5Y1FiNjB6WnpfeWF6a2tPNTFPVWJXcXkwdHZIS25ITzA4a0dPS3pB?oc=5",
+            "published": "Thu, 05 Sep 2024 07:00:00 GMT",
+            "text": "Jerry Yates reveals what Paul Warne made him do before his Derby County debut www.derbycounty.news",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "BRISTOL CITY 1985-86 - PressReader",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcl9UQWVWMjlIN1ZuV1BfUC04TVlMdnNld0MtdHFJWWN5NEY4a2FJbDlGMGFjVWNpNGhDNEVtY1piX2gxaVptVS0yNkphX0pIRkRIOTV4OFQ0dHdHX3dWQUdaOUpnMnAxb3lmbTNBZHBjZUxvdEZtWGdKWVRUUkZEMktlNl9xZGhv?oc=5",
+            "published": "Sun, 12 Oct 2014 07:00:00 GMT",
+            "text": "BRISTOL CITY 1985-86 PressReader",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Derby vs Bristol City Prediction, Betting Tips, Lineups & Odds | 09 Dec 2026 - Sportsgambler",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNm9vRUdsU0s2d0N3UzFYaXZjem5STDBEY01WUjdUbmdhY05xQTdrNExoZzRidW5pWi1hLTk2TXdpSExINTZyclViLU4wb3hLVkhEbG1NMUR1cXpaeG9NakZ6RGZDWlFXdThYanZJN0lUN1BZcXJIZlpiSE9CUkMzOUVoVVBraC1pSEhnbTJrSUltYno5WVFWci1wZVV1Z2kzMHAxYnFSTkJ2NXZhMWc?oc=5",
+            "published": "Wed, 09 Dec 2026 20:27:22 GMT",
+            "text": "Derby vs Bristol City Prediction, Betting Tips, Lineups & Odds | 09 Dec 2026 Sportsgambler",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Derby County fans all in agreement about Jerry Yates after Preston, one thing should happen - Derby County News",
+            "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRzNSSHczdmRDUHVCOERZSnZPeXhzOVdvZmdobDdJR2djbTBGUkJ4SWF4LXdPZjZsUEdDSHhwM1cwWlBNUS1HdHh2TmVEVUI3Wl92ck9iaTl1dk9tcnFySHhONGgzaFRvWjNXRUFpdS0tcEsyVERrWlhIckxNTU9jVDYyUGE4OXdiVTBZLUM0aW9HTWRrelhwYWtRM2pDem9LT3IyZzZ5WlhGZk9ZTlN1TDl2TFg4Wi1vbFdHeWg1RmctY2Flamdxdk1fMElHeHhV?oc=5",
+            "published": "Sat, 23 Nov 2024 08:00:00 GMT",
+            "text": "Derby County fans all in agreement about Jerry Yates after Preston, one thing should happen Derby County News",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "‘Both managers need a win to save their job’: Derby County vs Bristol City predictions - The72",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1QQUg3eTdqU2JYbGc2czBvb3BmYzg1QmdraU5GOG5rUkJhQ0tuSThwWUdUdlpiR21SRnpnNUw3TWdYcVg0d2tZRWFJYmdlVzV1cEtncUVnaFZhSndRV1hmTVhfRWRhNEtuN0hSVjJ6cTFVZjdEZHBKckZRWHg?oc=5",
+            "published": "Tue, 08 Dec 2026 08:20:00 GMT",
+            "text": "‘Both managers need a win to save their job’: Derby County vs Bristol City predictions The72",
+            "language": "en",
+            "sentiment": 1.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "What Paul Warne has done to cement his legacy alongside Brian Clough and Derby County managerial greats - derbycounty.news",
+            "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWTc2ZWVLdFhWUWVzTUxEeVEwMkE2anFTSjkzRHBCMHFUd0ctamtST0NabXRoUFdOM1NrSFNEeUxYTlVOV3hUTUxVZG1oSXgtajMwYkJqci1DbllGMlZYcDNYc2NTMmdyMm5VMklkcl9pT2xHUFZiU09vQ1NpaW5LbWtybzRuUS1veExJTjU3TmJtS0lUeVhvTzdlRURCWTBabDU4Z3I4YUdwWWJmUFJoYVhONGZRNXluU3lmRW5JQUF1WG4yVXk4bXNTRi1JMEZxVDBMRU40Nlg?oc=5",
+            "published": "Tue, 24 Sep 2024 13:46:15 GMT",
+            "text": "What Paul Warne has done to cement his legacy alongside Brian Clough and Derby County managerial greats derbycounty.news",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Norwich City vs Cardiff City predictions with Clement sent warning over ‘key attacking threats’ despite flying form - The72",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5TNkNxeHlpbE9kbDVQUHdrbndjMlkwb1lJUWNFenFGRVZSdFNyc21weFo1OWlTeVJYOGhzemxkM2JRVEdnWnN4V2NfcnRyLVBKVG1GS1FCMXhseXJlaGgxdE42NGhra2N4TUc3TnIzUE9uWDBWWFMtVThpcVI?oc=5",
+            "published": "Thu, 19 Nov 2026 08:00:00 GMT",
+            "text": "Norwich City vs Cardiff City predictions with Clement sent warning over ‘key attacking threats’ despite flying form The72",
+            "language": "en",
+            "sentiment": 1.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "“Teething problems”: Derby County vs Lincoln City Carabao Cup predictions - The72",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUS0zQVV3YzVqSFp3cWR1RlZ6aWxRWlBGbUh0YWZ2T2ZKTGFoeXoxRXdiVzByYWpneFBjNFlFdVNoeTZLNTQzbEhtN2dpQ240R181WHNZR1A3TlpTeE83S2RhTHYyUzBIa3o3N1lCQUswZVBwY1phY01zNWxhU3ZwRGFTdHVsdGpl?oc=5",
+            "published": "Thu, 06 Aug 2026 07:00:00 GMT",
+            "text": "“Teething problems”: Derby County vs Lincoln City Carabao Cup predictions The72",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "“Can’t rely on that every week”: Derby County vs Cardiff City predictions - The72",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9hYWxFaDZVMHljQ09XcnR0VkhkQW5fLVd5SUdzSGpGSHpwMkpUSWhWNjJFektLZEtLUkNjUFVXSmlMT1NJbG1WWWkwV0FLY3BLNUphcE1rLTFOTEhqazAteC10X29fYmhTMVdVd0l1VFJKOUFKSmdiakFVZHY?oc=5",
+            "published": "Thu, 20 Aug 2026 07:00:00 GMT",
+            "text": "“Can’t rely on that every week”: Derby County vs Cardiff City predictions The72",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "\"They could struggle\": Birmingham City vs Bristol City predictions - The72",
+            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVEgyWFYzNDBRVmtpUnUyVmF1NlR5OHZPaHBFZk5PRmhfSVhfNnpwVWhMeDhNZjJPOUg1d1ljMmlfcl95TlZWaEhyMDVEbnVKdDV5LVZOOHIyeFNJSjZaVUhzWXgyWWtHbnpsTHZOWUxxOE5Lb1RDRU9TSlhKVFNNeQ?oc=5",
+            "published": "Thu, 20 Aug 2026 07:00:00 GMT",
+            "text": "\"They could struggle\": Birmingham City vs Bristol City predictions The72",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "\"Needs to be something they build on”: West Ham United vs Derby County predictions - The72",
+            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1KQ1lLS3ZZbFJDSk1MWHlSUDBCMXI0bVBrWnpOdVR1cml6LW1TTURSSFVzcEE4WkZuNGRhVVEyRXlpUHBabmRESEduNEE2c2xvWGhzTXZKQ3B2NEdYcjN5ZGJmaHNFRGNsNk0tM0tmWkQ0OU05YWxYdmYtUQ?oc=5",
+            "published": "Thu, 03 Sep 2026 07:00:00 GMT",
+            "text": "\"Needs to be something they build on”: West Ham United vs Derby County predictions The72",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Exeter City FC News - The72",
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE96RVJ0X1Y3RWRlU3B0R0pLRm1GQzd3R09fTmdPQmtESkQwa25HX05WZEprU2k5MW0za2I2R1g5T2tIY21UTU9EX1JnWWNLOEtvNzNzVWhMcUN3bEMtb191M2hNX3pBdw?oc=5",
+            "published": "Mon, 15 Jun 2026 08:16:24 GMT",
+            "text": "Exeter City FC News The72",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "‘He’s running out of time’: Bristol City vs Swansea City predictions - The72",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1YYVNTOFFVR1V5MlVpUEN4QW5BVTFCUEVUQXFSakdXLU5ORkVTQS1rT3NxSlQxdnlaRHdrM2kwcnZIRVFSRW9uanMwWWUwYW9rWWVXT2F0OU00NzlhOGhEdkFBR2pkNGNvczBIYi1sR2pfSU9sQ05tdGZoRkU?oc=5",
+            "published": "Thu, 03 Dec 2026 08:24:00 GMT",
+            "text": "‘He’s running out of time’: Bristol City vs Swansea City predictions The72",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "31-year-old must step up for Derby County vs Bristol City amid serious injury to £4m man: Opinion - The72",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdFRaT3FvQW84a0FaWXhrNmJMV3p1dFBENGd5andXTVRNdjBhaDVvZVUtOEE1aWFmYWYtT2hlZEEyeXZyczVQaTR1QzZmeHVrTnNzVFdqdlh2ZXBMeUw4MlVoV0dhVGYxYU5EUGJ4Unc5UllyZGpva21oZTFXN1ZacGFxdVQ3aU8wY1V0MHJmMjFWaTA?oc=5",
+            "published": "Wed, 09 Dec 2026 08:30:00 GMT",
+            "text": "31-year-old must step up for Derby County vs Bristol City amid serious injury to £4m man: Opinion The72",
+            "language": "en",
+            "sentiment": -1.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Derby County predicted lineup, team and injury news as Jerry Yates unavailable vs Swansea City - Derby County News",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVHhpc255MDE1X3FVQ3RvMWd0WGVWYy1UNlFJcXFCV09qMGVROW9xZG1kcjg2RThwNER3YTU2WEVOMHMxWEt2bGxrVWJvZ1pOTTFQSEFjX0FCcERVeXV3SDVtZFhkNHg0ZVZwaTFNRVNSSEpEZEJJbjIzWThUU0FGNi1JRXBSQWtmczJWeVAyWWprMGpwWXRjejFCbi0xNXVOV0pnaGY1STVZekhuYmY2OEhDcXVFeEtObks5TGIzaDdOTVVzeDNwZ3JEVQ?oc=5",
+            "published": "Mon, 25 Nov 2024 08:00:00 GMT",
+            "text": "Derby County predicted lineup, team and injury news as Jerry Yates unavailable vs Swansea City Derby County News",
+            "language": "en",
+            "sentiment": -1.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "The one ‘superb’ Derby County player Paul Warne must retain at all costs to avoid 2025 exit - Derby County News",
+            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdDItRm1RNUtCVVQ4OXJWZWp3ZFQ3Z2k0ejNpRk1yQjJxbGFGUmdBQXAybkZINGR3ODlpdXhRc1BQcDVpVWJwTDRvaE9MRlJCdW54VkRuNnhqTTJGTFJjY0ktRnVlLUNDd1cxODlXUWJQWlVtM2hDNUpteXJqRW8tZWNMVk1vUGJmeXlPN1Z0OXNyOTVoZm5uNm1nWW1ZdjNwUy1tRmh1WjhHTDFWSDBlaTRXNG8xSm9HUE01Qk45RFBURXRlVUE?oc=5",
+            "published": "Tue, 26 Nov 2024 08:00:00 GMT",
+            "text": "The one ‘superb’ Derby County player Paul Warne must retain at all costs to avoid 2025 exit Derby County News",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "John Eustace confirms extent of David Ozoh's injury after Derby County fears over significant blow - The72",
+            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPczhQTEZSM0R3dVB1WjNneVp3cGVRZmJfUUI5UDRzMExfV21RTmtEOVFFbDRJdV9TcHpmc2JidzRsQ0xpd245cXF1NHpYQ1ZPRDN3UUZjRUZHWDRxMlA3ZXN3WUdXMDdQTDdMajMweVJtWFMzNW41SlVkQ2lWZzF1R0Y0b2FGdw?oc=5",
+            "published": "Mon, 07 Dec 2026 15:27:00 GMT",
+            "text": "John Eustace confirms extent of David Ozoh's injury after Derby County fears over significant blow The72",
+            "language": "en",
+            "sentiment": -1.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Opta reveal highest-rated Derby County players in 2024/25 with Kayden Jackson taking second place - www.derbycounty.news",
+            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYUw3cmFzYVkwMFkzVF9xeWV4QVJ1RXhuNE0xQ096dWdVVFo1dWh5S05jTm1IMFVGWmFvZUxxRl9YYlJLVkdzczl5LV9Cc0xDR3dEa3QwYlc3Rkd0MTJULWJfcUFScDFscm5hUml6aC1ncmNrY293RlNfQi15VElVYVpILU8taWhNQl9TcFkyYTJkcmZkOHZ4TGlVcVNDZnRobXUyNVJYVUJrbXBPc0tYRVlWcjJRMmtYajlTYzdkMHpTc1pacTJBSTB1SEo?oc=5",
+            "published": "Fri, 04 Oct 2024 07:00:00 GMT",
+            "text": "Opta reveal highest-rated Derby County players in 2024/25 with Kayden Jackson taking second place www.derbycounty.news",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Injuries have torn through QPR's defence - who should Julien Stephan start vs Wolves tonight? - The72",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBaWS14OFB0c1VpRUpTdTdzVU9Dak9fS2czVTlERExjdkNKSHQ0WTFiMnFBendaZ1liOTgwTU1abHRuR3Y4MHRKd0UtamVuMTRQZVk3aWlLUUV0bTNzV3FVbTB4OUNvUUVaWUxFUUsxZlJsU1FWVHdJWEloQzR0Zw?oc=5",
+            "published": "Tue, 08 Dec 2026 10:34:00 GMT",
+            "text": "Injuries have torn through QPR's defence - who should Julien Stephan start vs Wolves tonight? The72",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "25-year-old must come straight into the Derby County XI amid positive injury update: Opinion - The72",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSVFMSHM5bEQtbzU1azRwYWM0S3BsNHdkSDkwbXdTcUR2QWY2ZnRlNUxqQ1RPajQwQUtfRF92T1YtODQtMjlwMU4wLUl1bmY0VG9sRmNOYnJxcUE3cVhWY3JQUzIwODFyempSa294T1QtZnE2YzNYXy1ob1gwZ0V0Tktya1AyOEQ1?oc=5",
+            "published": "Sun, 15 Nov 2026 08:00:00 GMT",
+            "text": "25-year-old must come straight into the Derby County XI amid positive injury update: Opinion The72",
+            "language": "en",
+            "sentiment": -1.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "3 positions Derby County must strengthen in January as Turki Alalshikh revives takeover talks - The72",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSkZXXzU1YmU1d1RJb2hjN1VHd1ZqODFjNHczNjRqekRvSTU4WlMxLTdWOVJzYXlyV1ZXbDk5ZkZGTXdpTFZfd3FzRU1mcmNyZDRHRU1SNlhidkZyVl9kbG5ueURwQnJ0OEx5b1p2RTdTZzZ5S01mVjRwWWRxVjQ5bnRtaEtjMDZWWUE?oc=5",
+            "published": "Mon, 07 Dec 2026 12:35:00 GMT",
+            "text": "3 positions Derby County must strengthen in January as Turki Alalshikh revives takeover talks The72",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Derby County set the wheels in motion for 19-year-old's emergence as a £40m Premier League star: Opinion - The72",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeVZycGw2T2swZVp6WDI2MWQ3X1JjVVpZOU5ZNExlMDhuMGJsQjI4Zjlqa3h0VUNSblp4N1dJQ2Fkb0NkdHNodUFDWDNuak44OTlJRzlLYVJZNHZOOFNkdDV0RXdTeGswR2FyWEk3NGh3RHhKdkhjX3ppV3RISnAtLVBHMnR4SEp5LWhnbmJCUQ?oc=5",
+            "published": "Thu, 12 Nov 2026 08:00:00 GMT",
+            "text": "Derby County set the wheels in motion for 19-year-old's emergence as a £40m Premier League star: Opinion The72",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "\"Huge blow\": John Eustace confirms injury to Derby County star after Charlton Athletic absence - The72",
+            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4wci1tLTlOcHdaeE1fd2J2TEZ3Z3lfNVRnTDl1Wnh0bXNia3NDVi1yVUY0ZUJ5bGVIaXdRYkcxNGVPMTVUODhQRmUwNTJXR2JnWENpOUhiUm9DaW5YaWJPSmlTVFZtcjFDSkJ3b1VzLXYwNURCMWRBdThR?oc=5",
+            "published": "Mon, 17 Aug 2026 07:00:00 GMT",
+            "text": "\"Huge blow\": John Eustace confirms injury to Derby County star after Charlton Athletic absence The72",
+            "language": "en",
+            "sentiment": -1.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Sheffield Wednesday injury latest: Dave Challinor issues updates on six players, including Di'Shon Bernard - The72",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZW5kVW5pbm9Ra0RhWnlSRE1xd2JhTWJESDBLNld5LUtBb2h0Mk9vaVdPbnQwc0l5NFV4aTkzSzlYN254ejdERXhKaGI0SmFsQTJwZ1UxVU16NWRJRU5BQW9oUlRmNHVYVU5ERGw1OFhwUDJKT3E3dzVRT1JtaXdrSWpOR2RjS1dXVW00Zm1UNmV1MUxvYWc?oc=5",
+            "published": "Wed, 09 Dec 2026 14:26:00 GMT",
+            "text": "Sheffield Wednesday injury latest: Dave Challinor issues updates on six players, including Di'Shon Bernard The72",
+            "language": "en",
+            "sentiment": -1.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "QPR deliver injury latest with loan decision made as nervous Jimmy Dunne wait continues - The72",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQXlrM0Z0dlc5WUVLS0toZzBfUEY2b3BZdU1RaXVDbm1pV2gyVlg5dmg2WVpGUE9CRUpYMXZDS2hJbElrMEtsbGZPbG5ZNno1bExfSGZwSG9nRkJGZElMV0pVYml6dmpmS0IxUnRwMWhJUHBVNlRlQm9oVnlJVEpOZG1pd1QwTy1l?oc=5",
+            "published": "Mon, 07 Dec 2026 13:51:00 GMT",
+            "text": "QPR deliver injury latest with loan decision made as nervous Jimmy Dunne wait continues The72",
+            "language": "en",
+            "sentiment": -1.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Birmingham City will be without Ethan Laird for six weeks - Who will replace him? - The72",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQWk3aF9tcnZTaFFuUTJHZXpaRWhRMHpGWmlVR3IxTDYtWmRIOTIyMS1hUVpmdl9SU2ZWRjlCRUpESzlKZzlDWVpSbFhNdUw3SktXdHZPM2J4WkxvU0N4ZFlVbHp2enp1QUtlczNjeTJ1bndyclYwcmxxM3owTWRXSV9LRklJM0s4Qi0xSUZzeWVtQQ?oc=5",
+            "published": "Mon, 07 Dec 2026 17:44:00 GMT",
+            "text": "Birmingham City will be without Ethan Laird for six weeks - Who will replace him? The72",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Birmingham City FC (İngiltere) - Sonuçlar, İstatistikler, Kadro, Fikstürler - FootyStats",
+            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5JWXVKVEQyLUpsQ1ExSFl5MFQ3MDM0TF9hRG1KOFp1M09MYXJocWVVWWVZVjZpRjFHTzdObkgwMmV1eUJGNFU0LTV2eGlkSTd1MHpQQXl0aFRocFZTUkhjbnZUQ04?oc=5",
+            "published": "Sat, 05 Dec 2020 21:54:11 GMT",
+            "text": "Birmingham City FC (İngiltere) - Sonuçlar, İstatistikler, Kadro, Fikstürler FootyStats",
+            "language": "tr",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Burnley FC (İngiltere) - Sonuçlar, İstatistikler, Kadro, Fikstürler - FootyStats",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VNnhjVUZwUHRLMGRuWldOWEM1Ri05YTV6MGdDaXNLWmY1TnVRWmU1cm9ZMFQxVHJRZG0xM0RzZlVFbFBkMGtydzU0cHhWVXczd2ZydjN6RGR5Zw?oc=5",
+            "published": "Fri, 04 Dec 2020 13:29:24 GMT",
+            "text": "Burnley FC (İngiltere) - Sonuçlar, İstatistikler, Kadro, Fikstürler FootyStats",
+            "language": "tr",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Bolton Wanderers FC (İngiltere) - Sonuçlar, İstatistikler, Kadro, Fikstürler - FootyStats",
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xUUxEbF9XWmVZd3FDZjdpV0d0SS1VV3ZRcXRoLUhCa014dWEyM1h4VG10VVFzdGFwaWZDb254WUhIMGhuNzFyM0ZfRHVZSzlLdTJJdmx4eTBVR1ltM0xYeFNZaDlaZw?oc=5",
+            "published": "Sat, 12 Dec 2020 21:29:26 GMT",
+            "text": "Bolton Wanderers FC (İngiltere) - Sonuçlar, İstatistikler, Kadro, Fikstürler FootyStats",
+            "language": "tr",
+            "sentiment": 0.0
+          }
         ],
         "home": "Derby County FC",
         "away": "Bristol City FC"
@@ -1676,418 +1430,7 @@
         ]
       },
       "htft_matrix": [],
-      "market_analysis": [
-        {
-          "match": "Derby County FC vs Bristol City FC",
-          "market": "cards_under_4_5",
-          "odds": 1.72,
-          "odds_zone": "IDEAL",
-          "model_probability_pct": 60.0,
-          "implied_probability_pct": 58.1,
-          "market_probability_pct": 48.3,
-          "fair_odds": 1.67,
-          "value_edge_pct": 11.65,
-          "ev_pct": 3.2,
-          "calibration_gap_pct": 11.65,
-          "consensus": "2/3",
-          "confidence_10": 5.16,
-          "decision": "ANALYZE",
-          "reasons": [],
-          "engines": {
-            "statistical_pct": 62.5,
-            "prediction_pct": 62.5,
-            "intelligence_pct": 50.0,
-            "market_benchmark_pct": 48.3
-          }
-        },
-        {
-          "match": "Derby County FC vs Bristol City FC",
-          "market": "first_half_away",
-          "odds": 3.01,
-          "odds_zone": "HIGH_ODDS",
-          "model_probability_pct": 34.6,
-          "implied_probability_pct": 33.2,
-          "market_probability_pct": 27.7,
-          "fair_odds": 2.89,
-          "value_edge_pct": 6.96,
-          "ev_pct": 4.24,
-          "calibration_gap_pct": 6.96,
-          "consensus": "0/3",
-          "confidence_10": 3.04,
-          "decision": "NO BET",
-          "reasons": [
-            "Model olasılığı %55 altında",
-            "En az 2/3 motor consensus sağlamadı"
-          ],
-          "engines": {
-            "statistical_pct": 35.2,
-            "prediction_pct": 34.6,
-            "intelligence_pct": 33.3,
-            "market_benchmark_pct": 27.7
-          }
-        },
-        {
-          "match": "Derby County FC vs Bristol City FC",
-          "market": "away_win",
-          "odds": 2.38,
-          "odds_zone": "ACCEPTABLE",
-          "model_probability_pct": 43.3,
-          "implied_probability_pct": 42.0,
-          "market_probability_pct": 35.0,
-          "fair_odds": 2.31,
-          "value_edge_pct": 8.24,
-          "ev_pct": 2.97,
-          "calibration_gap_pct": 8.24,
-          "consensus": "0/3",
-          "confidence_10": 3.42,
-          "decision": "NO BET",
-          "reasons": [
-            "Model olasılığı %55 altında",
-            "Beklenen değer (EV) %3 altında",
-            "En az 2/3 motor consensus sağlamadı"
-          ],
-          "engines": {
-            "statistical_pct": 42.0,
-            "prediction_pct": 41.0,
-            "intelligence_pct": 50.0,
-            "market_benchmark_pct": 35.0
-          }
-        },
-        {
-          "match": "Derby County FC vs Bristol City FC",
-          "market": "draw",
-          "odds": 2.95,
-          "odds_zone": "HIGH_ODDS",
-          "model_probability_pct": 33.1,
-          "implied_probability_pct": 33.9,
-          "market_probability_pct": 28.3,
-          "fair_odds": 3.02,
-          "value_edge_pct": 4.86,
-          "ev_pct": -2.32,
-          "calibration_gap_pct": 4.86,
-          "consensus": "0/3",
-          "confidence_10": 2.62,
-          "decision": "NO BET",
-          "reasons": [
-            "Model olasılığı %55 altında",
-            "Beklenen değer (EV) %3 altında",
-            "En az 2/3 motor consensus sağlamadı"
-          ],
-          "engines": {
-            "statistical_pct": 28.7,
-            "prediction_pct": 29.2,
-            "intelligence_pct": 50.0,
-            "market_benchmark_pct": 28.3
-          }
-        },
-        {
-          "match": "Derby County FC vs Bristol City FC",
-          "market": "btts_over_2_5",
-          "odds": 2.02,
-          "odds_zone": "IDEAL",
-          "model_probability_pct": 43.4,
-          "implied_probability_pct": 49.5,
-          "market_probability_pct": 49.5,
-          "fair_odds": 2.3,
-          "value_edge_pct": -6.07,
-          "ev_pct": -12.25,
-          "calibration_gap_pct": -6.07,
-          "consensus": "0/3",
-          "confidence_10": 3.19,
-          "decision": "NO BET",
-          "reasons": [
-            "Model olasılığı %55 altında",
-            "Model-market olasılık farkı %2.5 altında",
-            "Beklenen değer (EV) %3 altında",
-            "En az 2/3 motor consensus sağlamadı"
-          ],
-          "engines": {
-            "statistical_pct": 41.5,
-            "prediction_pct": 42.2,
-            "intelligence_pct": 50.0,
-            "market_benchmark_pct": null
-          }
-        },
-        {
-          "match": "Derby County FC vs Bristol City FC",
-          "market": "over_2_5",
-          "odds": 1.74,
-          "odds_zone": "IDEAL",
-          "model_probability_pct": 49.9,
-          "implied_probability_pct": 57.5,
-          "market_probability_pct": 47.7,
-          "fair_odds": 2.0,
-          "value_edge_pct": 2.14,
-          "ev_pct": -13.2,
-          "calibration_gap_pct": 2.14,
-          "consensus": "0/3",
-          "confidence_10": 3.54,
-          "decision": "NO BET",
-          "reasons": [
-            "Model olasılığı %55 altında",
-            "Model-market olasılık farkı %2.5 altında",
-            "Beklenen değer (EV) %3 altında",
-            "En az 2/3 motor consensus sağlamadı"
-          ],
-          "engines": {
-            "statistical_pct": 49.6,
-            "prediction_pct": 50.2,
-            "intelligence_pct": 50.0,
-            "market_benchmark_pct": 47.7
-          }
-        },
-        {
-          "match": "Derby County FC vs Bristol City FC",
-          "market": "home_win",
-          "odds": 2.27,
-          "odds_zone": "ACCEPTABLE",
-          "model_probability_pct": 38.2,
-          "implied_probability_pct": 44.1,
-          "market_probability_pct": 36.7,
-          "fair_odds": 2.62,
-          "value_edge_pct": 1.5,
-          "ev_pct": -13.24,
-          "calibration_gap_pct": 1.5,
-          "consensus": "0/3",
-          "confidence_10": 2.9,
-          "decision": "NO BET",
-          "reasons": [
-            "Model olasılığı %55 altında",
-            "Model-market olasılık farkı %2.5 altında",
-            "Beklenen değer (EV) %3 altında",
-            "En az 2/3 motor consensus sağlamadı"
-          ],
-          "engines": {
-            "statistical_pct": 36.1,
-            "prediction_pct": 34.2,
-            "intelligence_pct": 50.0,
-            "market_benchmark_pct": 36.7
-          }
-        },
-        {
-          "match": "Derby County FC vs Bristol City FC",
-          "market": "corners_under_8_5",
-          "odds": 2.47,
-          "odds_zone": "ACCEPTABLE",
-          "model_probability_pct": 35.0,
-          "implied_probability_pct": 40.5,
-          "market_probability_pct": 32.7,
-          "fair_odds": 2.86,
-          "value_edge_pct": 2.3,
-          "ev_pct": -13.55,
-          "calibration_gap_pct": 2.3,
-          "consensus": "0/3",
-          "confidence_10": 2.72,
-          "decision": "NO BET",
-          "reasons": [
-            "Model olasılığı %55 altında",
-            "Model-market olasılık farkı %2.5 altında",
-            "Beklenen değer (EV) %3 altında",
-            "En az 2/3 motor consensus sağlamadı"
-          ],
-          "engines": {
-            "statistical_pct": 31.2,
-            "prediction_pct": 31.2,
-            "intelligence_pct": 50.0,
-            "market_benchmark_pct": 32.7
-          }
-        },
-        {
-          "match": "Derby County FC vs Bristol City FC",
-          "market": "btts_yes",
-          "odds": 1.56,
-          "odds_zone": "ACCEPTABLE",
-          "model_probability_pct": 54.2,
-          "implied_probability_pct": 64.1,
-          "market_probability_pct": 53.4,
-          "fair_odds": 1.85,
-          "value_edge_pct": 0.73,
-          "ev_pct": -15.51,
-          "calibration_gap_pct": 0.73,
-          "consensus": "1/3",
-          "confidence_10": 4.18,
-          "decision": "NO BET",
-          "reasons": [
-            "Model olasılığı %55 altında",
-            "Model-market olasılık farkı %2.5 altında",
-            "Beklenen değer (EV) %3 altında",
-            "En az 2/3 motor consensus sağlamadı"
-          ],
-          "engines": {
-            "statistical_pct": 55.4,
-            "prediction_pct": 54.9,
-            "intelligence_pct": 50.0,
-            "market_benchmark_pct": 53.4
-          }
-        },
-        {
-          "match": "Derby County FC vs Bristol City FC",
-          "market": "btts_no",
-          "odds": 1.79,
-          "odds_zone": "IDEAL",
-          "model_probability_pct": 45.8,
-          "implied_probability_pct": 55.9,
-          "market_probability_pct": 46.6,
-          "fair_odds": 2.18,
-          "value_edge_pct": -0.73,
-          "ev_pct": -17.95,
-          "calibration_gap_pct": -0.73,
-          "consensus": "0/3",
-          "confidence_10": 3.32,
-          "decision": "NO BET",
-          "reasons": [
-            "Model olasılığı %55 altında",
-            "Model-market olasılık farkı %2.5 altında",
-            "Beklenen değer (EV) %3 altında",
-            "En az 2/3 motor consensus sağlamadı"
-          ],
-          "engines": {
-            "statistical_pct": 44.6,
-            "prediction_pct": 45.1,
-            "intelligence_pct": 50.0,
-            "market_benchmark_pct": 46.6
-          }
-        },
-        {
-          "match": "Derby County FC vs Bristol City FC",
-          "market": "under_2_5",
-          "odds": 1.59,
-          "odds_zone": "ACCEPTABLE",
-          "model_probability_pct": 50.1,
-          "implied_probability_pct": 62.9,
-          "market_probability_pct": 52.3,
-          "fair_odds": 2.0,
-          "value_edge_pct": -2.14,
-          "ev_pct": -20.32,
-          "calibration_gap_pct": -2.14,
-          "consensus": "0/3",
-          "confidence_10": 3.56,
-          "decision": "NO BET",
-          "reasons": [
-            "Model olasılığı %55 altında",
-            "Model-market olasılık farkı %2.5 altında",
-            "Beklenen değer (EV) %3 altında",
-            "En az 2/3 motor consensus sağlamadı"
-          ],
-          "engines": {
-            "statistical_pct": 50.4,
-            "prediction_pct": 49.8,
-            "intelligence_pct": 50.0,
-            "market_benchmark_pct": 52.3
-          }
-        },
-        {
-          "match": "Derby County FC vs Bristol City FC",
-          "market": "corners_over_8_5",
-          "odds": 1.2,
-          "odds_zone": "ACCEPTABLE",
-          "model_probability_pct": 65.0,
-          "implied_probability_pct": 83.3,
-          "market_probability_pct": 67.3,
-          "fair_odds": 1.54,
-          "value_edge_pct": -2.3,
-          "ev_pct": -22.0,
-          "calibration_gap_pct": -2.3,
-          "consensus": "2/3",
-          "confidence_10": 5.17,
-          "decision": "NO BET",
-          "reasons": [
-            "Çok düşük oran (< 1.55)",
-            "Model-market olasılık farkı %2.5 altında",
-            "Beklenen değer (EV) %3 altında"
-          ],
-          "engines": {
-            "statistical_pct": 68.8,
-            "prediction_pct": 68.8,
-            "intelligence_pct": 50.0,
-            "market_benchmark_pct": 67.3
-          }
-        },
-        {
-          "match": "Derby County FC vs Bristol City FC",
-          "market": "first_half_draw",
-          "odds": 1.91,
-          "odds_zone": "IDEAL",
-          "model_probability_pct": 39.4,
-          "implied_probability_pct": 52.4,
-          "market_probability_pct": 43.6,
-          "fair_odds": 2.54,
-          "value_edge_pct": -4.18,
-          "ev_pct": -24.7,
-          "calibration_gap_pct": -4.18,
-          "consensus": "0/3",
-          "confidence_10": 2.97,
-          "decision": "NO BET",
-          "reasons": [
-            "Model olasılığı %55 altında",
-            "Model-market olasılık farkı %2.5 altında",
-            "Beklenen değer (EV) %3 altında",
-            "En az 2/3 motor consensus sağlamadı"
-          ],
-          "engines": {
-            "statistical_pct": 42.0,
-            "prediction_pct": 39.6,
-            "intelligence_pct": 33.3,
-            "market_benchmark_pct": 43.6
-          }
-        },
-        {
-          "match": "Derby County FC vs Bristol City FC",
-          "market": "first_half_home",
-          "odds": 2.9,
-          "odds_zone": "HIGH_ODDS",
-          "model_probability_pct": 25.9,
-          "implied_probability_pct": 34.5,
-          "market_probability_pct": 28.7,
-          "fair_odds": 3.85,
-          "value_edge_pct": -2.78,
-          "ev_pct": -24.77,
-          "calibration_gap_pct": -2.78,
-          "consensus": "0/3",
-          "confidence_10": 2.23,
-          "decision": "NO BET",
-          "reasons": [
-            "Model olasılığı %55 altında",
-            "Model-market olasılık farkı %2.5 altında",
-            "Beklenen değer (EV) %3 altında",
-            "En az 2/3 motor consensus sağlamadı"
-          ],
-          "engines": {
-            "statistical_pct": 22.8,
-            "prediction_pct": 25.8,
-            "intelligence_pct": 33.3,
-            "market_benchmark_pct": 28.7
-          }
-        },
-        {
-          "match": "Derby County FC vs Bristol City FC",
-          "market": "cards_over_4_5",
-          "odds": 1.61,
-          "odds_zone": "IDEAL",
-          "model_probability_pct": 40.0,
-          "implied_probability_pct": 62.1,
-          "market_probability_pct": 51.7,
-          "fair_odds": 2.5,
-          "value_edge_pct": -11.65,
-          "ev_pct": -35.6,
-          "calibration_gap_pct": -11.65,
-          "consensus": "0/3",
-          "confidence_10": 3.0,
-          "decision": "NO BET",
-          "reasons": [
-            "Model olasılığı %55 altında",
-            "Model-market olasılık farkı %2.5 altında",
-            "Beklenen değer (EV) %3 altında",
-            "En az 2/3 motor consensus sağlamadı"
-          ],
-          "engines": {
-            "statistical_pct": 37.5,
-            "prediction_pct": 37.5,
-            "intelligence_pct": 50.0,
-            "market_benchmark_pct": 51.7
-          }
-        }
-      ]
+      "market_analysis": []
     },
     {
       "home": "Lincoln City FC",
@@ -2137,12 +1480,376 @@
         }
       },
       "intelligence": {
-        "mentions": 0,
-        "web_score": 0.0,
-        "confidence": 0.0,
-        "sources": [],
+        "mentions": 40,
+        "web_score": -0.1,
+        "confidence": 1.0,
+        "sources": [
+          "Google News RSS"
+        ],
         "risk_flags": [
-          "web_data_unavailable"
+          "multiple_injury_or_suspension_mentions"
+        ],
+        "items": [
+          {
+            "source": "Google News RSS",
+            "title": "Lincoln City v Stoke City confirmed lineups and team news - news.bet365.com",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONm4yWDdHeU1PN055VWw4WTY5UnR3cGttUGp3TjR0NnhFcEJ4Ym1RQkFVU3h4NG90aklBQ1dGZzZhdGpSYllTZjREYjdZNkhjaUVtRkNtU3NDOWVYRHJvQm9UNWtOcXg5dXVTVm5rY0ptS1NzUjFQZjBfVi1ZeTRwT0I0RV9icENqTlNwSXprMG9RSTlsQk1CV2FjLURxa0JiVWxLNEhzWGEzd0gtNXdyQ3UxR2Exdw?oc=5",
+            "published": "Wed, 09 Dec 2026 18:35:56 GMT",
+            "text": "Lincoln City v Stoke City confirmed lineups and team news news.bet365.com",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "How to watch Lincoln City v Stoke City: Live stream, TV channel, kick-off time and head-to-head stats - news.bet365.com",
+            "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQcncwdkRXX2p5VkVzaWtRT2p4bk5IanV1U0U0LWpLSUFDR1ZQQXhvMGdPTk5lUFp2aTNUOTRCQUpITDhjcTlua0hNVjZ1SzBlemQ4a1A0VmNmaHhqNzlHWWVpdDR1WHFZMFlNSGlFd2RFSjZfYjI2UG5wY0pNdFhDNnk3Q190dDh0YVphcXZDanZ1dE1XSVBmOGxYQ3ZnLVE2dG40S0laWmJhLXBzY2NGdEp0ekJLeE5LOEQ5WUVOYjlONFpRek9oSDlyeFZLS1dyQWxMVXZKNTBCSHZKWl9zYWstWjlYYkk1QzYxTw?oc=5",
+            "published": "Wed, 09 Dec 2026 09:26:28 GMT",
+            "text": "How to watch Lincoln City v Stoke City: Live stream, TV channel, kick-off time and head-to-head stats news.bet365.com",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Lincoln City vs Stoke City predictions and betting tips: Potters out to keep promotion push rolling - Squawka",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQR1FYZC05NVJFZzVpY21iU1dVd2s0aFlwLTZMR0RtUzd4UUQ5ZnJHeTJ2THdTUGRVVzV1MW1fMWd6X2txVmQ0X0wzMnJiTE9pT1VQY1lDM1FxNkl0Ym5ReF8yc1dOSnVsNVVsUnp5MlVLNVpuOWR2NlAyb0kybzBtaHJDeU9YS1hzTHZuMldqYURNOTh5V0cw?oc=5",
+            "published": "Mon, 07 Dec 2026 14:52:18 GMT",
+            "text": "Lincoln City vs Stoke City predictions and betting tips: Potters out to keep promotion push rolling Squawka",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "23-year-old’s importance to Lincoln City made evident as QPR selection decision backfires: Opinion - The72",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdkgxUHVFNy13WWNQNi1SdU9qNTBUb3Q4YTVZZkN4eUNTY2t6T3Y3VGdjd2VITkxKSUdVMmRsTVl4NjJjZWRmY1hxc2hjRVg2SXg2dnpoMWp3RUpRaTBVd3VTNnpZM2FxM3lhX25yUUhsRjBnSEswZUJMdHZwMkl2bTJxdExTdHdUaWdWdHlQUmdhQQ?oc=5",
+            "published": "Mon, 09 Nov 2026 08:00:00 GMT",
+            "text": "23-year-old’s importance to Lincoln City made evident as QPR selection decision backfires: Opinion The72",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Stoke City want Hull City man, player unsure on move - The72",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBfaUxTeWszSGhFaHhueWRlMzZzT19KZmVLYTRneU9nVDIyZFRWUjlvWUVUR0l5U0xUNEFua24wSmNSSjlERjVnR1pFcmUzQlNkUUgwcy05VTc0dHRxRUl2T2VVOElYMjh6MS14SnFMQTU4dllHV2M3eXZDUGhOUQ?oc=5",
+            "published": "Mon, 31 Aug 2026 07:00:00 GMT",
+            "text": "Stoke City want Hull City man, player unsure on move The72",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Lincoln City set to complete £4.3m signing of wantaway striker - The72",
+            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQR0VoU3BVZ0lUZTVLbUVWOEdUVHVBVTlLcUxONkJjdUdFdTh2R3FzN2d5RDF5ajU2M3hjNGVfcUF2SUFLTk1MWXcxQjlpUDJJWGpEcDlpdXYyN1IzMWd5QTVwSHdTLXpyZXlqVHVQOFZONV9Wc3dFcE92akp6MjNSbkozamxpQQ?oc=5",
+            "published": "Thu, 13 Aug 2026 07:00:00 GMT",
+            "text": "Lincoln City set to complete £4.3m signing of wantaway striker The72",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Stoke City prepare massive bid for Premier League striker - The72",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oYnRPV1lYa2dwYjk1dnJlN3FpQVFZbzBZOTYyd0lFM0hSLXRrcTFwcnpfb2ItVS1JVENyeTFDQ0R2RTJkUU5qcURIdWlnRVhhRVp3T1dlcUJYR1N4RTRtc01rSVM2VjRrdDcyVXZBcEpQdWo2cHc?oc=5",
+            "published": "Wed, 05 Aug 2026 07:00:00 GMT",
+            "text": "Stoke City prepare massive bid for Premier League striker The72",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Stoke City, Burnley eye 26-year-old free agent star - The72",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOLTlWYkhvMGFER2x5WWtsS0NINFNuRnozb19WQXBPaHVReTk1dUJOdm5tc2EycFMzMndTNTYyUURKWC1YYXNSanlrczNZR0RRbkppTG1NN0VHNF96dTNNckUwVGN6dGFmeXdrZ1V5X2hHS2xJc29UQXZHNTJWUjRMUHY5cUFJSmZuOC10dnVn?oc=5",
+            "published": "Mon, 17 Aug 2026 07:00:00 GMT",
+            "text": "Stoke City, Burnley eye 26-year-old free agent star The72",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Birmingham City, Stoke City eye recent Everton trialist - The72",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSGo5Z1BuSDh4NTVFNXJUSjZmNWxZMDZ3WUpsNHVTQlhBOXFXTDNsWUtSRkFNZ1VmcGJJT3BpUndXN0tOZ1RyUUFxWl9YQ24tUTFuQ1NyWTJqZHJGRVoxTVF3dUg2RG95Mkp3bUhwblhfWWlZRW1zTVhTejFFUExvSFN5MDk3MkdDMHBidklkS2VjNFRhWTIyTk1RTQ?oc=5",
+            "published": "Fri, 21 Aug 2026 07:00:00 GMT",
+            "text": "Birmingham City, Stoke City eye recent Everton trialist The72",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "‘A tough start for Sheehan’ : Lincoln City vs Stoke City predictions - The72",
+            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1QRDQyQUFpcFhWS1ZidVhLRjQteXE4OUtMeUEtbzIzcVB2U2RNZ0pRTjc5cVV6T1JpUzRqSnZvS0hrcXN0ODlUTHA0LXlKeU12TUV2RGpXVC1fZGUyMzVDVXNobExmbWtEbXVNY2hKS0RuMU16YzRmUUJB?oc=5",
+            "published": "Tue, 08 Dec 2026 08:10:00 GMT",
+            "text": "‘A tough start for Sheehan’ : Lincoln City vs Stoke City predictions The72",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Lincoln City saw talks breakdown with Gerhard Struber - The72",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYkgwTkFqUnRsS19STENpZ3BMdDR4Nk9iY2tWc2ZmUFdORGp2NUxvb19hWlBQYU5xSGFjREFMVnFSUTAybk10X0s1cDUwSEdZRElPYXVHVGFwOVVybUtnZzhUdEVEOW9pVWtxa2RWcmt2UDFwSktHVmpxMDFzellfX28xNGV3Nk5xcXh5WQ?oc=5",
+            "published": "Mon, 07 Dec 2026 14:32:00 GMT",
+            "text": "Lincoln City saw talks breakdown with Gerhard Struber The72",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "“Teething problems”: Derby County vs Lincoln City Carabao Cup predictions - The72",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUS0zQVV3YzVqSFp3cWR1RlZ6aWxRWlBGbUh0YWZ2T2ZKTGFoeXoxRXdiVzByYWpneFBjNFlFdVNoeTZLNTQzbEhtN2dpQ240R181WHNZR1A3TlpTeE83S2RhTHYyUzBIa3o3N1lCQUswZVBwY1phY01zNWxhU3ZwRGFTdHVsdGpl?oc=5",
+            "published": "Thu, 06 Aug 2026 07:00:00 GMT",
+            "text": "“Teething problems”: Derby County vs Lincoln City Carabao Cup predictions The72",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Stoke City man set to complete permanent exit - The72",
+            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE53a19EOVlxa1F6ZjhkUzUyeThCN2RPSjMxLWpwUWhSM0RhNG92V2xLWEVoZDhicmphRlhTM0xNaDY2NFJYRldQNGtaYVNqRDJGOVJucEdWWk1XMGpHQ1JWY1VfaW92MkVUblRTZURVb0tJTHVLeXp2RFF3?oc=5",
+            "published": "Mon, 10 Aug 2026 07:00:00 GMT",
+            "text": "Stoke City man set to complete permanent exit The72",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "\"Pressure is on\": Wolves vs Stoke City predictions - The72",
+            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5pbDFkMkZNY1JzMUo0WVNsTUhRYTdwNjNlbmZ0bmdzcllrYzVaX1hOcU8wMkJMWmhCREdQbG0xYVFiZzZ1c1VhNFJxLTNUaGp2NnY4NWtBMWRLU0djQW5qLVpkdkVWQU1LU2JDTHpvSTRaQQ?oc=5",
+            "published": "Thu, 27 Aug 2026 07:00:00 GMT",
+            "text": "\"Pressure is on\": Wolves vs Stoke City predictions The72",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Stoke City man keen to join Premier League new boys - The72",
+            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTGNfTmtlUkkyVll2QjVIemFDSzY3ZzhqYmFyQ1hFTFlETnlhcTFEMnlxSGFydWVabTdVNWpsajZtVlhidXJBeFZKY0RGYXQwaFJwcTdlZXVPMnJ5SWNzUDhwZDVCTU5lbS1SNVlMS2d5Q1M1T2Q5TEdmVlNmZGdTQXNB?oc=5",
+            "published": "Wed, 26 Aug 2026 07:00:00 GMT",
+            "text": "Stoke City man keen to join Premier League new boys The72",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "‘Could be a tough day’: Cardiff City vs Lincoln City predictions - The72",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9IbXFlMkpGXzQ4YWJlM2lJVHppQ0RTUGVReG03dVJhR1FvRTBNa0xyY0xJalRNYUtic0UzTGR4YlVwdUFZOV9zanBtajNER2FmZEpiWDdady1aSnVnSnl3S2xFWTJETDY5VHVrcFN6YUlxNWxSNVdXcGZRT00?oc=5",
+            "published": "Thu, 03 Dec 2026 08:03:00 GMT",
+            "text": "‘Could be a tough day’: Cardiff City vs Lincoln City predictions The72",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "‘Only one winner’: Birmingham City vs Bolton Wanderers predictions - The72",
+            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaXN1MkhfOE1TZ3I4R0NKb3Fsc2F0WWZMd09ZamFJelZadXlWSktzZjZzTnRvTHNHV1JmSTl2XzZxd29xazFNUW1qNEJVR0x5Y2pBTDlCRkJYd2JnUi00Q0ZSMjVROWJST1JrMzNOc1V1RnkyRDd0b0ZvN0dGSWhlUWJEZm5HUQ?oc=5",
+            "published": "Thu, 26 Nov 2026 08:00:00 GMT",
+            "text": "‘Only one winner’: Birmingham City vs Bolton Wanderers predictions The72",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "“Become stagnant”: Stoke City vs Swansea City predictions - The72",
+            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9QYjUxWWFqQ2lmSkxHZ0RLdTVYQmt0S184TnduN2ktODRNdks3VG9WMW1SODB3bXNpWm5JaVR2cS12TGQ5RjBYTG1EbUEtMFhGLTloUzR0d3B0Y1VWNXFoYWQtWFFqUUJ0Y1pOcEpvRGtXM3dTNFlIZmlB?oc=5",
+            "published": "Thu, 13 Aug 2026 07:00:00 GMT",
+            "text": "“Become stagnant”: Stoke City vs Swansea City predictions The72",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "\"A big, big challenge\": Birmingham City vs Southampton predictions - The72",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SZTVkWlV4cF9lNS1WZFdVaFNZczNYWWNGekRydUdvcGVTYy1ac0tkcU50a25MNkJsekpJcjlFQjd5QmNoMDhhS1pPbmNNb21TV0dHVXZCcjhkdFNSaTIzNVVVaWkyckVjcEVaWno1SDFZN1JRZnJjbktsVjY4cXc?oc=5",
+            "published": "Mon, 31 Aug 2026 07:00:00 GMT",
+            "text": "\"A big, big challenge\": Birmingham City vs Southampton predictions The72",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "“Can’t rely on that every week”: Derby County vs Cardiff City predictions - The72",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9hYWxFaDZVMHljQ09XcnR0VkhkQW5fLVd5SUdzSGpGSHpwMkpUSWhWNjJFektLZEtLUkNjUFVXSmlMT1NJbG1WWWkwV0FLY3BLNUphcE1rLTFOTEhqazAteC10X29fYmhTMVdVd0l1VFJKOUFKSmdiakFVZHY?oc=5",
+            "published": "Thu, 20 Aug 2026 07:00:00 GMT",
+            "text": "“Can’t rely on that every week”: Derby County vs Cardiff City predictions The72",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "\"They do look a lot better\": Norwich City vs Birmingham City predictions - The72",
+            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQXdxNFEyVGNRaTNBa25FS25CR2h3NjZSZ3FXbnNZY1NURVhFQmhtMXNrOFpKY1hjSHZBWlU2UEdNMzZfMGZfWHRaUXg2bkdOSGFzdHlxZDY2Rkc4UGFsSl9Ua3cwdno2Q3djQ2VIZmdhWVVvUC1xclhGUFpkc1I4SQ?oc=5",
+            "published": "Tue, 08 Sep 2026 07:00:00 GMT",
+            "text": "\"They do look a lot better\": Norwich City vs Birmingham City predictions The72",
+            "language": "en",
+            "sentiment": 1.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "“Wake up call”: Wrexham vs Birmingham City predictions - The72",
+            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1wT1EzVU8zdjE2OWY4Wkx4cDlMQWhlZXhpbFVoeDhfT0hYVHR2Nmk2OGhqVlNsN18yWjk0WkE4V0p4Tk94NkliNUVod3J3Nnptd1BoYTBXRl9yeU9HRTFjY0VqS3dXYVpHMkVNRGdFUXJMbzZiR3Q4Mm9R?oc=5",
+            "published": "Wed, 26 Aug 2026 07:00:00 GMT",
+            "text": "“Wake up call”: Wrexham vs Birmingham City predictions The72",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Stoke City fail with third bid for key striker target - The72",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQTI4M2lIMUZsRDNraDFHMDV3MHJYbXRxQ1NzZUhzVzlMdkk4aS1pMEFnSXhuTW84Z1F6bjZVSVMxNHR5MXpiSDNnRFNxenE1ZGJ0dFpkS0lNVEJjVGtGU3JhUUtMUWx5YWNsR3QtYkRUQXFMZVR5cmlmVFJMZ0dWRGVUZjg?oc=5",
+            "published": "Mon, 27 Jul 2026 07:00:00 GMT",
+            "text": "Stoke City fail with third bid for key striker target The72",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Exeter City FC News - The72",
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE96RVJ0X1Y3RWRlU3B0R0pLRm1GQzd3R09fTmdPQmtESkQwa25HX05WZEprU2k5MW0za2I2R1g5T2tIY21UTU9EX1JnWWNLOEtvNzNzVWhMcUN3bEMtb191M2hNX3pBdw?oc=5",
+            "published": "Mon, 15 Jun 2026 08:16:24 GMT",
+            "text": "Exeter City FC News The72",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "\"From bad to worse\": Stoke City vs Norwich City predictions - The72",
+            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5PNS14TkhsYUdOWTVGb29nQ0R4aGlVMkdORzB5TFhMYXRyLXRPQ1hPNy1Qc3NkRkNmMnFhcVVGS0tjV3B0WWVXcEQ0bmdYRGhYTF81dW5jNW1GSk5QV2xTVGIyRVFDaUFFS081WEdvaFJFWVFESS1zSnFB?oc=5",
+            "published": "Mon, 31 Aug 2026 07:00:00 GMT",
+            "text": "\"From bad to worse\": Stoke City vs Norwich City predictions The72",
+            "language": "en",
+            "sentiment": -1.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Injuries have torn through QPR's defence - who should Julien Stephan start vs Wolves tonight? - The72",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBaWS14OFB0c1VpRUpTdTdzVU9Dak9fS2czVTlERExjdkNKSHQ0WTFiMnFBendaZ1liOTgwTU1abHRuR3Y4MHRKd0UtamVuMTRQZVk3aWlLUUV0bTNzV3FVbTB4OUNvUUVaWUxFUUsxZlJsU1FWVHdJWEloQzR0Zw?oc=5",
+            "published": "Tue, 08 Dec 2026 10:34:00 GMT",
+            "text": "Injuries have torn through QPR's defence - who should Julien Stephan start vs Wolves tonight? The72",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "QPR deliver injury latest with loan decision made as nervous Jimmy Dunne wait continues - The72",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQXlrM0Z0dlc5WUVLS0toZzBfUEY2b3BZdU1RaXVDbm1pV2gyVlg5dmg2WVpGUE9CRUpYMXZDS2hJbElrMEtsbGZPbG5ZNno1bExfSGZwSG9nRkJGZElMV0pVYml6dmpmS0IxUnRwMWhJUHBVNlRlQm9oVnlJVEpOZG1pd1QwTy1l?oc=5",
+            "published": "Mon, 07 Dec 2026 13:51:00 GMT",
+            "text": "QPR deliver injury latest with loan decision made as nervous Jimmy Dunne wait continues The72",
+            "language": "en",
+            "sentiment": -1.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Birmingham City will be without Ethan Laird for six weeks - Who will replace him? - The72",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQWk3aF9tcnZTaFFuUTJHZXpaRWhRMHpGWmlVR3IxTDYtWmRIOTIyMS1hUVpmdl9SU2ZWRjlCRUpESzlKZzlDWVpSbFhNdUw3SktXdHZPM2J4WkxvU0N4ZFlVbHp2enp1QUtlczNjeTJ1bndyclYwcmxxM3owTWRXSV9LRklJM0s4Qi0xSUZzeWVtQQ?oc=5",
+            "published": "Mon, 07 Dec 2026 17:44:00 GMT",
+            "text": "Birmingham City will be without Ethan Laird for six weeks - Who will replace him? The72",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Birmingham City to assess 22-year-old ahead of Millwall clash amid injury worry - The72",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaXY1Wl81Q0JYU21kRjhOU3Y4WC04YXl6WVhCRnQ4ZnpYQzkyWl9NeDU1SU5mU0pvSWVWbndjcElSZzlFWHJoR0VHTGR5c3ByS2ZIc01BYWh4X1Y5Z2NyMmFpM253dC0ybExYRTMxcTYzRTlVNzFBZkdxSHNSZDVLRmg2Y2x0MDgzTWVDVU1BNTU?oc=5",
+            "published": "Mon, 02 Nov 2026 08:00:00 GMT",
+            "text": "Birmingham City to assess 22-year-old ahead of Millwall clash amid injury worry The72",
+            "language": "en",
+            "sentiment": -1.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Lincoln City have appointed Alan Sheehan as their head coach – What can they expect from their new boss? - The72",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNTBWN29RQjc4T3NjR0xCbFpJWkNnZkxVcFJEUS0tYmJCelVNREdja1RabjlGR254bDc0OTNpUUlTd3NpMjVfemZpWmljSU41SGhnem9aaUFHTU5iX1pMWUxmX3FDZHVleFJobnJNM25fSVlzWHcxZHJFZ0pzX1V5TGZBQXVhRmwtNVlYMUdRWkdlZXNq?oc=5",
+            "published": "Mon, 07 Dec 2026 08:00:00 GMT",
+            "text": "Lincoln City have appointed Alan Sheehan as their head coach – What can they expect from their new boss? The72",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "John Eustace confirms extent of David Ozoh's injury after Derby County fears over significant blow - The72",
+            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPczhQTEZSM0R3dVB1WjNneVp3cGVRZmJfUUI5UDRzMExfV21RTmtEOVFFbDRJdV9TcHpmc2JidzRsQ0xpd245cXF1NHpYQ1ZPRDN3UUZjRUZHWDRxMlA3ZXN3WUdXMDdQTDdMajMweVJtWFMzNW41SlVkQ2lWZzF1R0Y0b2FGdw?oc=5",
+            "published": "Mon, 07 Dec 2026 15:27:00 GMT",
+            "text": "John Eustace confirms extent of David Ozoh's injury after Derby County fears over significant blow The72",
+            "language": "en",
+            "sentiment": -1.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Player who trained with Sheffield Wednesday last month finds new club - The72",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMGZFeXdQTnpGSUh4MlBDeEpiWFpjdXg1T3hFOUNweWNBT2M3eFgzWGhQVDZGZ3pkVS11akFLdTlaQ2VqTDltclVCRV9tcGREamRPY3NyLW94OThpSlFoUWtUUEJFdUZJUzI4NlU3M19zYlprejdBNUlqS1lKT3hvZjNxbWxoSjZKM2dWWXFGU0F1T3ViREhtZi14c2xXLXlSZlE?oc=5",
+            "published": "Thu, 13 Aug 2026 07:00:00 GMT",
+            "text": "Player who trained with Sheffield Wednesday last month finds new club The72",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Birmingham City injury worry emerges as in-form man drops out of international squad - The72",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMndXcGRZMlA4Rk5PaUVURmFiaUxMMHN3TC0xOXY0Q3JvSWNrNEdxaURfY280LW9panNqaXdWODJEdGI0UElsdUhyd1NyTThBb0s1aUkzeXo2c2pySUtsNjh0c2dBYVppVTZDVVhSdTZDZnFEUGZPQlozZDJaai1GREZGaw?oc=5",
+            "published": "Fri, 14 Nov 2025 08:00:00 GMT",
+            "text": "Birmingham City injury worry emerges as in-form man drops out of international squad The72",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Four players confirmed absent as QPR prepare for West Brom test - The72",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GZGZzM0Z5Q1BVbHNTcHp5QnliSk9jRnZ1VDNjanpXdmNqUElvNHk3d0hSd21zS3ZqemhWU1NDTGRtVHJ4OU1aVUNJSHpsdXFuZjVheFQ4TkJNNmp1Z2p2OThxVGxrR05lQ2FQODkyeWlqSXBEMXBVRUpLZTF6Sms?oc=5",
+            "published": "Thu, 04 Dec 2025 08:00:00 GMT",
+            "text": "Four players confirmed absent as QPR prepare for West Brom test The72",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Middlesbrough injury update regarding summer signing emerges - The72",
+            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdEFIbHFONWg1NXN6QjVCcUVybWFOZEtsbkExT2t1SlEwU3VuR2xNMDZDV0VJZ1ppd29KNU82QUJfc3dWbzRjNTdSUVAxbTdxNHpOQVEzOFFVQ1Y3UzBRaEViV19nRW9PZVg5eVRueHVLUXVZYWxmYmJjVVZwNkZDdQ?oc=5",
+            "published": "Tue, 16 Dec 2025 08:00:00 GMT",
+            "text": "Middlesbrough injury update regarding summer signing emerges The72",
+            "language": "en",
+            "sentiment": -1.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Birmingham City FC News - The72",
+            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1qcEFUYXZxbHVuaWJ2M2Z0OVdZRTI3MHFuaFdxWW5NLXg1ZkctN25kVDczOXJGRkcyVFJXXzRaYTBJT1JEUVRtaDkwY2RpRlY1RjREZWNQTWNQd3pCczkxYlFTWW1ELXN3VFJQSjdn?oc=5",
+            "published": "Wed, 18 Jun 2025 18:51:35 GMT",
+            "text": "Birmingham City FC News The72",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Stevenage FC News - The72",
+            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA1U3FkeUhoU3JoYy1IekVmMkRhR0gtXzRLSVlBUl84WHdwZE5lMGxNcllLN2FnTUFUMm5xUkZMQUhpMktRbk40RG9aRzZCWW1HcXVWS2t2ZDdacEV3RHdiYWJ6SQ?oc=5",
+            "published": "Wed, 18 Jun 2025 19:22:14 GMT",
+            "text": "Stevenage FC News The72",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Birmingham City FC (İngiltere) - Sonuçlar, İstatistikler, Kadro, Fikstürler - FootyStats",
+            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5JWXVKVEQyLUpsQ1ExSFl5MFQ3MDM0TF9hRG1KOFp1M09MYXJocWVVWWVZVjZpRjFHTzdObkgwMmV1eUJGNFU0LTV2eGlkSTd1MHpQQXl0aFRocFZTUkhjbnZUQ04?oc=5",
+            "published": "Sat, 05 Dec 2020 21:54:11 GMT",
+            "text": "Birmingham City FC (İngiltere) - Sonuçlar, İstatistikler, Kadro, Fikstürler FootyStats",
+            "language": "tr",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Burnley FC (İngiltere) - Sonuçlar, İstatistikler, Kadro, Fikstürler - FootyStats",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VNnhjVUZwUHRLMGRuWldOWEM1Ri05YTV6MGdDaXNLWmY1TnVRWmU1cm9ZMFQxVHJRZG0xM0RzZlVFbFBkMGtydzU0cHhWVXczd2ZydjN6RGR5Zw?oc=5",
+            "published": "Fri, 04 Dec 2020 13:29:24 GMT",
+            "text": "Burnley FC (İngiltere) - Sonuçlar, İstatistikler, Kadro, Fikstürler FootyStats",
+            "language": "tr",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Bolton Wanderers FC (İngiltere) - Sonuçlar, İstatistikler, Kadro, Fikstürler - FootyStats",
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xUUxEbF9XWmVZd3FDZjdpV0d0SS1VV3ZRcXRoLUhCa014dWEyM1h4VG10VVFzdGFwaWZDb254WUhIMGhuNzFyM0ZfRHVZSzlLdTJJdmx4eTBVR1ltM0xYeFNZaDlaZw?oc=5",
+            "published": "Sat, 12 Dec 2020 21:29:26 GMT",
+            "text": "Bolton Wanderers FC (İngiltere) - Sonuçlar, İstatistikler, Kadro, Fikstürler FootyStats",
+            "language": "tr",
+            "sentiment": 0.0
+          }
         ],
         "home": "Lincoln City FC",
         "away": "Stoke City FC"
@@ -2367,419 +2074,7 @@
         ]
       },
       "htft_matrix": [],
-      "market_analysis": [
-        {
-          "match": "Lincoln City FC vs Stoke City FC",
-          "market": "first_half_home",
-          "odds": 3.4,
-          "odds_zone": "HIGH_ODDS",
-          "model_probability_pct": 32.9,
-          "implied_probability_pct": 29.4,
-          "market_probability_pct": 24.5,
-          "fair_odds": 3.03,
-          "value_edge_pct": 8.48,
-          "ev_pct": 12.03,
-          "calibration_gap_pct": 8.48,
-          "consensus": "0/3",
-          "confidence_10": 3.47,
-          "decision": "NO BET",
-          "reasons": [
-            "Model olasılığı %55 altında",
-            "En az 2/3 motor consensus sağlamadı"
-          ],
-          "engines": {
-            "statistical_pct": 33.0,
-            "prediction_pct": 32.9,
-            "intelligence_pct": 33.0,
-            "market_benchmark_pct": 24.5
-          }
-        },
-        {
-          "match": "Lincoln City FC vs Stoke City FC",
-          "market": "corners_under_8_5",
-          "odds": 2.19,
-          "odds_zone": "IDEAL",
-          "model_probability_pct": 50.0,
-          "implied_probability_pct": 45.7,
-          "market_probability_pct": 37.1,
-          "fair_odds": 2.0,
-          "value_edge_pct": 12.93,
-          "ev_pct": 9.5,
-          "calibration_gap_pct": 12.93,
-          "consensus": "0/3",
-          "confidence_10": 4.21,
-          "decision": "NO BET",
-          "reasons": [
-            "Model olasılığı %55 altında",
-            "En az 2/3 motor consensus sağlamadı"
-          ],
-          "engines": {
-            "statistical_pct": 50.0,
-            "prediction_pct": 50.0,
-            "intelligence_pct": 50.0,
-            "market_benchmark_pct": 37.1
-          }
-        },
-        {
-          "match": "Lincoln City FC vs Stoke City FC",
-          "market": "home_win",
-          "odds": 2.7,
-          "odds_zone": "HIGH_ODDS",
-          "model_probability_pct": 40.3,
-          "implied_probability_pct": 37.0,
-          "market_probability_pct": 30.8,
-          "fair_odds": 2.48,
-          "value_edge_pct": 9.51,
-          "ev_pct": 8.88,
-          "calibration_gap_pct": 9.51,
-          "consensus": "0/3",
-          "confidence_10": 3.63,
-          "decision": "NO BET",
-          "reasons": [
-            "Model olasılığı %55 altında",
-            "En az 2/3 motor consensus sağlamadı"
-          ],
-          "engines": {
-            "statistical_pct": 38.5,
-            "prediction_pct": 37.1,
-            "intelligence_pct": 50.0,
-            "market_benchmark_pct": 30.8
-          }
-        },
-        {
-          "match": "Lincoln City FC vs Stoke City FC",
-          "market": "draw",
-          "odds": 2.93,
-          "odds_zone": "HIGH_ODDS",
-          "model_probability_pct": 33.1,
-          "implied_probability_pct": 34.1,
-          "market_probability_pct": 28.4,
-          "fair_odds": 3.02,
-          "value_edge_pct": 4.73,
-          "ev_pct": -2.94,
-          "calibration_gap_pct": 4.73,
-          "consensus": "0/3",
-          "confidence_10": 2.52,
-          "decision": "NO BET",
-          "reasons": [
-            "Model olasılığı %55 altında",
-            "Beklenen değer (EV) %3 altında",
-            "En az 2/3 motor consensus sağlamadı"
-          ],
-          "engines": {
-            "statistical_pct": 28.7,
-            "prediction_pct": 29.2,
-            "intelligence_pct": 50.0,
-            "market_benchmark_pct": 28.4
-          }
-        },
-        {
-          "match": "Lincoln City FC vs Stoke City FC",
-          "market": "btts_over_2_5",
-          "odds": 2.17,
-          "odds_zone": "IDEAL",
-          "model_probability_pct": 44.1,
-          "implied_probability_pct": 46.1,
-          "market_probability_pct": 46.1,
-          "fair_odds": 2.27,
-          "value_edge_pct": -2.0,
-          "ev_pct": -4.33,
-          "calibration_gap_pct": -2.0,
-          "consensus": "0/3",
-          "confidence_10": 3.12,
-          "decision": "NO BET",
-          "reasons": [
-            "Model olasılığı %55 altında",
-            "Model-market olasılık farkı %2.5 altında",
-            "Beklenen değer (EV) %3 altında",
-            "En az 2/3 motor consensus sağlamadı"
-          ],
-          "engines": {
-            "statistical_pct": 42.0,
-            "prediction_pct": 43.4,
-            "intelligence_pct": 50.0,
-            "market_benchmark_pct": null
-          }
-        },
-        {
-          "match": "Lincoln City FC vs Stoke City FC",
-          "market": "over_2_5",
-          "odds": 1.84,
-          "odds_zone": "IDEAL",
-          "model_probability_pct": 50.3,
-          "implied_probability_pct": 54.3,
-          "market_probability_pct": 45.2,
-          "fair_odds": 1.99,
-          "value_edge_pct": 5.05,
-          "ev_pct": -7.46,
-          "calibration_gap_pct": 5.05,
-          "consensus": "0/3",
-          "confidence_10": 3.47,
-          "decision": "NO BET",
-          "reasons": [
-            "Model olasılığı %55 altında",
-            "Beklenen değer (EV) %3 altında",
-            "En az 2/3 motor consensus sağlamadı"
-          ],
-          "engines": {
-            "statistical_pct": 50.0,
-            "prediction_pct": 50.9,
-            "intelligence_pct": 50.0,
-            "market_benchmark_pct": 45.2
-          }
-        },
-        {
-          "match": "Lincoln City FC vs Stoke City FC",
-          "market": "btts_yes",
-          "odds": 1.64,
-          "odds_zone": "IDEAL",
-          "model_probability_pct": 55.1,
-          "implied_probability_pct": 61.0,
-          "market_probability_pct": 50.8,
-          "fair_odds": 1.81,
-          "value_edge_pct": 4.36,
-          "ev_pct": -9.61,
-          "calibration_gap_pct": 4.36,
-          "consensus": "2/3",
-          "confidence_10": 4.53,
-          "decision": "NO BET",
-          "reasons": [
-            "Beklenen değer (EV) %3 altında"
-          ],
-          "engines": {
-            "statistical_pct": 56.0,
-            "prediction_pct": 57.0,
-            "intelligence_pct": 50.0,
-            "market_benchmark_pct": 50.8
-          }
-        },
-        {
-          "match": "Lincoln City FC vs Stoke City FC",
-          "market": "first_half_away",
-          "odds": 2.7,
-          "odds_zone": "HIGH_ODDS",
-          "model_probability_pct": 33.2,
-          "implied_probability_pct": 37.0,
-          "market_probability_pct": 30.8,
-          "fair_odds": 3.01,
-          "value_edge_pct": 2.39,
-          "ev_pct": -10.35,
-          "calibration_gap_pct": 2.39,
-          "consensus": "0/3",
-          "confidence_10": 2.53,
-          "decision": "NO BET",
-          "reasons": [
-            "Model olasılığı %55 altında",
-            "Model-market olasılık farkı %2.5 altında",
-            "Beklenen değer (EV) %3 altında",
-            "En az 2/3 motor consensus sağlamadı"
-          ],
-          "engines": {
-            "statistical_pct": 33.0,
-            "prediction_pct": 33.1,
-            "intelligence_pct": 33.8,
-            "market_benchmark_pct": 30.8
-          }
-        },
-        {
-          "match": "Lincoln City FC vs Stoke City FC",
-          "market": "cards_under_4_5",
-          "odds": 1.72,
-          "odds_zone": "IDEAL",
-          "model_probability_pct": 50.0,
-          "implied_probability_pct": 58.1,
-          "market_probability_pct": 48.5,
-          "fair_odds": 2.0,
-          "value_edge_pct": 1.5,
-          "ev_pct": -14.0,
-          "calibration_gap_pct": 1.5,
-          "consensus": "0/3",
-          "confidence_10": 3.45,
-          "decision": "NO BET",
-          "reasons": [
-            "Model olasılığı %55 altında",
-            "Model-market olasılık farkı %2.5 altında",
-            "Beklenen değer (EV) %3 altında",
-            "En az 2/3 motor consensus sağlamadı"
-          ],
-          "engines": {
-            "statistical_pct": 50.0,
-            "prediction_pct": 50.0,
-            "intelligence_pct": 50.0,
-            "market_benchmark_pct": 48.5
-          }
-        },
-        {
-          "match": "Lincoln City FC vs Stoke City FC",
-          "market": "away_win",
-          "odds": 2.04,
-          "odds_zone": "IDEAL",
-          "model_probability_pct": 41.1,
-          "implied_probability_pct": 49.0,
-          "market_probability_pct": 40.8,
-          "fair_odds": 2.43,
-          "value_edge_pct": 0.33,
-          "ev_pct": -16.11,
-          "calibration_gap_pct": 0.33,
-          "consensus": "0/3",
-          "confidence_10": 2.96,
-          "decision": "NO BET",
-          "reasons": [
-            "Model olasılığı %55 altında",
-            "Model-market olasılık farkı %2.5 altında",
-            "Beklenen değer (EV) %3 altında",
-            "En az 2/3 motor consensus sağlamadı"
-          ],
-          "engines": {
-            "statistical_pct": 39.6,
-            "prediction_pct": 38.0,
-            "intelligence_pct": 50.0,
-            "market_benchmark_pct": 40.8
-          }
-        },
-        {
-          "match": "Lincoln City FC vs Stoke City FC",
-          "market": "cards_over_4_5",
-          "odds": 1.62,
-          "odds_zone": "IDEAL",
-          "model_probability_pct": 50.0,
-          "implied_probability_pct": 61.7,
-          "market_probability_pct": 51.5,
-          "fair_odds": 2.0,
-          "value_edge_pct": -1.5,
-          "ev_pct": -19.0,
-          "calibration_gap_pct": -1.5,
-          "consensus": "0/3",
-          "confidence_10": 3.45,
-          "decision": "NO BET",
-          "reasons": [
-            "Model olasılığı %55 altında",
-            "Model-market olasılık farkı %2.5 altında",
-            "Beklenen değer (EV) %3 altında",
-            "En az 2/3 motor consensus sağlamadı"
-          ],
-          "engines": {
-            "statistical_pct": 50.0,
-            "prediction_pct": 50.0,
-            "intelligence_pct": 50.0,
-            "market_benchmark_pct": 51.5
-          }
-        },
-        {
-          "match": "Lincoln City FC vs Stoke City FC",
-          "market": "btts_no",
-          "odds": 1.69,
-          "odds_zone": "IDEAL",
-          "model_probability_pct": 44.9,
-          "implied_probability_pct": 59.2,
-          "market_probability_pct": 49.2,
-          "fair_odds": 2.23,
-          "value_edge_pct": -4.36,
-          "ev_pct": -24.15,
-          "calibration_gap_pct": -4.36,
-          "consensus": "0/3",
-          "confidence_10": 3.17,
-          "decision": "NO BET",
-          "reasons": [
-            "Model olasılığı %55 altında",
-            "Model-market olasılık farkı %2.5 altında",
-            "Beklenen değer (EV) %3 altında",
-            "En az 2/3 motor consensus sağlamadı"
-          ],
-          "engines": {
-            "statistical_pct": 44.0,
-            "prediction_pct": 43.0,
-            "intelligence_pct": 50.0,
-            "market_benchmark_pct": 49.2
-          }
-        },
-        {
-          "match": "Lincoln City FC vs Stoke City FC",
-          "market": "under_2_5",
-          "odds": 1.52,
-          "odds_zone": "ACCEPTABLE",
-          "model_probability_pct": 49.7,
-          "implied_probability_pct": 65.8,
-          "market_probability_pct": 54.8,
-          "fair_odds": 2.01,
-          "value_edge_pct": -5.05,
-          "ev_pct": -24.44,
-          "calibration_gap_pct": -5.05,
-          "consensus": "0/3",
-          "confidence_10": 3.43,
-          "decision": "NO BET",
-          "reasons": [
-            "Çok düşük oran (< 1.55)",
-            "Model olasılığı %55 altında",
-            "Model-market olasılık farkı %2.5 altında",
-            "Beklenen değer (EV) %3 altında",
-            "En az 2/3 motor consensus sağlamadı"
-          ],
-          "engines": {
-            "statistical_pct": 50.0,
-            "prediction_pct": 49.1,
-            "intelligence_pct": 50.0,
-            "market_benchmark_pct": 54.8
-          }
-        },
-        {
-          "match": "Lincoln City FC vs Stoke City FC",
-          "market": "corners_over_8_5",
-          "odds": 1.29,
-          "odds_zone": "ACCEPTABLE",
-          "model_probability_pct": 50.0,
-          "implied_probability_pct": 77.5,
-          "market_probability_pct": 62.9,
-          "fair_odds": 2.0,
-          "value_edge_pct": -12.93,
-          "ev_pct": -35.5,
-          "calibration_gap_pct": -12.93,
-          "consensus": "0/3",
-          "confidence_10": 3.45,
-          "decision": "NO BET",
-          "reasons": [
-            "Çok düşük oran (< 1.55)",
-            "Model olasılığı %55 altında",
-            "Model-market olasılık farkı %2.5 altında",
-            "Beklenen değer (EV) %3 altında",
-            "En az 2/3 motor consensus sağlamadı"
-          ],
-          "engines": {
-            "statistical_pct": 50.0,
-            "prediction_pct": 50.0,
-            "intelligence_pct": 50.0,
-            "market_benchmark_pct": 62.9
-          }
-        },
-        {
-          "match": "Lincoln City FC vs Stoke City FC",
-          "market": "first_half_draw",
-          "odds": 1.86,
-          "odds_zone": "IDEAL",
-          "model_probability_pct": 33.8,
-          "implied_probability_pct": 53.8,
-          "market_probability_pct": 44.7,
-          "fair_odds": 2.95,
-          "value_edge_pct": -10.88,
-          "ev_pct": -37.04,
-          "calibration_gap_pct": -10.88,
-          "consensus": "0/3",
-          "confidence_10": 2.56,
-          "decision": "NO BET",
-          "reasons": [
-            "Model olasılığı %55 altında",
-            "Model-market olasılık farkı %2.5 altında",
-            "Beklenen değer (EV) %3 altında",
-            "En az 2/3 motor consensus sağlamadı"
-          ],
-          "engines": {
-            "statistical_pct": 34.0,
-            "prediction_pct": 34.0,
-            "intelligence_pct": 33.2,
-            "market_benchmark_pct": 44.7
-          }
-        }
-      ]
+      "market_analysis": []
     },
     {
       "home": "Preston North End FC",
@@ -2829,12 +2124,358 @@
         }
       },
       "intelligence": {
-        "mentions": 0,
-        "web_score": 0.0,
-        "confidence": 0.0,
-        "sources": [],
+        "mentions": 38,
+        "web_score": -0.0526,
+        "confidence": 1.0,
+        "sources": [
+          "Google News RSS"
+        ],
         "risk_flags": [
-          "web_data_unavailable"
+          "multiple_injury_or_suspension_mentions"
+        ],
+        "items": [
+          {
+            "source": "Google News RSS",
+            "title": "Preston North End v Portsmouth: Confirmed lineups and team news - news.bet365.com",
+            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNa2piMFlQa0ZDckhDbTltcHNQcjFOTHlTenIwb3BPUHBzZzUzZ29reFZTc2lXNFYzYXp6a19yOHBhT240TXZESDFaR3BnaE5YV3JhUEoxRTQ5NVFMLU9UQ0o0UVlmTzlmRnQ2TFlPUXlJMTQxVXpSNzY0TnhQZlFHeTlOMlFyS21IbENkQldWUk42X3hnZWJiS2ZnekVfWVFpRFhFRWVsMXBjOVlHdjBDN1RzWEtOZEpHbTVXcg?oc=5",
+            "published": "Wed, 09 Dec 2026 18:31:32 GMT",
+            "text": "Preston North End v Portsmouth: Confirmed lineups and team news news.bet365.com",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Preston North End vs Portsmouth predictions and betting tips: Honours look likely to be shared at Deepdale - Squawka",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVEZKdGsxMmlvWURUN2RjdG1kMThZZ3E4Q2VSMFEtaTE5SXhzcENYZktBWllZbFdEdUxodG9TVUpDRjVUQ1FSd2ZhWUdkNnBhdjF1OGlHVlI4X0hRc1AxUFRRa2w0OWZBcnAwc2xGODdGN19pZWo3ZUZfcmU5ZXhKSnpoM2p3S2tkbGVpallVMkZkTzlzdUVYelpuUE9QQQ?oc=5",
+            "published": "Mon, 07 Dec 2026 15:06:08 GMT",
+            "text": "Preston North End vs Portsmouth predictions and betting tips: Honours look likely to be shared at Deepdale Squawka",
+            "language": "en",
+            "sentiment": 1.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "How to watch Preston North End v Portsmouth: Live stream, TV channel and kick-off time - news.bet365.com",
+            "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNT1A2Y0x0ZXd6YkpBZ1BpVndwRS0tNDlsNDBxYmRnNkVZTWpkbEdfNnh2SFpvRE1YTVVlX29rbkNiRl9YWEk3X1Z2OF85aTlzQmlUX05NV1VWazlYbFJpcHlfY2h4a0ZRc2xfb1NoS2E2MFg1LWIwMFg4NE1HU1d0aXlIc0o4cWp1bnlQclNLNEVBUmxLRWV4Z1I3Ti1CR3NicmRCU2w1RU1kdEFwN1ZKNmFQaklDSTQzTEV0MEw1YUh0UVN5UkFEeGROTFM3bThmcnFjdmFtdU5Ydw?oc=5",
+            "published": "Wed, 09 Dec 2026 10:47:28 GMT",
+            "text": "How to watch Preston North End v Portsmouth: Live stream, TV channel and kick-off time news.bet365.com",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Pochettino blames league for Yoro blow | The Daily Telegraph - Sport - PressReader",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ENUJOVmRRdFlqZTR5RWhzc0dYM2Jab0FhYkdhdWRXbnpkOWgwVGdyZnVhaDdfc1lFV0RNRmo4Z0FJQktUUUtpOTh0TjZhN1k4S0xTa2R3c2E5QlNLVGxNVA?oc=5",
+            "published": "Tue, 08 Dec 2026 09:05:16 GMT",
+            "text": "Pochettino blames league for Yoro blow | The Daily Telegraph - Sport PressReader",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Match Pack | Portsmouth (H) - Preston North End FC",
+            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQkhtbmtlcEM2YlRVYlRucDk1eTNZTkxybVUwVVNPMC1RQzNsNXhVX3VTbXAzWldVR3JNdWQwSHVyNUx4Ym5vLWtFTmx3OVV0STgxdU9UZ1c3Sl91WC1qNHZVaGhjYk1fZHJEN0xOeWhROHR4cFQxN2t2R3QzOVY3dA?oc=5",
+            "published": "Thu, 05 Feb 2026 08:00:00 GMT",
+            "text": "Match Pack | Portsmouth (H) Preston North End FC",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Preston North End v Portsmouth Bet Builder: Honours even in 16/1 Deepdale Bet Builder - news.bet365.com",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZlVqQ2tFODhPbWtaUm5XNl8zLWVCRXJheGhuQkQ2TS1mR0N6OW1PZGtvbWUyT0JaMjRCM0w1c0pYemJ3d09DTjNUeWlFd2Y3cWR2YnpUUFludWp6WFFCZnFkTHF5M1pDTFY0bC1Yb2pTamdPYTFQQkF6UVN0S2w5aUF0ZjlFR0FhSHptdE5wYXB0NVFWVnV4amZLZXVJTFg3M3B0Z1FjRzMwdGUzWGVLakh3?oc=5",
+            "published": "Wed, 09 Dec 2026 09:37:53 GMT",
+            "text": "Preston North End v Portsmouth Bet Builder: Honours even in 16/1 Deepdale Bet Builder news.bet365.com",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "FA charges - January 2026 - TheFA.com",
+            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1YV1ZpODBoR1RjZnN1QXAzSHJPSTFjVnBldDZRNW1Jb0pqQVMzZkx2UFBtZmFuaFBQVlZ3X1RqQnBBcE1qM01pd2RxUWM4OERBUF9CMXU3eF9MS29LcTFueWJwWHV4T2Q3ZXgtQzBzb0VOc0N3aGd5QjlGcw?oc=5",
+            "published": "Wed, 04 Feb 2026 08:00:00 GMT",
+            "text": "FA charges - January 2026 TheFA.com",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Soccer Odds & Predictions - OG Prediction Markets",
+            "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1XWGp4TDVjTkJrNnBMLWNEQXk1MGtzak1Tb19GTFp1cHV2dHoxZ1lYWDJTVjJ0NXpOYUxhNGR3YzhiUQ?oc=5",
+            "published": "Fri, 29 May 2026 17:52:56 GMT",
+            "text": "Soccer Odds & Predictions OG Prediction Markets",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Preston post-match notebook: Horrendous first half shows clear out is needed - Deepdale Digest",
+            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNV3IwSlFjaXhya2p5b0xHMlZyR3dZcEpRd3IxVUcxZGNLejJfX2VjOU4tbWl1STIyQVhGaVZUdjJsVEk0alVtUkJHU2lwaXNBd3JyY1oyelVEc1dfZjNxeEY5M3A1cldGYmRYWi1NZlRpYXVmWm52U3V6RFdUN3AwSzNFRWR0bXY2dWRhRVRObFBKT2RJTXRXUEZoWUF2TjNnU0FZSExuOWI3dEVwT25kX1FyWjB6em9OMkYxRg?oc=5",
+            "published": "Sat, 09 Nov 2024 08:00:00 GMT",
+            "text": "Preston post-match notebook: Horrendous first half shows clear out is needed Deepdale Digest",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Liverpool Add Freddie Woodman to Goalkeeping Ranks - The Liverpool Offside",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWXYwVnJPT2I5YnF0c3RSRWgtVlpiTjFLaE51ZVBBOU5tQjVxUXl6T3FBZ0kzMmRPUmdfNkgyc2MzNEVGTVR1aDBHY3ZrODlYLWI5NVVqS0NfSEJfS2pYRm40cjVYZE9iamV0eTJ1S2R3V1ZiS3pqMXlocm1MZkpNWngxWmQ0cDRDekRXSHR3YVRhWVZjWFFrU3gyLV9WbTZvMlQ4WmdvNGQ5Tzg?oc=5",
+            "published": "Fri, 27 Jun 2025 07:00:00 GMT",
+            "text": "Liverpool Add Freddie Woodman to Goalkeeping Ranks The Liverpool Offside",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "How many points are required for Championship survival? What PPG and historic totals tell us about the relegation battle - EFL Analysis",
+            "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZ281b0RZcVJhZG1VTGptalZqZnZoWEJHUlRsS0pfMGNtRHlhekRuSk9FWHdGcG9MQjV4Yno2UVVxWTZkVTlQaHd1Ylc0clNQdHZFaHlndUlKSlF4WEFSUEhVanRsZGhwcHMwbXNuMWVjQUx6UzFwTWd2ZXJkSFM0ZjVzV3B3akRURFlLRU5FbFJnc2Nua0pva3VGd2JpTEIxdGtuZG0tRlY2UmJybXJadnk3NnVPTVJMcXd5eWF0UVpZOGRZaEVvZE9PS2U4MWw0UkpzQVdpNE1XVXdwZFpEeVRSZ2E5THc?oc=5",
+            "published": "Fri, 04 Apr 2025 07:00:00 GMT",
+            "text": "How many points are required for Championship survival? What PPG and historic totals tell us about the relegation battle EFL Analysis",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "When is the 2025/26 FA Cup third round draw? - Manchester City FC",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LUjNBdUNBbEdqY09faWpMVVc5U1pnZUtYOGZCbTBQc293M2FCVEhBeWZtd2I1N3J5Y083bnBqM29aR09pWmxyZ29ZbTZSTUlHR2gyTDZkOHdndEczb3BmR0xpZ0xSenR6LUIxcS1PMGxRcTltUlQtaVZWSFN0Mkk?oc=5",
+            "published": "Sun, 07 Dec 2025 08:00:00 GMT",
+            "text": "When is the 2025/26 FA Cup third round draw? Manchester City FC",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Darel Russell Joins Toronto - Toronto FC",
+            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GMDBkejNoT2RnMmFHZS1xT0Q1MGJ4VzEwdWo1M1YycXRzWlpoRTdtajd4Nkhmd2J5Z1BEWUtPMDdOdDVtZWphVzR3TnpQVm1ac2dLaWd5UVFCM1U0Skhfa2hIMHdncU5s?oc=5",
+            "published": "Fri, 01 Mar 2013 08:00:00 GMT",
+            "text": "Darel Russell Joins Toronto Toronto FC",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Preston-linked free agent Andy Cannon admits he wants to sign for a team up north - Deepdale Digest",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNakY4SHJDRW1IZm9XOEg3VDZNbDhQS01FdDRCdFZRb1NYeFZnNFFUemZBOUpraFJjbW9DQ25vWGJ6VWxhWVpBZ2hZeERZYWNnSnRzbUh3Qmh2S3ZvbkxFbEg2OXNWQWdDeTg3bW52X3NhRWtQbVpiTl95TFpfQ1BhN2FZWHhmbEh4N2NUMkxUU0pfTnpZYkJtcmlFbU5qUjRKTDdqTzEtQ0Rxa1p2S1FSMnc4S29vbXFLcEE?oc=5",
+            "published": "Tue, 01 Jun 2021 07:00:00 GMT",
+            "text": "Preston-linked free agent Andy Cannon admits he wants to sign for a team up north Deepdale Digest",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Report: Preston looking to released Portsmouth midfielder Andy Cannon - Deepdale Digest",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVWJEMWgyc0ptU1R1aXA3Vl84RVd3aHQ0TFlpTTdjbGluaTI5Vi1ieGxiYUd4Z0lZOTNzaEY0QTNYdkxMMnNFSUlQRlZUZlA4eGpCUEVPT1hCbHZIeDE2NnlJMmxMYzhkWDFMak9LZVV4Ri1RakVoMTJFVHRDa2J3Sm9idndLUjEzNTliUmZ6ZGRhbGpXX1cxVW4zMVpPM08xOGEybHVXZWR5Ni0wQnhj?oc=5",
+            "published": "Tue, 25 May 2021 07:00:00 GMT",
+            "text": "Report: Preston looking to released Portsmouth midfielder Andy Cannon Deepdale Digest",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Bolton Wanderers vs Preston North End predictions and betting tips: Preston to ruin Bolton's big return - Squawka",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNLXJMQ2JkMUlZRkNBSTIxVy0tbThGNnUzaTdyMzhpa292NV9ZQXZfaHAwTGlBeUdVWDU1STRuU0FuUWNJWm90Ym5RQTBZQU9oRWUyZUkxMlFEaU5WTnBTajJZX0ZIMU0wYkMyZzdZSVpJV2l5b000SUl4SUZMMGxpOWVmMWxpYjhDN1ozVVJ0Yw?oc=5",
+            "published": "Sat, 15 Aug 2026 07:00:00 GMT",
+            "text": "Bolton Wanderers vs Preston North End predictions and betting tips: Preston to ruin Bolton's big return Squawka",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Derby County fans all in agreement about Jerry Yates after Preston, one thing should happen - Derby County News",
+            "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRzNSSHczdmRDUHVCOERZSnZPeXhzOVdvZmdobDdJR2djbTBGUkJ4SWF4LXdPZjZsUEdDSHhwM1cwWlBNUS1HdHh2TmVEVUI3Wl92ck9iaTl1dk9tcnFySHhONGgzaFRvWjNXRUFpdS0tcEsyVERrWlhIckxNTU9jVDYyUGE4OXdiVTBZLUM0aW9HTWRrelhwYWtRM2pDem9LT3IyZzZ5WlhGZk9ZTlN1TDl2TFg4Wi1vbFdHeWg1RmctY2Flamdxdk1fMElHeHhV?oc=5",
+            "published": "Sat, 23 Nov 2024 08:00:00 GMT",
+            "text": "Derby County fans all in agreement about Jerry Yates after Preston, one thing should happen Derby County News",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Charlton Athletic vs Preston predictions and betting tips: Addicks fancied after West Ham win - Squawka",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWTdEc2p5cV9pdE9odkNRb3BVeWhkZmwxTXl0cmgwWkViTUxLUHNkaEVMQW83dTZ5Vk02N1Fnc0RuU0ZYMW5JNFd4Wk4xcXNVVkdSaldvczBiSk1nOFFjcHJ2YXU3N0N0TFR5MnRUTEw5ZC1BbXZHTXFkSmVCLTE0Wkk1YkJjMThVZHc5OVhjdw?oc=5",
+            "published": "Sat, 05 Dec 2026 08:00:00 GMT",
+            "text": "Charlton Athletic vs Preston predictions and betting tips: Addicks fancied after West Ham win Squawka",
+            "language": "en",
+            "sentiment": 1.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Preston vs Wolves predictions and betting tips: Hosts can get a result at Deepdale - Squawka",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPenZwZVE4c2JzVkxvWGRzeHFyUUpfdTlHTXEybjl2eWk0Ym1sNHBjSkFYa3VzMDIwbDA4cnlIVVFvYkdsT1RyNi0xZVZwQXZENzNsZEZoQkZPVndEM09LR2pXTXBLeVFKX2pKYXZpSE82VmhiMUIzeU5QZHd0c3NMZm5vdm5PaHN6QWVPM2llZUY3MlBrRzBDSDAyRGQzWW9MUHN1TQ?oc=5",
+            "published": "Sat, 05 Dec 2026 08:00:00 GMT",
+            "text": "Preston vs Wolves predictions and betting tips: Hosts can get a result at Deepdale Squawka",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Preston interested in signing Cheltenham captain Will Boyle - Deepdale Digest",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNUVQYzdGaTQ0cnhNUXR4dnRxZWVTTFlIQ05uNlQ3QkxfckVCVWdya1NLOC1SQWk2anNxZ1ZNN2h5aDB2c05SV0FpdGRtTDhDVUtBRHI2MnROaVFSMWh1NVc4RnhqaWZaRjI5UE1ZX3hYdENuMVM2QnlOampQdWFqM29SNGxndnB4MXNvMHc3QTN4V0Jxa2FYeTBERWxGQ3BZVEwyZA?oc=5",
+            "published": "Thu, 07 Apr 2022 07:00:00 GMT",
+            "text": "Preston interested in signing Cheltenham captain Will Boyle Deepdale Digest",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Preston vs Portsmouth Prediction, Betting Tips, Lineups & Odds | 09 Dec 2026 - Sportsgambler",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNEZFWFF6ajlXZVNVZUxKNUktdmZ5alp2TnJUdXI0SnNXcURYSjFxWHFnSEZlVnZJb3pnU1FMY3ZQTmJLU2lrbFJBOW15UTRqekhHTVZBbDlCaEFJZ3NGcFlnRVBuMFNDTTFINHVZSmY2WS1BZ1lOYXZSNWVBZVM1VHpHMmdTSm9FcFJrNTFNdE1zQng2V3JQRl9rZzB2a2k1QVhST094T3dsUElkbVE?oc=5",
+            "published": "Wed, 09 Dec 2026 18:10:58 GMT",
+            "text": "Preston vs Portsmouth Prediction, Betting Tips, Lineups & Odds | 09 Dec 2026 Sportsgambler",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "‘All pulling in the same direction’: Preston North End vs Portsmouth predictions - The72",
+            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNDRfUE5SN0xpeHBoZi1kZ1FicVM0Z2RHOF9XN3F5VWxGSi1lRVRxS05ZTEw4eDNpRXF5U3ZZSDd3bmVLYlZhRTZJRHBIellYeGFMbzBnV08zWk1feWVMZEptbmRuTnVkU3V1TzJGdHZPSl9tS3h2RUdLNE5lZ3Bybg?oc=5",
+            "published": "Tue, 08 Dec 2026 07:30:00 GMT",
+            "text": "‘All pulling in the same direction’: Preston North End vs Portsmouth predictions The72",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Preston North End FC - Portsmouth FC betting tip & best odds | 09.12.2026 - Futbol24",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPREtMVVNJWk5wbU5uSUlLcjdfWXBSMS1xTktIX1B2ZXp1TmhyMk52WjFiR3pRY2ZpUnNUcUIxS09IN1RzY25rRURmMVFUd1d2NlpteW9ycFVzSm1JbXZFWllQeTlfOFZHT2ZsajFwQ0dIWEtLSG44dGptYVFrejRobDVRQ1VYbWpYMzJUSTAwcXNHcC1tT0FaLUdyTnpleGp3QUwzU0FiOA?oc=5",
+            "published": "Wed, 09 Dec 2026 18:04:09 GMT",
+            "text": "Preston North End FC - Portsmouth FC betting tip & best odds | 09.12.2026 Futbol24",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Report: Peter Ridsdale spotted on potential Preston scouting mission ahead of transfer window - Deepdale Digest",
+            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWTV5bUdLNXRtV0d4LXR3R2paR2Y5LVRGMnpVZVFPM1VCNHdGb2ZBNHFldWo5OXp3UjZFSU5sUzZCS0x0VFhuY29COEh5UkZMYVJNSzlNWm5GYzBwRG1LcDVMa0x3MjJ4WU5sbkZpNFZxTmJPMEFNVlpKY1hFaW5adlRkNWF4dVBkTFl6TURDRDNCZVVBWkRaWndVLUtrdEVxeTc3b0RGTFMxWksxZFdwS3NxenBhLTF1UTN2dXFqcnVKVUNEUk96WA?oc=5",
+            "published": "Tue, 04 May 2021 07:00:00 GMT",
+            "text": "Report: Peter Ridsdale spotted on potential Preston scouting mission ahead of transfer window Deepdale Digest",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Preston v Pompey: Early team and injury news as 21 out and 1 doubt for showdown - Portsmouth News",
+            "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPaldVUE5kSXl4TERfOUx0VEFRUW1QQXJheU1KLTBBYk9Ub3NNZ2xCX2F2OUdtZE5XWHZOYlkyZ3FjOC04MWhVbDdwS2FjYkduS3YwS2FqWkpoLUl3bHd0MHlEU25CeDFLWno2Q1VTTmQyT0dQRUtIYXAxb2V6dXdvRDFzSGt3eWhSbU9relRGcm1ENWNpc3FKNnFheF9iaExFM1pWM3YySm41T2g0dndMN2V3aGlvWW95b3lZenpCN1ZFcnNlUlo5SVFiQUdBSXFyeFUtNk5HZ2thVDB0Tm1IWG42RkVHSmpoMjZFY3IyR254LTVublV6X1lCcVhpaUJOTFZVWjd1cmZsS3dHcU5IM2o5R1JzaW5aYUJ1N2I4ekpCU3ZIQXU2a3Z0amVyUQ?oc=5",
+            "published": "Wed, 09 Dec 2026 05:00:00 GMT",
+            "text": "Preston v Pompey: Early team and injury news as 21 out and 1 doubt for showdown Portsmouth News",
+            "language": "en",
+            "sentiment": -1.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Preview: Preston North End vs Portsmouth - prediction, team news, lineups - Sports Mole",
+            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaDlUOXhoNC1UejdrSTBnN0lscXpITjBWWGt5RFlhM2dmeEpLbnpMR0RKaXppdHJMYXlOZk5zV2REblhjdFBHTFpRV3ZoUGhiN2VaMVd6U25OMjB2UExLUlVRY3AycXFIM09DbzY5RkxtbnhGWGJfRVRuMU9qVm02cWpHSVF1WEM4Mzk0dTEwRTVRWEttUF9NdDZONUZCYkNKeC1VaGlFcG1wQ3ZaMWZheXhjSXppLWtPWmNsZjZtSW1pVTJQ?oc=5",
+            "published": "Mon, 07 Dec 2026 11:25:43 GMT",
+            "text": "Preview: Preston North End vs Portsmouth - prediction, team news, lineups Sports Mole",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "‘We are thin...’ Portsmouth struggling with injury crisis ahead of Preston North End as 13 stars unavailable - Lancashire Evening Post",
+            "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOYUxJOXljZGJ3SkZvdmdwMlFOOGtVQ1RUV2pJLVhlREJsNDc1LXJlZVF3X1ZpMmdRVVFDTVNyeGFGajlxWDdMendtYWlmcFhpVnB3UTdObndsWG8xeFRnRWpNcE1iNXNpWUVfQ2RhMEV1bTU4TDN5MXVSRWlFSGV6YUFXMnN5bzJwTU8yZldGeFBOeXZRVXIta3Z6OXZ0em1NZWNfb29TNVo2VTBHZTFBcE9rZjVjREhfMkU2WkdOTlY1aU5yN21PUVRJT21iRk5nclA4OVpvT2tacWRDRkgtR1ljQQ?oc=5",
+            "published": "Tue, 08 Dec 2026 18:02:00 GMT",
+            "text": "‘We are thin...’ Portsmouth struggling with injury crisis ahead of Preston North End as 13 stars unavailable Lancashire Evening Post",
+            "language": "en",
+            "sentiment": -1.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Portsmouth boss switches up attack amid injury crisis at Preston North End - Portsmouth News",
+            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQS29HVkhwbzdGS09EYzdGSzlLb0s3SDBxWWpVRUdyT3ZZNERQY2tKbWlVZUE1RUhFTHNtamhEc2liOU9YSVIzTlpCUGdVSnNKMHZvOUxydUp6LTJhdmhKZzdVU2hXWlN4YkR5LVhnLU5WdXhpTTNHVkxjc0tHLUhXRF9HRi1jRzlFOFFYQ04yYnlxMjh0OEIyNXh0S1VERTJEYVR1S09hMmJHYUwwOEI0NGcwZVppRU5hdXl1WDRhWHVqbmVu?oc=5",
+            "published": "Wed, 09 Dec 2026 18:40:00 GMT",
+            "text": "Portsmouth boss switches up attack amid injury crisis at Preston North End Portsmouth News",
+            "language": "en",
+            "sentiment": -1.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Preston North End predicted starting XI vs Portsmouth as Mills returns and Alexander could take selection risk - Lancashire Evening Post",
+            "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxObUlDLTBxZ2NyYlZxck1TU3dwOG1MZ3hMdTZaYmI5VV9tel8yN3NpUS12SjZoMk1wZ0tYOG12eWpSUXVJclloTmFmNzN5cGpwUWFuT3kwTkt1eHpXZlM0aFpwQlM2ckhsUXJJSFBXeUFfaVNsUGJJNkJQQkwyS3l1RzVvM2xEdWZtNzU2bVZ4N2FIOGdpT0hTMmhLWVRTMmUxYnFwdU9oVzhMeXcxV0NaUGxYSE5zVm9ZazBWWENkVmpuSEVZd2FvRjBfd08tZktmSGtIOGNxMmlSSmJwYUFWNVVUWXVYcm4teWFxWmNXWlpZRm4yd1JpOTI2THc?oc=5",
+            "published": "Wed, 09 Dec 2026 06:02:00 GMT",
+            "text": "Preston North End predicted starting XI vs Portsmouth as Mills returns and Alexander could take selection risk Lancashire Evening Post",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Graham Alexander makes two changes to PNE team for Portsmouth fixture - Lancashire Evening Post",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNc09wVENLYUJVQmltbFZKOEJqSzYzcnZ4UUwyN1lUbmVNN2xqVlJaWEE0eHhDSmFDMDU3S3dLVC1XREpYQ0ZyQThVODJ5YXdXdmY5VUZaVTFkVng0enFxd2xlNS1KenFaV0FoaV9aeGRid1hCNUE0U3ZhNl9IdGFTOWtMQzZ0bjlYTWhfMVE0REF5MTlhd3N4ZkhTV2FhWEU?oc=5",
+            "published": "Wed, 09 Dec 2026 18:37:00 GMT",
+            "text": "Graham Alexander makes two changes to PNE team for Portsmouth fixture Lancashire Evening Post",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "FA Cup third-round draw recap - Man Utd play Brighton, Spurs host Villa, Macclesfield v Palace - TNT Sports",
+            "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWmdDdmY5bU92S0tnUmNKaGxjM2xZdF9MLTZNbXFXZXc0V3haQU44Nms2NkZSUnNvenN6c0psUThYa2RMbWNMRDViNVlTZ2dTdWFLRWItUkloVjl6RU43OXVQOC13U24wei1EaW5JLUtEWEpUYXEwbXp2dmZQT0pXVkgzVWZ5bkhJMWd2aW9XWGRfOTFjQnduV0VPMHMwX0RiUHk2aHdfQ1pkbEx6NnBGd2JWM1ZZdURMczFqZUVUbDRzNEZIYnNBcFEzQUpyNklhU0hFcE5oZGtPb2dVOTljR2t2NGwtd0JaR2EyYjg2RTlldmZM?oc=5",
+            "published": "Thu, 11 Dec 2025 08:00:00 GMT",
+            "text": "FA Cup third-round draw recap - Man Utd play Brighton, Spurs host Villa, Macclesfield v Palace TNT Sports",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Paul Warne can now reunite with 'perfect' star at Derby County amid uncertain future at EFL rival - Derby County News",
+            "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVlhFYkV3MXNKblZzYTY4eFZZRmRtTXhhUjN2WE5zdmY4TjRQQWQtSldzcl9UUTYxY2lmWm5vY1RkQjU2WjhPb2MwLUJmRmNFb0ZGQllSSVE5MXQzbEh6MnRRR0dNUVNjVjBWMjRnUExfQ3NfcXM0M19GaTBoNlZQRm1BWDZFUjZaeVV5eXc0STlOUjMzQWJ1ZDE3bDVxOGpaTVR0ZlVNT0JER2ZRUnhqVGZJdTk5a3h4bUFPcU9jVmw2SHBrc25JajBGS3FhQVlXUzhxQnhn?oc=5",
+            "published": "Sat, 23 Nov 2024 08:00:00 GMT",
+            "text": "Paul Warne can now reunite with 'perfect' star at Derby County amid uncertain future at EFL rival Derby County News",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Graham Alexander is helping Preston North End see the very best of 2025 signing: Opinion - The72",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNTR0V3k4eEloTFRoeWs0UGtVMGlqM3dHcmxaekk5cW4xc01BcWxacDZxUFg0cC1HdTZMMk5XSjVMUTlzNldUMjdTbzhwRUN0aTJjSUVSVFdNOGNtLUpoQkZJX1U0aVhBR18yU1dhb3Y0b19KTWg1RkhZckgxeDltVTlpbEdkOUpBTEh0Rnl4VE9oNnFVTS1aNktB?oc=5",
+            "published": "Tue, 08 Dec 2026 10:20:00 GMT",
+            "text": "Graham Alexander is helping Preston North End see the very best of 2025 signing: Opinion The72",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Portsmouth must consider transfer swoop for Coventry City man in January following Jayden Meghoma's injury: Opinion - The72",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNTlsbU1aZ2w1bm9fX294TnRLOEcyeTd6VGJ3cUVMeVl1RTc4ZWVWbVppZ1lqQ2ozMmVVNE1vbEF2eTkxOTRPWFFrUURDbERJLU9zNzNEaWYzejFFaHYtZUU1WGxVRER3YTdEbGpySzFqLV9fZWtOd1FzU3d5ZklyRlVCTVZqVTBfNTJQQ0JLMHNFZw?oc=5",
+            "published": "Sat, 05 Dec 2026 07:15:00 GMT",
+            "text": "Portsmouth must consider transfer swoop for Coventry City man in January following Jayden Meghoma's injury: Opinion The72",
+            "language": "en",
+            "sentiment": -1.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Injuries have torn through QPR's defence - who should Julien Stephan start vs Wolves tonight? - The72",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBaWS14OFB0c1VpRUpTdTdzVU9Dak9fS2czVTlERExjdkNKSHQ0WTFiMnFBendaZ1liOTgwTU1abHRuR3Y4MHRKd0UtamVuMTRQZVk3aWlLUUV0bTNzV3FVbTB4OUNvUUVaWUxFUUsxZlJsU1FWVHdJWEloQzR0Zw?oc=5",
+            "published": "Tue, 08 Dec 2026 10:34:00 GMT",
+            "text": "Injuries have torn through QPR's defence - who should Julien Stephan start vs Wolves tonight? The72",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Birmingham City FC (İngiltere) - Sonuçlar, İstatistikler, Kadro, Fikstürler - FootyStats",
+            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5JWXVKVEQyLUpsQ1ExSFl5MFQ3MDM0TF9hRG1KOFp1M09MYXJocWVVWWVZVjZpRjFHTzdObkgwMmV1eUJGNFU0LTV2eGlkSTd1MHpQQXl0aFRocFZTUkhjbnZUQ04?oc=5",
+            "published": "Sat, 05 Dec 2020 21:54:11 GMT",
+            "text": "Birmingham City FC (İngiltere) - Sonuçlar, İstatistikler, Kadro, Fikstürler FootyStats",
+            "language": "tr",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Bolton Wanderers FC (İngiltere) - Sonuçlar, İstatistikler, Kadro, Fikstürler - FootyStats",
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xUUxEbF9XWmVZd3FDZjdpV0d0SS1VV3ZRcXRoLUhCa014dWEyM1h4VG10VVFzdGFwaWZDb254WUhIMGhuNzFyM0ZfRHVZSzlLdTJJdmx4eTBVR1ltM0xYeFNZaDlaZw?oc=5",
+            "published": "Sat, 12 Dec 2020 21:29:26 GMT",
+            "text": "Bolton Wanderers FC (İngiltere) - Sonuçlar, İstatistikler, Kadro, Fikstürler FootyStats",
+            "language": "tr",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Burnley FC (İngiltere) - Sonuçlar, İstatistikler, Kadro, Fikstürler - FootyStats",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VNnhjVUZwUHRLMGRuWldOWEM1Ri05YTV6MGdDaXNLWmY1TnVRWmU1cm9ZMFQxVHJRZG0xM0RzZlVFbFBkMGtydzU0cHhWVXczd2ZydjN6RGR5Zw?oc=5",
+            "published": "Fri, 04 Dec 2020 13:29:24 GMT",
+            "text": "Burnley FC (İngiltere) - Sonuçlar, İstatistikler, Kadro, Fikstürler FootyStats",
+            "language": "tr",
+            "sentiment": 0.0
+          }
         ],
         "home": "Preston North End FC",
         "away": "Portsmouth FC"
