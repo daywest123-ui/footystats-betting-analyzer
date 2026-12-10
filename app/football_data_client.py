@@ -256,17 +256,28 @@ def _csv_fixture_odds(home: str, away: str, day: str) -> dict[str, float]:
     return {}
 
 
-def fixture_odds(home: str, away: str, day: str) -> dict[str, float]:
-    # Prefer live Nesine bulletin prices; fall back to downloadable CSV odds.
-    # Both sources require concrete prices and never invent a market number.
+def fixture_odds_record(home: str, away: str, day: str) -> dict[str, Any]:
+    """Return concrete prices with provenance; CSV prices are not labelled live."""
+    observed_at = datetime.now(LOCAL_TZ).isoformat()
     try:
         from app.nesine_odds_client import get_fixture_odds as get_nesine_fixture_odds
         live = get_nesine_fixture_odds(home, away, day)
         if live:
-            return live
+            return {"odds": live, "source": "Nesine public bulletin",
+                    "observed_at": observed_at, "price_timestamp": "retrieved_at"}
     except (ImportError, requests.RequestException, ValueError, TypeError):
         pass
-    return _csv_fixture_odds(home, away, day)
+    historical = _csv_fixture_odds(home, away, day)
+    if historical:
+        return {"odds": historical, "source": "football-data.co.uk CSV",
+                "observed_at": observed_at, "price_timestamp": None,
+                "warning": "CSV publication does not provide an individual quote timestamp"}
+    return {"odds": {}, "source": None, "observed_at": observed_at,
+            "price_timestamp": None, "warning": "No concrete bookmaker price found"}
+
+
+def fixture_odds(home: str, away: str, day: str) -> dict[str, float]:
+    return fixture_odds_record(home, away, day)["odds"]
 
 
 def get_matches(status: str = "SCHEDULED", limit: int = 20):
