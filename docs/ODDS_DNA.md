@@ -36,10 +36,11 @@ Outputs:
 - Excludes MAX/AVG market aggregates by default; they are not executable bookmaker quotes.
 - Splits chronologically by unique match date: earliest 80% for discovery, latest 20% for holdout evaluation.
 - Reports training and holdout sample counts, hit rates, target-market baseline, lift in percentage points and Wilson 95% lower bound.
+- Adds exact-score outcome targets (e.g. 2-1) from settled full-time scores carried by the source observations. These are score frequencies, not correct-score bookmaker prices.
 - An evidence gate passes only if the lift is at least 5 percentage points in both periods and the holdout Wilson lower bound exceeds the training baseline.
 
 ## Important limits
 
-A 90% conditional hit rate is not automatically a good bet. The target market's price and payout must be evaluated separately for expected value and ROI. The primary free football-data.co.uk archive mainly covers 1X2 and Over/Under 2.5; BTTS and other markets require real supplementary odds exports in the normalized schema documented in ODDS HUNTER X. Correct-score forecasts require score-level outcomes and ideally actual correct-score prices; they are a separate model layer and are not fabricated from a result-only archive.
+A 90% conditional hit rate is not automatically a good bet. The target market's price and payout must be evaluated separately for expected value and ROI. The primary free football-data.co.uk archive mainly covers 1X2 and Over/Under 2.5; BTTS and other markets require real supplementary odds exports in the normalized schema documented in ODDS HUNTER X. Exact-score frequencies can be studied from the settled full-time scores carried by the historical observations. A correct-score betting value calculation still requires a real historical/current correct-score price; the system never fabricates one.
 
 ODDS DNA is research and paper-testing only. It does not place bets and does not guarantee results.
