@@ -1,6 +1,9 @@
 name: ODDS HUNTER X + ODDS DNA Historical Research
 
 on:
+  pull_request:
+    branches:
+      - main
   workflow_dispatch:
     inputs:
       start_year:
