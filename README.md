@@ -127,6 +127,7 @@ ODDS DNA builds on the actual historical bookmaker observations collected by ODD
 - MAX/AVG aggregate quotes are excluded by default.
 - Earlier match dates are used for discovery; later dates are a strict holdout.
 - Reports sample counts, conditional hit rates, baseline rates, percentage-point lift and Wilson 95% lower bounds.
+- Uses settled full-time scores to calculate conditional exact-score frequencies (without inventing correct-score prices).
 - A rule is flagged only when its lift persists in the holdout and its holdout Wilson lower bound exceeds the training baseline.
 
 Run:
