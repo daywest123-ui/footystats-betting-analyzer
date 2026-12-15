@@ -55,6 +55,20 @@ class OddsDNATests(unittest.TestCase):
         report = analyze_cross_market(rows, min_train=100, min_test=30)
         self.assertEqual(report["match_book_observations"], 300)
 
+    def test_exact_score_is_a_target_from_real_settled_scores(self):
+        rows = []
+        for day in range(1, 13):
+            rows.append({
+                "date": f"2024-02-{day:02d}", "league": "L",
+                "home_team": f"H{day}", "away_team": f"A{day}",
+                "bookmaker": "B365", "market": "1X2", "selection": "1",
+                "odds": 1.70, "won": 1, "home_goals": 2, "away_goals": 1,
+            })
+        report = analyze_cross_market(rows, min_train=8, min_test=2)
+        score_rule = next(x for x in report["rules"] if x["target_market"] == "SCORE")
+        self.assertEqual(score_rule["target_selection"], "2-1")
+        self.assertEqual(score_rule["test_hit_rate_pct"], 100.0)
+
     def test_no_data_is_safe(self):
         self.assertEqual(analyze_cross_market([])["status"], "no_data")
 
