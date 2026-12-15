@@ -131,6 +131,7 @@ def row_to_bets(row: dict[str, Any], league: str, season: str) -> list[dict[str,
                 "market": market, "selection": selection, "odds": odds,
                 "closing_odds": closing_odds,
                 "won": int(_result(hg, ag, selection)),
+                "home_goals": hg, "away_goals": ag,
                 "source": "football-data.co.uk",
             })
     # Max/average columns are market aggregates, never individual bookmakers.
@@ -160,6 +161,7 @@ def row_to_bets(row: dict[str, Any], league: str, season: str) -> list[dict[str,
                     "market": market, "selection": selection, "odds": odds,
                     "closing_odds": None,
                     "won": int(_result(hg, ag, selection)),
+                    "home_goals": hg, "away_goals": ag,
                     "source": "football-data.co.uk",
                 })
     return output
@@ -295,7 +297,8 @@ def load_footiqo_import(path: Path) -> list[dict[str, Any]]:
                         "date": date, "league": league, "season": season,
                         "home_team": home, "away_team": away, "bookmaker": "1xBet",
                         "market": market, "selection": selection, "odds": odds,
-                        "won": int(won), "source": "Footiqo public CSV export",
+                        "won": int(won), "home_goals": hg, "away_goals": ag,
+                        "source": "Footiqo public CSV export",
                     })
     except (OSError, UnicodeError, csv.Error):
         return []
