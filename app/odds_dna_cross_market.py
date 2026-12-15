@@ -61,6 +61,16 @@ def _prepare_matches(observations: list[dict[str, Any]]) -> dict[tuple[str, str,
         market_key = (market, selection)
         # First valid observation wins; duplicate exports cannot inflate sample size.
         matches[key].setdefault(market_key, {**row, "odds": odds, "won": int(won)})
+        # Full-time scores are valid target outcomes even when no correct-score
+        # bookmaker price exists. They are never treated as priced bets.
+        try:
+            home_goals = int(row.get("home_goals"))
+            away_goals = int(row.get("away_goals"))
+            if home_goals >= 0 and away_goals >= 0:
+                score = f"{home_goals}-{away_goals}"
+                matches[key].setdefault(("SCORE", score), {"odds": None, "won": 1})
+        except (TypeError, ValueError):
+            pass
     return dict(matches)
 
 
@@ -117,7 +127,10 @@ def analyze_cross_market(
             bookmaker = fixture[4]
             if not include_aggregates and bookmaker.upper() in {"MAX", "AVG"}:
                 continue
-            odds = float(source["odds"])
+            source_odds = _valid_odds(source.get("odds"))
+            if source_odds is None:
+                continue
+            odds = source_odds
             odds_low = math.floor((odds + 1e-10) / bucket_width) * bucket_width
             odds_low = round(odds_low, 4)
             for (target_market, target_selection), target in market_rows.items():
