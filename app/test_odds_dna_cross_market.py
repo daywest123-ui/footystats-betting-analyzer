@@ -12,7 +12,7 @@ class OddsDNATests(unittest.TestCase):
                 idx = day * 10 + match
                 is_predictor_band = match < 5
                 # Predictor band: 90% Over 2.5. Other prices: 30% Over 2.5.
-                over = (match < 5 and match < 5) or (match >= 5 and match < 8)
+                over = (is_predictor_band and not (match == 0 and day % 2 == 0)) or (not is_predictor_band and match == 5)
                 source_odds = 1.70 if is_predictor_band else 2.20
                 rows.extend([
                     {"date": date, "league": "L", "home_team": f"H{idx}", "away_team": f"A{idx}",
