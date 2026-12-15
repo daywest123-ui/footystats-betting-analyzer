@@ -1,0 +1,69 @@
+import unittest
+
+from app.odds_dna_cross_market import analyze_cross_market
+
+
+class OddsDNATests(unittest.TestCase):
+    def _synthetic_rows(self):
+        rows = []
+        for day in range(1, 31):
+            date = f"2024-01-{day:02d}"
+            for match in range(10):
+                idx = day * 10 + match
+                # In both chronological periods, this price band predicts Over 2.5
+                # at a high rate; the rest of the sample has a lower base rate.
+                if day <= 24:
+                    over = (match < 9)
+                else:
+                    over = (match < 9)
+                rows.extend([
+                    {"date": date, "league": "L", "home_team": f"H{idx}", "away_team": f"A{idx}",
+                     "bookmaker": "B365", "market": "1X2", "selection": "1", "odds": 1.70, "won": 1},
+                    {"date": date, "league": "L", "home_team": f"H{idx}", "away_team": f"A{idx}",
+                     "bookmaker": "B365", "market": "OU2.5", "selection": "Over 2.5", "odds": 1.80, "won": int(over)},
+                    {"date": date, "league": "L", "home_team": f"H{idx}", "away_team": f"A{idx}",
+                     "bookmaker": "B365", "market": "OU2.5", "selection": "Under 2.5", "odds": 1.90, "won": int(not over)},
+                ])
+        return rows
+
+    def test_cross_market_rule_detects_home_price_to_over_25(self):
+        report = analyze_cross_market(
+            self._synthetic_rows(), bucket_width=0.05,
+            min_train=100, min_test=30, min_lift_pp=5,
+        )
+        self.assertEqual(report["status"], "ok")
+        rule = next(
+            row for row in report["rules"]
+            if row["predictor_market"] == "1X2"
+            and row["predictor_selection"] == "1"
+            and row["odds_low"] == 1.70
+            and row["target_market"] == "OU2.5"
+            and row["target_selection"] == "Over 2.5"
+        )
+        self.assertEqual(rule["test_hit_rate_pct"], 90.0)
+        self.assertTrue(rule["passes_evidence_gate"])
+
+    def test_excludes_same_market_and_aggregate_quotes_by_default(self):
+        rows = self._synthetic_rows()
+        rows.append(dict(rows[0], bookmaker="MAX"))
+        report = analyze_cross_market(rows, min_train=100, min_test=30)
+        self.assertFalse(any(
+            x["bookmaker"] == "MAX" for x in report.get("rules", [])
+        ))
+        self.assertFalse(any(
+            x["predictor_market"] == x["target_market"]
+            for x in report.get("rules", [])
+        ))
+
+    def test_deduplicates_repeated_market_rows(self):
+        rows = self._synthetic_rows()
+        rows.append(dict(rows[0]))
+        report = analyze_cross_market(rows, min_train=100, min_test=30)
+        self.assertEqual(report["match_book_observations"], 300)
+
+    def test_no_data_is_safe(self):
+        self.assertEqual(analyze_cross_market([])["status"], "no_data")
+
+
+if __name__ == "__main__":
+    unittest.main()
