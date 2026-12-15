@@ -10,15 +10,13 @@ class OddsDNATests(unittest.TestCase):
             date = f"2024-01-{day:02d}"
             for match in range(10):
                 idx = day * 10 + match
-                # In both chronological periods, this price band predicts Over 2.5
-                # at a high rate; the rest of the sample has a lower base rate.
-                if day <= 24:
-                    over = (match < 9)
-                else:
-                    over = (match < 9)
+                is_predictor_band = match < 5
+                # Predictor band: 90% Over 2.5. Other prices: 30% Over 2.5.
+                over = (match < 5 and match < 5) or (match >= 5 and match < 8)
+                source_odds = 1.70 if is_predictor_band else 2.20
                 rows.extend([
                     {"date": date, "league": "L", "home_team": f"H{idx}", "away_team": f"A{idx}",
-                     "bookmaker": "B365", "market": "1X2", "selection": "1", "odds": 1.70, "won": 1},
+                     "bookmaker": "B365", "market": "1X2", "selection": "1", "odds": source_odds, "won": 1},
                     {"date": date, "league": "L", "home_team": f"H{idx}", "away_team": f"A{idx}",
                      "bookmaker": "B365", "market": "OU2.5", "selection": "Over 2.5", "odds": 1.80, "won": int(over)},
                     {"date": date, "league": "L", "home_team": f"H{idx}", "away_team": f"A{idx}",
@@ -41,19 +39,15 @@ class OddsDNATests(unittest.TestCase):
             and row["target_selection"] == "Over 2.5"
         )
         self.assertEqual(rule["test_hit_rate_pct"], 90.0)
+        self.assertGreater(rule["test_lift_vs_train_baseline_pp"], 5)
         self.assertTrue(rule["passes_evidence_gate"])
 
     def test_excludes_same_market_and_aggregate_quotes_by_default(self):
         rows = self._synthetic_rows()
         rows.append(dict(rows[0], bookmaker="MAX"))
         report = analyze_cross_market(rows, min_train=100, min_test=30)
-        self.assertFalse(any(
-            x["bookmaker"] == "MAX" for x in report.get("rules", [])
-        ))
-        self.assertFalse(any(
-            x["predictor_market"] == x["target_market"]
-            for x in report.get("rules", [])
-        ))
+        self.assertFalse(any(x["bookmaker"] == "MAX" for x in report.get("rules", [])))
+        self.assertFalse(any(x["predictor_market"] == x["target_market"] for x in report.get("rules", [])))
 
     def test_deduplicates_repeated_market_rows(self):
         rows = self._synthetic_rows()
