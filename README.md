@@ -117,4 +117,25 @@ Run locally:
 python -m app.odds_hunter_x --download --start-year 2000
 ```
 
-The GitHub Actions workflow `ODDS HUNTER X Historical Research` runs monthly and can also be started manually from the Actions tab. Unit tests run automatically when the module changes.
+## ODDS DNA — cross-market discovery
+
+ODDS DNA builds on the actual historical bookmaker observations collected by ODDS HUNTER X. It tests relationships such as “1X2 home odds near 1.70 → Over 2.5” by matching the same fixture and bookmaker, then comparing the target-market hit rate with its historical baseline.
+
+- Default odds bands are 0.05 wide.
+- Predictor and target must be different markets.
+- Each fixture/bookmaker/market/selection is counted once.
+- MAX/AVG aggregate quotes are excluded by default.
+- Earlier match dates are used for discovery; later dates are a strict holdout.
+- Reports sample counts, conditional hit rates, baseline rates, percentage-point lift and Wilson 95% lower bounds.
+- Uses settled full-time scores to calculate conditional exact-score frequencies (without inventing correct-score prices).
+- A rule is flagged only when its lift persists in the holdout and its holdout Wilson lower bound exceeds the training baseline.
+
+Run:
+```bash
+python -m app.odds_dna_cross_market
+python -m unittest app.test_odds_dna_cross_market -v
+```
+
+See [docs/ODDS_DNA.md](docs/ODDS_DNA.md) for methodology and limitations. The primary free archive mainly covers 1X2 and Over/Under 2.5; BTTS and other markets require real supplementary odds exports. Cross-market hit rates are not automatically profitable bets: price, margin, and prospective paper results must be evaluated separately.
+
+The GitHub Actions workflow `ODDS HUNTER X + ODDS DNA Historical Research` runs monthly and can be started manually from the Actions tab.
