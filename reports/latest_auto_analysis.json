@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T08:10:47.342825+03:00",
+  "generated_at": "2026-12-18T15:34:10.104297+03:00",
   "run_status": "OK",
   "decision_status": "NO_BET",
   "data_sources": [
@@ -357,8 +357,8 @@
         }
       },
       "intelligence": {
-        "mentions": 42,
-        "web_score": 0.0238,
+        "mentions": 43,
+        "web_score": -0.0233,
         "confidence": 1.0,
         "sources": [
           "Google News RSS"
@@ -369,9 +369,18 @@
         "items": [
           {
             "source": "Google News RSS",
+            "title": "How to watch West Brom v Sheffield United: Live stream, TV channel and kick-off time - news.bet365.com",
+            "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSWF4cVRzYTAybGtkR2s2TV9janFRUFItdjRtSzdtWFJyWl8zOU45Z2tDVXhTb3dpUXNqTFM0aV9FR291OExHcWVaay1aeWJ5MDd4UmZNeFN2SEdmU1NuWXI0Q2VJQ2NaY00tTi1rT3JJM1RoR3h3ajE0bXltd1ExWDZjbmtUOWdyOXNRUHgwWVFPZ2EtZ0Y5N3phbVlSZmp2S0JfSFFIWVFXT0JPQktRcUFzMnVSSW5LYWFxRGw0TzI4bE1ld21LTENJVEN0NGZyZ2owbU9ETQ?oc=5",
+            "published": "Fri, 18 Dec 2026 12:21:47 GMT",
+            "text": "How to watch West Brom v Sheffield United: Live stream, TV channel and kick-off time news.bet365.com",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
             "title": "West Bromwich Albion vs Sheffield United predictions and betting tips: West Brom to break the Blades' draw habit - Squawka",
             "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZlNMdGttaDVtakwwbW5NNUpJWUdES2x1STM4elFmVmI2eWQzZGtnX0dady1hcFRvcWI2NHBVVGdMNkFHa2xlNUVSUmdyU0dPR1B3UnZBamRhaER0eFNPUGtfZ0Z3NTZmbmF1X2xpRnl0TktsQmVHb2txZkw5anV3bm9WTmJxenZIWHlReklnX1c2YllxYmxkaFFhUmtpVU1VMEhUaUVZaEw?oc=5",
-            "published": "Thu, 17 Dec 2026 14:36:40 GMT",
+            "published": "Thu, 17 Dec 2026 14:32:39 GMT",
             "text": "West Bromwich Albion vs Sheffield United predictions and betting tips: West Brom to break the Blades' draw habit Squawka",
             "language": "en",
             "sentiment": 0.0
@@ -387,10 +396,10 @@
           },
           {
             "source": "Google News RSS",
-            "title": "The Battle of Bramall Lane: Sheffield United vs West Brom - news.bet365.com",
-            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZ2k2SGdQeTJHVDlnT1d3YjdPX0VycWxCcWM0SzBDWHIwaGtuUnFacnlrUjZmWGNJYkZBOEtKR0NjamFqcVV6SDAyZjYwdEJpSlpZQWlVWWNNV2d5Z1lvNWM0eFY5bm01YVFuZ2JhZ3dCdHlEdWpzbTFEWTdKOUhuVVU1Zm1PdzFSbnFUTzNHS1d2dUpyaEZjSzRaM3Q3bTdhZDkwLThXXzd2WVJ5UmtVOXpZcWxsMHFDSm9xVUtGalM1UWM?oc=5",
-            "published": "Mon, 06 Jul 2026 07:00:00 GMT",
-            "text": "The Battle of Bramall Lane: Sheffield United vs West Brom news.bet365.com",
+            "title": "West Brom v Sheffield United Bet Builder: Bamford goal helps out 23/4 Bet Builder - news.bet365.com",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ2Q5M0FiMjVGTWRLMEotOTQ2SWZWc3I4bE1lZDNncDVlQ2NJaER2MUg4UURyQTJRRVk3SWJpbXd6TWZyWmFhYURib3EtLV9tM0gwRm5WVGd5S3l6dFFMWTdQMG9jbmZ6aUlMY1c4ZlUxZ0l6YkFGanJuNW4waTBaaGVyWVdBNi1RbDR6OGhmOE1oWmk0Q3JKZ05URG5mZ3NsWFkzV1lkd3NyeXFJMS1z?oc=5",
+            "published": "Fri, 18 Dec 2026 10:56:27 GMT",
+            "text": "West Brom v Sheffield United Bet Builder: Bamford goal helps out 23/4 Bet Builder news.bet365.com",
             "language": "en",
             "sentiment": 0.0
           },
@@ -409,6 +418,15 @@
             "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPblJzbjlkcUJGUnBVYmVPUXV6YjZJQXdsOGNwUUlJRndPNlkxREplODJfYWF0ZEdhRzBCVnVMcllRYkNSTXR2QWFEZ3RYZG14WkZja3hzNlEyTDlNUUtUTkVUS2pUR0VQTW5PNFR4ODVfcTJsSWlON1Y2X2g1TERpcUUzTThpVXE0S2hkMzJGdE04VVR0c3dobFdNdHBqMDRubWFjNmYxSUprR2treWdr?oc=5",
             "published": "Wed, 25 Nov 2026 19:44:03 GMT",
             "text": "Bolton Wanderers - West Bromwich Albion FC betting tip & best odds | 25.11.2026 Futbol24",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "The Battle of Bramall Lane: Sheffield United vs West Brom - news.bet365.com",
+            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZ2k2SGdQeTJHVDlnT1d3YjdPX0VycWxCcWM0SzBDWHIwaGtuUnFacnlrUjZmWGNJYkZBOEtKR0NjamFqcVV6SDAyZjYwdEJpSlpZQWlVWWNNV2d5Z1lvNWM0eFY5bm01YVFuZ2JhZ3dCdHlEdWpzbTFEWTdKOUhuVVU1Zm1PdzFSbnFUTzNHS1d2dUpyaEZjSzRaM3Q3bTdhZDkwLThXXzd2WVJ5UmtVOXpZcWxsMHFDSm9xVUtGalM1UWM?oc=5",
+            "published": "Mon, 06 Jul 2026 07:00:00 GMT",
+            "text": "The Battle of Bramall Lane: Sheffield United vs West Brom news.bet365.com",
             "language": "en",
             "sentiment": 0.0
           },
@@ -468,15 +486,6 @@
           },
           {
             "source": "Google News RSS",
-            "title": "Soccer Odds & Predictions - OG Prediction Markets",
-            "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1XWGp4TDVjTkJrNnBMLWNEQXk1MGtzak1Tb19GTFp1cHV2dHoxZ1lYWDJTVjJ0NXpOYUxhNGR3YzhiUQ?oc=5",
-            "published": "Fri, 29 May 2026 17:52:56 GMT",
-            "text": "Soccer Odds & Predictions OG Prediction Markets",
-            "language": "en",
-            "sentiment": 0.0
-          },
-          {
-            "source": "Google News RSS",
             "title": "David Prutton makes his Luton Town vs Leeds United prediction after ‘catastrophic’ setback - leedsunited.news",
             "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTWFyMnpMS2xEM002OXZDY2VRWkluNndhQm50RkJlVmIycU1XTjN1eXZ6VER2MFZVZWxUU1FjVml1dTJDMUFRZ2xzSnFZOWtFUTJMT1lJSU03NFJ4ZmhFSHkwUW1kUVM0WldpWHRHUGU2YVRESFNmU2F1UlBaSk40eE05VGpIc3lISGZmNmpjcGFOcjZHS1cwOE9FU2hKbldnWjdLQmhOX0o4SUdzYkk2WXJjQ01CUU9xNjFZRl85djg?oc=5",
             "published": "Thu, 03 Apr 2025 07:00:00 GMT",
@@ -495,28 +504,10 @@
           },
           {
             "source": "Google News RSS",
-            "title": "Premier League table: Latest standings with Tottenham, Everton, Leicester in action - Daily Express",
-            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxON2c2NDZTbkhld0t4YW9QdmNldzRUd2dpLTFaNXlWdUd0VmF6RmJZSy1OYmZOdnN6NXo2cFJRdWgxdmVqX1pmYV9UZE54ZjFqZjhuUEpraWN0S0gyODdEMUxZWjl2WGduR181MHBkRDNSMnRRTGRWUTVVNjlOUDRLY2xfWlgzT0QyR19jQXB4UVRoTUlI0gGaAUFVX3lxTE5JYUlEbm9YR3hIcTZNQzZVanZZajBrZ0pHTmtqUmdCQ1hPV1c2MjNtUUF2SlEzelpvRHFUa1pPTkdJOTF1SkRCOTNiRjA2ZzZqZmVZYS1WM2RDMWhKTm00U2JDYU53bV9Tby1EbHpVYlhOWlZVLXlPSHBVa0V2NGNueXRadERUdk0zZGYweXlwbUdyY05ndWJ4SGc?oc=5",
-            "published": "Mon, 14 Sep 2020 07:00:00 GMT",
-            "text": "Premier League table: Latest standings with Tottenham, Everton, Leicester in action Daily Express",
-            "language": "en",
-            "sentiment": 0.0
-          },
-          {
-            "source": "Google News RSS",
             "title": "December 18, 2026: West Bromwich vs Sheffield United Soccer Prediction Market - Robinhood",
             "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYTFMWkFyQUVldTBKTG1KYkhSXzU1Tk9ieG1jUlU5ZDZITGR0YWxGRW5kdnZZbnpQaWdEOEZaSTBzUUtlczVGMjktdmI0NTdGMDNkQkQ3cHczRllrOXNyY0pvTWp0Z1JUYk4wT2E1T08wVlh6cDVlMXZpelY1eVpOMzBYNXM0YWU2YlNDT2JCckFLTFRWN29hWDdBeUl6LVRWVlhHM18wZ2h5NEk?oc=5",
             "published": "Wed, 16 Dec 2026 21:10:33 GMT",
             "text": "December 18, 2026: West Bromwich vs Sheffield United Soccer Prediction Market Robinhood",
-            "language": "en",
-            "sentiment": 0.0
-          },
-          {
-            "source": "Google News RSS",
-            "title": "Preston North End vs West Bromwich Albion predictions and betting tips: Albion fancied to extend Preston's misery - Squawka",
-            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPY3o1d3FoRWZ1R2s1Ums1cU1iUGJkaTRiTHAtQ1djNXNqNnMyUFlCeE81NFpvNm5YUnpzaE1OazRaTXpOWnhjdjh3bXlRalhZYmtMSElTZGkzTk1EdFBrTGJuc0lPcWpaMFlNd3lGMkt5ZGdVeW5SdkFybWstYWlXYW1wUU9qZkRXNEstdGJIZHk?oc=5",
-            "published": "Sat, 12 Dec 2026 08:00:00 GMT",
-            "text": "Preston North End vs West Bromwich Albion predictions and betting tips: Albion fancied to extend Preston's misery Squawka",
             "language": "en",
             "sentiment": 0.0
           },
@@ -531,28 +522,19 @@
           },
           {
             "source": "Google News RSS",
+            "title": "Soccer Odds & Predictions - OG Prediction Markets",
+            "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1XWGp4TDVjTkJrNnBMLWNEQXk1MGtzak1Tb19GTFp1cHV2dHoxZ1lYWDJTVjJ0NXpOYUxhNGR3YzhiUQ?oc=5",
+            "published": "Fri, 29 May 2026 17:52:56 GMT",
+            "text": "Soccer Odds & Predictions OG Prediction Markets",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
             "title": "Chris Wilder makes admission about Leeds United after Sheffield United draw with West Brom - leedsunited.news",
             "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb3JjZ0R5TXl3SnNIelROVjdBOVQ3UXZTSEhmdFQ5d3VrY2VoNTBhWVVEOXlKTFJsSWdYN2FDU2tXdE9fZFhzTWUxaV9sWU1NcGpBM0dBVG5BcThOQU5pN0U4NjdXU0V4WGVrM1c2anRjY29JT0pXTERhUWNRcmUxOF9zS0g0S1h2bWhZQmRnMWh6clRjQWI3XzBkNUdNT2tBMFBEeTIyT3FYZ1hNVnhEWlN4RTN5eEJWT1ZPOTFwWUFaQ1k?oc=5",
             "published": "Mon, 09 Dec 2024 08:00:00 GMT",
             "text": "Chris Wilder makes admission about Leeds United after Sheffield United draw with West Brom leedsunited.news",
-            "language": "en",
-            "sentiment": 0.0
-          },
-          {
-            "source": "Google News RSS",
-            "title": "Norwich City vs West Brom predictions and betting tips: Canaries to sing at Carrow Road - Squawka",
-            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1p3akh4TVNLT2REWm5WbUxYZFR6cEUycTdoTXpxcXkydmx1RGp1VVNTeE5HWFhibmdLWlV6ZlFGMUVTa0I2VDZHN0dPUWg1MDdPb0FrY0pZM3plM1N1THZmcEF5T0tRUzRYeUlZUjNxTnlPWk8xY2hjQlNSdlZSTWFuZldxUnRJWkx0dU8xYmU?oc=5",
-            "published": "Mon, 14 Dec 2026 08:00:00 GMT",
-            "text": "Norwich City vs West Brom predictions and betting tips: Canaries to sing at Carrow Road Squawka",
-            "language": "en",
-            "sentiment": 0.0
-          },
-          {
-            "source": "Google News RSS",
-            "title": "Five former Preston North End players set to feature for West Bromwich Albion this weekend - Deepdale Digest",
-            "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOUpKWlhkWG5OMGlPVV9QM19yUTNOX3hGMjN3cXJ4bGcwUVJSMmJCRzZzUVZRVzVFWjNNSWh2ZEtYNzdxczZPU25CN3gweUNRWDVmSWN3TzZhMUV5QzRZM1AtbHhxdkpsVWFBdklkZXcwdS1HUGlIaHBtc0x3eEQtZlVwaEU3VEZjT1JZbGhXd0xtQzhQUm0xZUY3QkpKbXdFazhwV2hBZ29kRTB4Z1hQSTB2M2M2RGhpMjRsZ3dQeGg1TGNJM3lweFo2eEJScUwtOHc?oc=5",
-            "published": "Thu, 16 Sep 2021 07:00:00 GMT",
-            "text": "Five former Preston North End players set to feature for West Bromwich Albion this weekend Deepdale Digest",
             "language": "en",
             "sentiment": 0.0
           },
@@ -576,10 +558,10 @@
           },
           {
             "source": "Google News RSS",
-            "title": "West Bromwich Albion vs Bristol City predictions and betting tips: Baggies will cruise at the Hawthorns - Squawka",
-            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONm1wM3JXSWxHeHRpQkZFclliN2k5VlRtcjdkYmFsellGdnlwLWc3XzFKdkE1SkQ0dFNIOC1pQ1hLZUZFeG5ubHZmU3c0bG0yaTFLSVdZZjJMaUg0c1d4dnUzMGJYQjRiR21BYUtWNmZPVzVfdC1XdGRjanlYdjVHdnJjaXRwM0t5Znk1UE50eEFFVDc2R3dwQkhhVXZCNFppS1JN?oc=5",
-            "published": "Tue, 15 Dec 2026 10:04:58 GMT",
-            "text": "West Bromwich Albion vs Bristol City predictions and betting tips: Baggies will cruise at the Hawthorns Squawka",
+            "title": "Andy Hinchcliffe drops West Brom vs Sheffield United score prediction amid 'tight game' claim - The72",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSEw5MHZQc3ZJZE9uMk1PNjNEYVBrS1k4MnFBTGNDZzFJWHVDclp3aVdtLWZZdjRLU0FIWkIwc2cyb1ZXb0tUcUY4YlhkZ1psQ0F1SjFIeVo4RDU5REtwTmF3SGRVTHhiNTZyTm5IeUVWQVdEUnI5SkhUXzFvMmU0QjVrLUtlWkJnbnk4UDNDWEx4QTZoX1BF?oc=5",
+            "published": "Fri, 18 Dec 2026 08:20:00 GMT",
+            "text": "Andy Hinchcliffe drops West Brom vs Sheffield United score prediction amid 'tight game' claim The72",
             "language": "en",
             "sentiment": 0.0
           },
@@ -589,6 +571,42 @@
             "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWE5jUm9velprbFhQZGpiUnhSQUhqUlBqY3B3NVNzc2s1UFVHTE1fUVUtSDJGc3BlTi1XVWx3YzhPNlB2V1BFVzAzMzhQZTJlODRKMDdDSmJBbWlYM25NT2EzMGhtUU1HY0lZeS1MaERkdXg1TXVmd0VwWTJ2LW5iQzNyamwxQ29xVV9PbGEwLUxyX2pwT3Z6bTdn?oc=5",
             "published": "Wed, 16 Dec 2026 12:37:07 GMT",
             "text": "Burnley FC - Stoke City FC betting tip & best odds | 19.12.2026 Futbol24",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "West Brom team news and predicted XI to face Sheffield United as James Morrison deals with injury problems - The72",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT0xCWl9landIWVdrdm1UZ1lzZGItRHFySm52b2E1TUVNVGhDWUJMMHNFZFpyeDdxOUViaTdRRWtfUWNKcUZuNFpwT3RhTnl5SmtXUjU5LTVHV1BlR2JuQ2FtLVJaalNWb0NreU9xeHMwMmNPRVM2WmZ0LW5MblpiaF9peUxoUjdfcl9z?oc=5",
+            "published": "Fri, 18 Dec 2026 08:58:00 GMT",
+            "text": "West Brom team news and predicted XI to face Sheffield United as James Morrison deals with injury problems The72",
+            "language": "en",
+            "sentiment": -1.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "‘Would be crucial’: West Brom vs Sheffield United predictions - The72",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbFNFMFZFcDl0dU9Eb0xTZXMxLWIxQ0xtdjhsajhYZkdEQndVMlpQUTYzWnJiaFZIMTZtcEhvNXItWW5BNDZHSGJycmdoNWdaV0hqQ0lOUDVRWktoa09OMUNsR3RaSkNxYmpFWTlvdEtUcEJEYmV4cmhxM2lSZXJGNTRqYkJlS1dNR3NGU3JNcVA?oc=5",
+            "published": "Wed, 16 Dec 2026 10:47:00 GMT",
+            "text": "‘Would be crucial’: West Brom vs Sheffield United predictions The72",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "James Morrison quizzed on potential sales of West Brom stars amid fantastic season - The72",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSEZVYkJNSUFqSnhlZ2ppeVJVY2kzU0QwdDdOYmF4V2ZEU1JNZERiMlkzR1JXbloxbWJCbUIzR3RrVzdDUnJ0ZjA5OVlyYmxnTnJQN2lFb1lKbEdnU0RaS0Z4N0xnVmtwaW1OcVVWSGp4eGk4OUx4U3dQZjdvdk9Tcm1URkJBTU5lbkg0dHkyN3NNQlMzQ2hv?oc=5",
+            "published": "Fri, 04 Dec 2026 08:00:00 GMT",
+            "text": "James Morrison quizzed on potential sales of West Brom stars amid fantastic season The72",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Norwich City vs West Brom predictions and betting tips: Canaries to sing at Carrow Road - Squawka",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1p3akh4TVNLT2REWm5WbUxYZFR6cEUycTdoTXpxcXkydmx1RGp1VVNTeE5HWFhibmdLWlV6ZlFGMUVTa0I2VDZHN0dPUWg1MDdPb0FrY0pZM3plM1N1THZmcEF5T0tRUzRYeUlZUjNxTnlPWk8xY2hjQlNSdlZSTWFuZldxUnRJWkx0dU8xYmU?oc=5",
+            "published": "Mon, 14 Dec 2026 08:00:00 GMT",
+            "text": "Norwich City vs West Brom predictions and betting tips: Canaries to sing at Carrow Road Squawka",
             "language": "en",
             "sentiment": 0.0
           },
@@ -627,15 +645,6 @@
             "text": "Season Predictor: 10,000 simulations determine the most likely League One relegation outcome The72",
             "language": "en",
             "sentiment": 1.0
-          },
-          {
-            "source": "Google News RSS",
-            "title": "EFL sack race: The top 5 most under-pressure managers, including Barnsley’s Daniel Stendel - The72",
-            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcnJBMlBfdHpNUTJacElkSU9LMlBBUVdhdmNxUG9uX1lZbHBZcGJzZUMtWlNDZnRiOTNHRU5uRklaN0xqZnVuaVNhekNINkVsRzBGUmhQWllmd3FUZzBzeWpYVE53MnpmR0Frei0zTkRlTnBIRU5Nbl9LRUd2dFpXMUhxWEpYNWd5b1E?oc=5",
-            "published": "Mon, 14 Dec 2026 09:47:00 GMT",
-            "text": "EFL sack race: The top 5 most under-pressure managers, including Barnsley’s Daniel Stendel The72",
-            "language": "en",
-            "sentiment": 0.0
           },
           {
             "source": "Google News RSS",
@@ -684,15 +693,6 @@
           },
           {
             "source": "Google News RSS",
-            "title": "The latest on Derby County's interest in re-signing 2025/26 loan ace - The72",
-            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQME92c3F1MVkzY1RydU4tUTc4bm4xYmFLUTVyM2VYSmJmaWJrdDBabzNscFJBWTBwLVg4cWpNTXVJbWRTR0VodkZNd1J1Rkxyd2NGTm10bUt0cmh4QjZyMXZaMWY2dHkyYUZoSjFveUNRUUkzVTRwMnAzZWFvMTNqc0JCMEw?oc=5",
-            "published": "Thu, 13 Aug 2026 07:00:00 GMT",
-            "text": "The latest on Derby County's interest in re-signing 2025/26 loan ace The72",
-            "language": "en",
-            "sentiment": 0.0
-          },
-          {
-            "source": "Google News RSS",
             "title": "Where every released QPR player has moved this summer with France, Bulgaria deals confirmed - The72",
             "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBJNTMtb2VKLUhSNHdKdW1lM242QmxPMndSNXhNQjNKT2FLYjdYWDRXcUNBeHdlVDEzeEJlTWRPTllvNGptakZDM19tZnB4ellTQVJjaEFLU1hIR0ZSQS15eGhnZEFmZnZoTllFY0p3UzRaU0lqcWZB?oc=5",
             "published": "Sat, 01 Aug 2026 07:00:00 GMT",
@@ -708,6 +708,15 @@
             "text": "West Ham target to sign for Crystal Palace on loan The72",
             "language": "en",
             "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Ipswich Town man who hasn’t played since January takes big step forward in injury recovery - The72",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQelN2Y05GLVQwOTVYbGVwdFJoWnBIeUx0enBhS3pvbVFqSnA5aFBobmE5UTNreUo0aWZUVEJILWh1MWNYSllMWTlMb1lfWmJEbEVnZk5ad2cyMDFYN3BkZW5zZlNTd1g3b3BBY1lObklfaEM5WElmcTlCT1Jzc2M2R05xQQ?oc=5",
+            "published": "Fri, 21 Nov 2025 08:00:00 GMT",
+            "text": "Ipswich Town man who hasn’t played since January takes big step forward in injury recovery The72",
+            "language": "en",
+            "sentiment": -1.0
           },
           {
             "source": "Google News RSS",
