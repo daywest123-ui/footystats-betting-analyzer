@@ -11,7 +11,9 @@ def _is_number(v):
     return bool(NUM_RE.match(v))
 
 def parse_snapshot(path="data/footystats_snapshot.json"):
-    raw = load_snapshot(path)["raw_text"]
+    snapshot = load_snapshot(path)
+    raw = snapshot["raw_text"]
+    collected_at_utc = snapshot.get("collected_at_utc")
     lines = [x.strip() for x in raw.splitlines() if x.strip()]
     try:
         start = next(i for i,x in enumerate(lines)
@@ -42,7 +44,8 @@ def parse_snapshot(path="data/footystats_snapshot.json"):
             x=nums[n].replace("%","")
             return float(x)/100 if pct else float(x)
         matches.append({
-            "source":"footystats", "kickoff":ko, "league":league,
+            "source":"footystats", "snapshot_collected_at_utc":collected_at_utc,
+            "kickoff":ko, "league":league,
             "home":home, "away":away,
             "avg_goals":val(2), "btts_rate":val(3,True),
             "over_15_rate":val(4,True), "over_25_rate":val(5,True),
