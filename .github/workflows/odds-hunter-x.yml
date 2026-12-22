@@ -1,6 +1,9 @@
-name: ODDS HUNTER X Historical Research
+name: ODDS HUNTER X + ODDS DNA Historical Research
 
 on:
+  pull_request:
+    branches:
+      - main
   workflow_dispatch:
     inputs:
       start_year:
@@ -39,16 +42,22 @@ jobs:
         env:
           START_YEAR: ${{ github.event.inputs.start_year || '2000' }}
         run: python -m app.odds_hunter_x --download --start-year "$START_YEAR"
-      - name: Run ODDS HUNTER tests
-        run: python -m unittest app.test_odds_hunter_x -v
-      - name: Upload ODDS HUNTER reports
+      - name: Run ODDS HUNTER and ODDS DNA tests
+        run: |
+          python -m unittest app.test_odds_hunter_x -v
+          python -m unittest app.test_odds_dna_cross_market -v
+      - name: Run cross-market discovery
+        run: python -m app.odds_dna_cross_market
+      - name: Upload ODDS HUNTER and ODDS DNA reports
         uses: actions/upload-artifact@v4
         with:
-          name: odds-hunter-x-historical-report
+          name: odds-hunter-x-odds-dna-historical-report
           path: |
             reports/odds_hunter_x.json
             reports/odds_hunter_x_buckets.csv
             reports/odds_hunter_x_observations.csv
             reports/odds_hunter_x_portfolio.csv
+            reports/odds_dna_cross_market.json
+            reports/odds_dna_cross_market.csv
           if-no-files-found: error
           retention-days: 90
