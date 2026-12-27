@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T00:43:32.949482+03:00",
+  "generated_at": "2026-12-27T08:35:19.646729+03:00",
   "run_status": "OK",
   "decision_status": "NO_BET",
   "data_sources": [
@@ -66,8 +66,8 @@
         }
       },
       "intelligence": {
-        "mentions": 39,
-        "web_score": 0.0513,
+        "mentions": 40,
+        "web_score": 0.05,
         "confidence": 1.0,
         "sources": [
           "Google News RSS"
@@ -175,6 +175,15 @@
           },
           {
             "source": "Google News RSS",
+            "title": "Watch Académico de Viseu vs FC Porto - Fubo",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ZME42WEFldVloU0xtSmdicXVSRllJQm5hTldWeG1aajFadDVZRDdRY0RjcGtPOEg1N2x5eklwZ0ZlenRHRzRkRW1QU1dTUUNSNXZGc1hkVUh4dGhGM2xV?oc=5",
+            "published": "Wed, 26 Aug 2026 18:45:48 GMT",
+            "text": "Watch Académico de Viseu vs FC Porto Fubo",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
             "title": "Martim Fernandes set to return for FC Porto against Nacional - Tu Futbolero",
             "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYTdoY25HaUxIVV9JU19WNmhnTUdRZUp1UE5HVG05di1QWnA2OVhmWEtTb0dLYTlZNGJOOHc3WHFJeUdMQTVabjJ1TXAyaDh3STNkV2prUjlUVGt5NU9HTXQtb2Z2Rkd1Q0dLRWljNV9ETUlZMEVra1lFN0RKX3d3UVFIeUVEOUd0SE1BNDJfck9rRFFtVnFZVzBKMWF5NnQwTW9ZTWNR?oc=5",
             "published": "Wed, 23 Dec 2026 11:01:00 GMT",
@@ -188,15 +197,6 @@
             "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2VjBrZG1mZWQ3MU82a2V5UUlHa0NaQ3V0UjR4N3ZaSWVZUU5LZm42Z042aWV6RHI2TWowdTVGZkJwUEgwbDJjTzN1MFo4UjROTmR1aUxnRjhfODVBdDRuZVgtT3FnX1ItVkE?oc=5",
             "published": "Sat, 25 Nov 2023 14:53:15 GMT",
             "text": "Nacional FotMob",
-            "language": "en",
-            "sentiment": 0.0
-          },
-          {
-            "source": "Google News RSS",
-            "title": "Live and upcoming for CD Nacional - Fubo",
-            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBldG9ROTRvenlPX3NUMUVRekxfOU1YMUFyQ1VTR3JQeWpvaloxZDR3LUNnMW5hdzlhWHlGOVZmbjh2UUhxLWJmUHNFb3pIMVliVExYQ0czc19OS2cxNXhn?oc=5",
-            "published": "Sun, 22 Nov 2026 16:53:28 GMT",
-            "text": "Live and upcoming for CD Nacional Fubo",
             "language": "en",
             "sentiment": 0.0
           },
@@ -220,6 +220,15 @@
           },
           {
             "source": "Google News RSS",
+            "title": "Porto vs Nacional Prediction, Betting Tips, Lineups & Odds | 28 Dec 2026 - Sportsgambler",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZ29TamVYVF9GQWJmM2ROa3pOMHhaNml5OTUwVF9KekJhMk9tZFd5UFpRbXY0WngzalFxRjJ4Mi1nSks0UlFVM0c0bmtjMV9odVY4ek1LQjhMSEpHdmhpRE5fTXpLQ3YyeG0xbldBVGhwSDFUb1E5YjJ3QmgwejNjdG5GZnJNU0FqVXJjUFRIWmFhNVFmY1hVR2VCbzhjc0tuMEdTNGpHZTY?oc=5",
+            "published": "Sun, 27 Dec 2026 04:07:27 GMT",
+            "text": "Porto vs Nacional Prediction, Betting Tips, Lineups & Odds | 28 Dec 2026 Sportsgambler",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
             "title": "Casa Pia AC - FC Famalicão prediction & tips 29.12.2026 - Transfermarkt",
             "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZFY5LXRoU2ZlZmxKRm5WLXZ3VjJDYUFOSXdiejRUa3NTOGx6Q2lKVmJ0a1l3QjBqUTZBQWQyZm5OYlRfc0E1TW9zYTFpbkw3TGRobEp6a19VSHFuR2hZMXk0UElwVEJmbkhYR29BZHpVX0Ixd0g0cm1VZnBsZ01PajdGMHBWSlJaOUJFWDZYUHA0S3NiUXc5VQ?oc=5",
             "published": "Sat, 26 Dec 2026 07:30:21 GMT",
@@ -238,18 +247,9 @@
           },
           {
             "source": "Google News RSS",
-            "title": "Maritimo Funchal - Sporting Braga prediction & tips 28.12.2026 - Transfermarkt",
-            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRzBHQ20yaG5ONE1WaWhXdU1ZaEJxLVdNbU1PNUQ3d1VfTmRNY0lYaHRtaHVKMVNsaVBSanZiWVl4eFY3eFNCMkc2Ym9aekZWM0l1VEZpRXpIX0hBVWtRZ2FMTWItRTNKM0lfcXlxeDFEWU1jUHFWbFFlYVFOWWZKeVB5YnI0MlRRMTIxd1pON0JVc1dKY19CN3N5NlFXMXEtUXc?oc=5",
-            "published": "Fri, 25 Dec 2026 22:37:01 GMT",
-            "text": "Maritimo Funchal - Sporting Braga prediction & tips 28.12.2026 Transfermarkt",
-            "language": "en",
-            "sentiment": 0.0
-          },
-          {
-            "source": "Google News RSS",
             "title": "Gil Vicente - FC Arouca prediction & tips 28.12.2026 - Transfermarkt",
             "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVXN0b2o1dWNjRHJ3T1dHZVBTR1pQaUlRZzE2RE5SRVdFZ0haNE42aGlGVVhzWEJXLU43dDNCb21rdHhwdWY3TjNGamdIc2s3WlRwazFCSEZxdXFPLXpvOGtUUklrZGFNZ1kzWjkzSjlKOXQ1NER5eV9iTGVfdlJhbUFQSzQ4WVNveE9vNEpOZmJJMWJp?oc=5",
-            "published": "Fri, 25 Dec 2026 11:01:32 GMT",
+            "published": "Fri, 25 Dec 2026 22:37:59 GMT",
             "text": "Gil Vicente - FC Arouca prediction & tips 28.12.2026 Transfermarkt",
             "language": "en",
             "sentiment": 0.0
@@ -260,6 +260,15 @@
             "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUjdSeGJjNnV2OGJ1bERVU1ZJejVlNnpKR2k3cWxlc1pwX2V2dG5WdmNCWEEycjNDWVdJRlJDWm9oVFEtUS1ZT3VnRmF3RkJFWkpZbDRuU3hZTjJLNG9nU1o4WHRUWEhDSlJ0ZEtoNEU0MHBtTnQyc2FsZnlGdzlBM1lKVWNXWTNJenZUTVpKR3hCb1Z0S3RtcjM4WnktSGRUMVFESGZSbw?oc=5",
             "published": "Sun, 29 Nov 2026 22:43:32 GMT",
             "text": "Futebol Clube do Porto - Sporting CP betting tip & best odds | 29.11.2026 Futbol24",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Maritimo Funchal - Sporting Braga prediction & tips 28.12.2026 - Transfermarkt",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRzBHQ20yaG5ONE1WaWhXdU1ZaEJxLVdNbU1PNUQ3d1VfTmRNY0lYaHRtaHVKMVNsaVBSanZiWVl4eFY3eFNCMkc2Ym9aekZWM0l1VEZpRXpIX0hBVWtRZ2FMTWItRTNKM0lfcXlxeDFEWU1jUHFWbFFlYVFOWWZKeVB5YnI0MlRRMTIxd1pON0JVc1dKY19CN3N5NlFXMXEtUXc?oc=5",
+            "published": "Fri, 25 Dec 2026 22:37:01 GMT",
+            "text": "Maritimo Funchal - Sporting Braga prediction & tips 28.12.2026 Transfermarkt",
             "language": "en",
             "sentiment": 0.0
           },
@@ -699,9 +708,9 @@
         }
       },
       "intelligence": {
-        "mentions": 9,
-        "web_score": 0.1111,
-        "confidence": 0.7,
+        "mentions": 10,
+        "web_score": 0.1,
+        "confidence": 0.75,
         "sources": [
           "Google News RSS"
         ],
@@ -711,7 +720,7 @@
             "source": "Google News RSS",
             "title": "Santa Clara vs Estrela Amadora Prediction, Betting Tips, Lineups & Odds | 27 Dec 2026 - Sportsgambler",
             "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOR0VoLUxJT0NGa1g0QUxGRVUxQm9zSThoM3lJOFZDUlpadGRtM0VYc0tPNnpSZXE5U3QxYjdfV09nTEFIUUhqRFlxN0FLc3o2S1g3UkdhSTR0WGlnX2FTb2JKeTlDSFJyUk41NmlPMThTOVdKZFZtRmZab0ltdTdKSVJkblUtZG9TbXFSVWQ1QnByOHNIR2tmQVZPLVhvUWJjUlV5cUpTRHZIQ2xhaTIyME52Y2x6LUJlWlE?oc=5",
-            "published": "Sat, 26 Dec 2026 20:21:42 GMT",
+            "published": "Sun, 27 Dec 2026 01:20:59 GMT",
             "text": "Santa Clara vs Estrela Amadora Prediction, Betting Tips, Lineups & Odds | 27 Dec 2026 Sportsgambler",
             "language": "en",
             "sentiment": 0.0
@@ -787,6 +796,15 @@
             "text": "Primeira Liga Table 2026/27 | Standings & Form soccernews.com",
             "language": "en",
             "sentiment": 1.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Prediction markets - Robinhood",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mV3ZLUWpsWUhHY2UzdWxHV2VlZ2lTa0ppM0JhWm50LVJxWjVGUEVuVXhMNWR1ckxiZm9SdlNTNF9OMjVieWFtNmRzYklIU2RNNzVLY2FWV0NnNWs?oc=5",
+            "published": "Tue, 04 Nov 2025 22:56:22 GMT",
+            "text": "Prediction markets Robinhood",
+            "language": "en",
+            "sentiment": 0.0
           }
         ],
         "home": "CD Santa Clara",
@@ -1090,6 +1108,15 @@
           },
           {
             "source": "Google News RSS",
+            "title": "SLBEN | Sport Lisboa e Benfica-Futebol SAD Stock Overview (Portugal: Euronext Lisbon ) - Barron's",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kT0hpbGRuUXhFM2xoTG5FZk9pYWlOMkhyVWVMYkllRW13bkpzU2JyUF9nREZtZTBvWTdRWm9tbzNEUUJwRzE1N19haHZBTGZtVmlhSjI5WGp3ZkVNTmVSMmM4UUlwY2FqVzMxNXg0Tm0?oc=5",
+            "published": "Thu, 24 Dec 2026 12:20:00 GMT",
+            "text": "SLBEN | Sport Lisboa e Benfica-Futebol SAD Stock Overview (Portugal: Euronext Lisbon ) Barron's",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
             "title": "Lisbon derby: Sporting and Benfica in 'biggest derby for years' - BBC",
             "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBRLWZ3aTJyZmZJRFk4eXhlZlFHcVV4QVpXbnhKVU1sNGNrWVh4aENnYTR1cDJjc2Z5MkVxZjhiRmJ6QmdfLS1uUDZ1UkVud3JKd3BLUm4ta1BIMUNIV0o2WXZfMFJWTU0?oc=5",
             "published": "Sat, 10 May 2025 07:00:00 GMT",
@@ -1112,15 +1139,6 @@
             "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GSnl1cVQ4Q0pzaDBDbUZoR0hLZjdndHhzQUJxWFhFa20yR1ByQXlzU0N6RmVyNFJKMmdVQTY2VXhldjRPSnlfZTA3anJhcGJyWXI3ZWF3?oc=5",
             "published": "Fri, 22 Apr 2022 07:00:00 GMT",
             "text": "The Lisbon derby: How Sporting versus Benfica became one of Europe's fiercest rivalries BBC",
-            "language": "en",
-            "sentiment": 0.0
-          },
-          {
-            "source": "Google News RSS",
-            "title": "Sport Lisboa e Benfica - Futebol SAD (ENXTLS:SLBEN) - Stock Analysis - Simply Wall St",
-            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTndQX2trdThtTGpsRjdBQ2d6LWNSLXdrSnJ4Q1N0UWt2em14cWE0eHdiUmxpM09QajZiTFhMTXdkSTFfMFhNNlM2LXZYdTdYd0lfb0o3ZmhkZVFVakdRR011S0Vsb3M3VkFIYjhod3ZTZjVuXzVoeXd2TVJVVFVBamNOT0ZCSUdkWnZ5cFBRemp5MEk?oc=5",
-            "published": "Sat, 03 Mar 2018 16:08:44 GMT",
-            "text": "Sport Lisboa e Benfica - Futebol SAD (ENXTLS:SLBEN) - Stock Analysis Simply Wall St",
             "language": "en",
             "sentiment": 0.0
           },
@@ -1534,6 +1552,15 @@
           },
           {
             "source": "Google News RSS",
+            "title": "Watch Benfica vs Vitória Guimarães - Fubo",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBkLTdCYkJtaTl4a0E5OTBTM2JHcUdFZ1UyX2VicmdjaVFEbGtpLXRidzZnUDQzb2lBd2FrWWMyV3EyMEFmQVJ4dDZpaE4xMHF6UHdXQzVMS2JET0pfZXBJ?oc=5",
+            "published": "Thu, 01 Oct 2026 23:05:03 GMT",
+            "text": "Watch Benfica vs Vitória Guimarães Fubo",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
             "title": "Rio Ave FC - transfermarkt.us",
             "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORHp3YkphLTJoSlNLd25GZzFHQ3o5U1lzeHJnaHFQSC03N29lMXZoUmQtanBMdkc5Nm9MRExpWmJBenU2X2hWMlQyWl9SbENJcjdrQVZ0ZTNRenBNT0NfV2lVbXdXNVoxa2FwUEx0NERxck5WVmdYZzRhb1lraFM0MlZ2aw?oc=5",
             "published": "Mon, 30 Dec 2019 22:03:59 GMT",
@@ -1565,15 +1592,6 @@
             "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9va0I4bXhXQVZuU2lydjlLQWNCODM0UlpVLWhfR1lPR1lnZlpDTnFHWW04ZzdES0VyTlZOeFFHeTJmU0pybHBoUUNYSm9kNHdPMzVMZmJVM2RnbUppQlN5OHBfLVQ2NmdYRE1CS2gyNzY3RHd5?oc=5",
             "published": "Sat, 27 Apr 2019 07:35:27 GMT",
             "text": "Fábio Coentrão - All goals transfermarkt.us",
-            "language": "en",
-            "sentiment": 0.0
-          },
-          {
-            "source": "Google News RSS",
-            "title": "Liga Portugal 26/27 - www.transfermarkt.us",
-            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB6UUpYRnZVNjBlUmJFWkk1emZyV0RXd2pGMWpad0FXN2pwSEhpSktDUGRZeUpCa2l4RzF1LXZaUzRySVIzNWJqdWtiSzRhNm1jYVZsZTBXRkRRNFdFdmpqdGRzUS1UaE1uR2t3cGVJXzRucGpIRXFZ?oc=5",
-            "published": "Sun, 20 Feb 2022 17:14:19 GMT",
-            "text": "Liga Portugal 26/27 www.transfermarkt.us",
             "language": "en",
             "sentiment": 0.0
           },
@@ -1680,7 +1698,7 @@
             "source": "Google News RSS",
             "title": "CD Santa Clara - Estrela Amadora prediction & tips 27.12.2026 - Transfermarkt",
             "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMXdBa3pCdG5aZFEycUtvY1lfZFUxaHlzZm5YUndEakVENkRlbzJSa0g5andndENxWGo0MWpzUERPS1dwNkNxQmM1b1FEZnNGeEpwckFzYUxNejhEMHhkM1FDSnUtcENpcUZnQ1Y2SVlOWERtczA2WFByZHF4ekdLSmQwMHh0bURRTzFLeXhyUUFjWldpOHoyaFpNd3JRMjdP?oc=5",
-            "published": "Thu, 24 Dec 2026 08:01:44 GMT",
+            "published": "Thu, 24 Dec 2026 21:08:27 GMT",
             "text": "CD Santa Clara - Estrela Amadora prediction & tips 27.12.2026 Transfermarkt",
             "language": "en",
             "sentiment": 0.0
@@ -1732,10 +1750,10 @@
           },
           {
             "source": "Google News RSS",
-            "title": "Vitória SC - Transfermarkt",
-            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTnAzMll5WU9ZS1hEbnYzUUdXY2hLLVRpS3pBQ1lFZjFGN04zRmV1Ynd5am5aYVNtejlsZUsxd0VfWVpjcnh6bnpkQ2VTUUdUdnhGbEtZY1ZHTzNrWmdzT0swTnJtUDFpMDdYVEtfSk41eGwxMUlFX2JxYXZWQXdIU0w4VlNjVmFNYnBFamxTMlh4Q1Zwd3c?oc=5",
-            "published": "Mon, 08 Jun 2026 17:59:07 GMT",
-            "text": "Vitória SC Transfermarkt",
+            "title": "Moreirense - Vitória Guimarães Maç İstatistikleri - FootyStats",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNGtLTDByZHFYbGpSSlBjZy1SWHRIeTV6Rmhyd010cUU4Q1lUMGhQM1dPQ1l2X1ZzcEVESWVhSzN6UTctZUVKNGdZVFEyY3hNaWI2cWR2UGNUUHBDXzlIM2FjNUpjS2l3NkhncEtYb3ZLdWJfWmVNUlVxQk1yN2MwVjdfVmdGQ2hWNWc?oc=5",
+            "published": "Sat, 30 May 2020 16:05:01 GMT",
+            "text": "Moreirense - Vitória Guimarães Maç İstatistikleri FootyStats",
             "language": "tr",
             "sentiment": 0.0
           },
@@ -2097,19 +2115,91 @@
         "items": [
           {
             "source": "Google News RSS",
-            "title": "Preview: Manchester United vs Nottingham Forest - prediction, team news, lineups - Sports Mole",
-            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRkJEN0Yzd0RHS3V1cnQ4NG8xMWNEZWxRZnl2QmdrZWJGMk9UMlhaNWtERHlGd05OZ2dHZjJxWnM5RWxJemxVQ0t1S0ZPTy10M0lvUnl4eXpwZW1PSldSWWJzUktxcXB5a2pKcDM0RGp5dVBRa1RpWXVyZkVyY3pWaFNfQTRNZ2lOVk9YdDNsN2dPQnE1N0NKRmJRdzRUTXpZNTM5YUM1UW9iX0xwbkIwQ2E5LS1ORV84enc?oc=5",
-            "published": "Fri, 25 Dec 2026 12:34:00 GMT",
-            "text": "Preview: Manchester United vs Nottingham Forest - prediction, team news, lineups Sports Mole Mauricio Pochettino Confirms Cruel Man Utd Injury Update Ahead of Nottingham Forest Clash Sports Illustrated Senne Lammens: Man United must view Forest game as 'most important of our lives' ESPN Manchester United’s tussle with Forest a ‘must-win’, says Pochettino The Guardian Team news for United v Forest Manchester United Manchester United vs Nottingham Forest: Premier League – teams, prediction Al Jazeera Manchester United vs Nottingham Forest offer: Get £50 in free bets for Sunday’s Premier League match The Telegraph Glasner admires United attack but ready to test defence RTE.ie Manchester United vs. Nottingham Forest Premier League match featured in expert's best bets for Sunday soccer SportsLine",
+            "title": "Man Utd dealt four huge transfer blows 24 hours before Nottingham Forest clash - Daily Express",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZFI0eHNYWTkxRXZCWkZkZFBNb0s2QkU0U0NCVHZKQ24tUWRMN2w4X0JubG9wZEg0WkRLa2tOZUFWaHV6aUIyeEhkYld4VFJrcGEyVUlTa0pVWkhtQWFTMlplZmxPMXhKOE5OZWdQb0poa0RyYnUyckFwSmJyNXEzcGNtWm85VWp3TFNHLTZn0gGTAUFVX3lxTE9KR1hub0pWdklOaHJ0MXIzRU14YTZidzVvSU5BX2ZpTWJITkFKajEzcHhpZUFDb0tWYnExTVVSMGdWcEJ6R1RHZS1Na253blhnY1ZWVHlCOF9ITk5jSi1LUFFJVGtIbjB1WllOOUttWnZweldBaU14RV9NT3RqY2Q5MlQzRTJDLUQ5c0pGckVvQlpqZw?oc=5",
+            "published": "Sat, 26 Dec 2026 13:23:00 GMT",
+            "text": "Man Utd dealt four huge transfer blows 24 hours before Nottingham Forest clash Daily Express",
             "language": "en",
             "sentiment": 0.0
           },
           {
             "source": "Google News RSS",
-            "title": "Man Utd dealt four huge transfer blows 24 hours before Nottingham Forest clash - Daily Express",
-            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZFI0eHNYWTkxRXZCWkZkZFBNb0s2QkU0U0NCVHZKQ24tUWRMN2w4X0JubG9wZEg0WkRLa2tOZUFWaHV6aUIyeEhkYld4VFJrcGEyVUlTa0pVWkhtQWFTMlplZmxPMXhKOE5OZWdQb0poa0RyYnUyckFwSmJyNXEzcGNtWm85VWp3TFNHLTZn0gGTAUFVX3lxTE9KR1hub0pWdklOaHJ0MXIzRU14YTZidzVvSU5BX2ZpTWJITkFKajEzcHhpZUFDb0tWYnExTVVSMGdWcEJ6R1RHZS1Na253blhnY1ZWVHlCOF9ITk5jSi1LUFFJVGtIbjB1WllOOUttWnZweldBaU14RV9NT3RqY2Q5MlQzRTJDLUQ5c0pGckVvQlpqZw?oc=5",
-            "published": "Sat, 26 Dec 2026 13:23:00 GMT",
-            "text": "Man Utd dealt four huge transfer blows 24 hours before Nottingham Forest clash Daily Express",
+            "title": "Senne Lammens: Man United must view Forest game as 'most important of our lives' - ESPN",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcFptM3Q1anVQQ1QtTDMxSFFRdE5ONmRJbi1XclpIUGFVRE9sSjExTC12Tmk0T245SWs5UFJaMTJ0WVNCSkhXOTBoNEplNEJIRV9pVVV3Z2FYVHd0OWFDWlYxLXFycnlHR3JMYUd2ODIweHQ2cHJzTDBjbnZiMy1zWjhyUzQwQnNkWHFqcUZXaGpiZG8wVjRFQVg3Z1lBX1M4eVNuVFh5RGY0YjNOekVHRDNB?oc=5",
+            "published": "Thu, 24 Dec 2026 09:12:00 GMT",
+            "text": "Senne Lammens: Man United must view Forest game as 'most important of our lives' ESPN Mauricio Pochettino Confirms Cruel Man Utd Injury Update Ahead of Nottingham Forest Clash Sports Illustrated Manchester United’s tussle with Forest a ‘must-win’, says Pochettino The Guardian",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Premier League predictions: Man United vs Forest, Palace vs Arsenal and rest of GW17 - The Athletic - The New York Times",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcjNOUTlqX3BoZXladi1ZTGIybTFvODhPZld1NEVUWUpoOEhKUjVLeUIxVnR6S0ZLSlNNWEpWU1pJVTh6cDd0NDFMNi04b2xXNHFsdDVSV1NJRFdqc19iSGZoLXV2dmREeENWaXZPVkU2VVFROHlQWUJDWGJ1dUlheFFpVGVDeGxTMHc0ZQ?oc=5",
+            "published": "Sat, 26 Dec 2026 17:41:00 GMT",
+            "text": "Premier League predictions: Man United vs Forest, Palace vs Arsenal and rest of GW17 - The Athletic The New York Times",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Man United transfer news LIVE: Pochettino confirms January plan as striker gives green light - Manchester Evening News",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYW8yTnZVYVVBS3E5dzkwVUgxT2tYQjNPR2dESl9lME5HQU9MVUZyQ3pib1RkZ0ZqY29QZTNEekczeEwyNEwybzdKMWswRWNMSVcxaFZYMXNNQzBnZVZyazJhRkxJZExpSGhsYjJOTUdQVVcwVERWbGFwVlNxVlEtRnl0TzFqLWpjRWpQRGstWEtSaGFYai1FLVNEYURpcWd4NVYySVVpZTNyUm8?oc=5",
+            "published": "Sat, 26 Dec 2026 20:11:38 GMT",
+            "text": "Man United transfer news LIVE: Pochettino confirms January plan as striker gives green light Manchester Evening News",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Manchester United vs. Nottingham Forest Premier League match featured in expert's best bets for Sunday soccer - SportsLine",
+            "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTXRsOE16cnhsSVpDT1UxY3NOSlRNTDZBcm9QOTROZFV4WE92MFBYSWF0ZDlJd0k1Rm5Xa2U4ZTFuZThwekZqVm5maUo5QzJHeEsyWVpxOV82QzBudmtDcXczRWo1b3R2TG0yZWhaeWRzMU9ablRQNC1BSzVxek1lMURCd1Z4dTM3NXo3ZS11dUdWZU51aDVXUUYyYmVBYjBZT1dveWNaMG5rbUwyR1lTUWFWQkdiOENNcmpzZ3V1SS1lTEVJRW9QdzQwZy1NamJ4TGNXZ1lheDMyRUNL?oc=5",
+            "published": "Sat, 26 Dec 2026 15:00:16 GMT",
+            "text": "Manchester United vs. Nottingham Forest Premier League match featured in expert's best bets for Sunday soccer SportsLine",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Premier League matchday 17 odds: Man Utd v Nottingham Forest, Newcastle v Man City, Palace v Arsenal and more - The Independent",
+            "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQm5uUHJWZUhBNTZocmZfSGhuQ19xTUxRcXhRWmxMWmpaMUd5RENyelNPQUFXYmZSbDF5Q2Uyb09jZUx0NzNZZVVtZkxXLUdGQ2lxaDU2MHdaWm5qdnRkTzVDM29WOEgxMWxfbHM3UFhvc21yWTlCMnNseGFuenNkbnlKWnZvd1ZTUG9uYUNMbHdoc2ZrWkxOc1U4UXBrdndmTy1JUWFkc3ViSlFiUlNQMDEwZjZSa05hdE55Sno3eXp5VzhjNGgzUXRhRk9GWkJQdk83MUh2R1dDdkhlc1k2MUt1WjU?oc=5",
+            "published": "Sat, 26 Dec 2026 06:00:00 GMT",
+            "text": "Premier League matchday 17 odds: Man Utd v Nottingham Forest, Newcastle v Man City, Palace v Arsenal and more The Independent",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Big Christmas Weekend: Man Utd v Nottingham Forest, Arsenal, Matthias Jaissle, Ilyas Ansah - Football365",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdk84WVlPbmdfLTFYN2ZFNHRIN0JPNnNFOURBQWVSWmFoazhnMHVwMzl0WE9CZVpUR0VNZmZjYjByWVFtY1VjcWNwMk92bkM1VlAxOFpUaGlwWWJMVVRGNmNITDRranh6ZTFrZnExNnNzNThCT1VHMU5RVVZaSXUxOXlMSGdZOFRKazlFeTdlWloxcVRNSkkwVzdZWDdKR3pEdkFjcGNFWkhfdEY3a1FjWWdHMS1ucElVMFM0?oc=5",
+            "published": "Thu, 24 Dec 2026 16:24:53 GMT",
+            "text": "Big Christmas Weekend: Man Utd v Nottingham Forest, Arsenal, Matthias Jaissle, Ilyas Ansah Football365",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Tielemans And Cunha To Start | 4-2-3-1 Manchester United Predicted Lineup Vs Nottingham Forest - Yahoo Sports",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOHVKMFFZT0VfX19GNkwwTG04QUowWmRhLXZoMnpYcUtnaC1oRDRDbVNRaWhvRzBSNjlROGQyd3lRTEtGTVhrLXp5bGM0Tk9ZVEFDOEFfRFIzVXdzMzA2dVo5bHI5cWxuSmdZOGNRMnBaQ0xOM3NGYmppYnNmbFRHUjk2RlpGYVNn?oc=5",
+            "published": "Thu, 24 Dec 2026 21:15:00 GMT",
+            "text": "Tielemans And Cunha To Start | 4-2-3-1 Manchester United Predicted Lineup Vs Nottingham Forest Yahoo Sports",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Man United dealt significant Benjamin Sesko blow as injury explained - SPORTbible",
+            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbGRhbmZkemUwTFRiU0F6Y1ZHb2pBelNXLWFEeVVZV0d1YlhGNXVZR0FGSjQyWWc2ZmRMRHBwZ090V0MzTFk3bDJqRnlTYnZWRk43RUVYOVN3Nldpa2Z4bFZIM3ZWQzhqZUh5ZUdoT0Z6VVBjNm42dmc3bHBhVFd4aUVIRzF3TlVLbEs2YzZCSFlFcU5URlhvX3dIQ2tkaWVaMktCcU1SdEhOWF8tb0F3VENuNVVvdDBpWDh3Qkc0c2VzZlU?oc=5",
+            "published": "Sat, 26 Dec 2026 16:25:26 GMT",
+            "text": "Man United dealt significant Benjamin Sesko blow as injury explained SPORTbible",
+            "language": "en",
+            "sentiment": -1.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Mauricio Pochettino press conference: Man Utd vs Nottingham Forest - BBC",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4xNEJqVXgtdk1MUHlTeEpHTEhRRlFfWmpyeUtJcDAtdTBEejQ1TjFhd21lbXZReVlrZ3htTTczand0WElZTmNjb1ktY1dtVHdMeG4yU2doeGZzVDQyTl9TajlCRTlfZElIdDRn?oc=5",
+            "published": "Sat, 26 Dec 2026 19:02:00 GMT",
+            "text": "Mauricio Pochettino press conference: Man Utd vs Nottingham Forest BBC",
             "language": "en",
             "sentiment": 0.0
           },
@@ -2126,17 +2216,17 @@
             "source": "Google News RSS",
             "title": "Manchester United vs Nottingham Forest Prediction, Betting Tips, Lineups & Odds | 27 Dec 2026 - Sportsgambler",
             "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWmo3c3ZHU0EycFBYNkMtZUFfb1VaTU5qZGVza1A1NW9TdmJjSkROb0x5WERZUy16cGRSTjMxdzI5R2paaWNtaTh2Z0p6dXNTUzZTUUtRZU1lOWI5ZFFMRGNVUjQ1M0lJVDBGaV9VaXFBVnBzaGtvLWlWTDVhcWlDelJNVTlIaEoxUTg3SlFVQnRJVzVSWXlxcERfRzE1RmkwTGNsdEY5SldiRTZtY2s1dFkwRllsT0hLM2dNTE4tcEtjak96?oc=5",
-            "published": "Sat, 26 Dec 2026 20:21:53 GMT",
+            "published": "Sun, 27 Dec 2026 04:47:36 GMT",
             "text": "Manchester United vs Nottingham Forest Prediction, Betting Tips, Lineups & Odds | 27 Dec 2026 Sportsgambler",
             "language": "en",
             "sentiment": 0.0
           },
           {
             "source": "Google News RSS",
-            "title": "Boxing Day Premier League fixtures and how to watch full TV schedule to New Year's Day - Football London",
-            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOTBYWDFFcGJSLWFYRjRSVmRIb2hmeHlxckJObnVBeHZ0U1AzbzhtVURuZFdQZDV5NkJZM2YyWVBUWjlrcG96ZUlSNzJNREE0NnBiY1MyWGZQdnlRRHRsRFl3NV9xQ0Z2OU1Kei1kWkN5dzBWLUJjRHhkeFFOZFBUNmhaTTNtUmJnQ1FLblpjaw?oc=5",
-            "published": "Sat, 26 Dec 2026 05:19:45 GMT",
-            "text": "Boxing Day Premier League fixtures and how to watch full TV schedule to New Year's Day Football London",
+            "title": "Lammens cautious ahead of United's Forest clash - beIN SPORTS",
+            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOby1Ocjk3UkVzMzBDZDUwUEhhdFJVM1lBRW44NjBYN1JLdTB4RVJ3RTRfNHNpRzZuSTZ6V2J5Y1c1bVpnNVRaUWdHbjdHME4yTml6OGRxalUxYzIwTE0xTUszYnFDS0c4SnlodXA5UFlmWC16clFjanNxc3Bqc0pBVS1PWEx5MDZfOTFhQUs2UDUzSXByb3J3ekhQQlMta24yejFFWHh3bDNOZF9XSHJKbjRVMHVQclFkV0hTem1nN0xaQQ?oc=5",
+            "published": "Fri, 25 Dec 2026 11:56:16 GMT",
+            "text": "Lammens cautious ahead of United's Forest clash beIN SPORTS",
             "language": "en",
             "sentiment": 0.0
           },
@@ -2151,82 +2241,10 @@
           },
           {
             "source": "Google News RSS",
-            "title": "Lammens cautious ahead of United's Forest clash - beIN SPORTS",
-            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOby1Ocjk3UkVzMzBDZDUwUEhhdFJVM1lBRW44NjBYN1JLdTB4RVJ3RTRfNHNpRzZuSTZ6V2J5Y1c1bVpnNVRaUWdHbjdHME4yTml6OGRxalUxYzIwTE0xTUszYnFDS0c4SnlodXA5UFlmWC16clFjanNxc3Bqc0pBVS1PWEx5MDZfOTFhQUs2UDUzSXByb3J3ekhQQlMta24yejFFWHh3bDNOZF9XSHJKbjRVMHVQclFkV0hTem1nN0xaQQ?oc=5",
-            "published": "Fri, 25 Dec 2026 11:56:16 GMT",
-            "text": "Lammens cautious ahead of United's Forest clash beIN SPORTS",
-            "language": "en",
-            "sentiment": 0.0
-          },
-          {
-            "source": "Google News RSS",
-            "title": "Manchester United v Nottingham Forest Predictions, Team News & H2H Record - news.bet365.com",
-            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVklFbWozeXVfQUxxN0R4VlU2RU00Z3VQeEJwRG1RWG9sQjF5azJkRmgxUXRxSjI5MDNlREdKRUtERWxNb1Y3R3phbzNETmg3aTBTYV9hTlhuNmxNSlVLNFQwZ0t5RGxJYllPenZuS3V6NFVOOXFqaE1yaVZvaUZvcXplYmR0d2RSWWFfV054bG0tY0ZsOVhORDhhSVU5VEVVQ0JvMlJtcncwWE1FYlBWVGpRRk5ibzZZLXk0bHAwcw?oc=5",
-            "published": "Thu, 24 Dec 2026 14:14:42 GMT",
-            "text": "Manchester United v Nottingham Forest Predictions, Team News & H2H Record news.bet365.com",
-            "language": "en",
-            "sentiment": 0.0
-          },
-          {
-            "source": "Google News RSS",
-            "title": "Report Como held positive Zirkzee talks as Man Utd set asking price - Yahoo Sports",
-            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVnRMMnR0S2czVGI2RFY0akFscDI4SUR3X092RnpUclFxY2IwQ1doNlJxaUZXdmtaYWk3d1R6X1V4Uy1nR2hTaDk4VjBDWGIxdDF2X3JhbVhKZURJclVQaGxmLUwyUC1RdU9pSnZiSXBPSWJ5MHIxV0lFMmdlY3lDcWFyaFpMajNDaVVpcUIxamI1VjA?oc=5",
-            "published": "Fri, 11 Dec 2026 08:00:00 GMT",
-            "text": "Report Como held positive Zirkzee talks as Man Utd set asking price Yahoo Sports",
-            "language": "en",
-            "sentiment": 0.0
-          },
-          {
-            "source": "Google News RSS",
-            "title": "Premier League Quick Preview: Manchester United Vs Nottingham Forest - Gambling.com",
-            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMEhXbGFYQjFqUWtxOU5UNWxpU2pjNVRqV19DUHk1bW42Z2RjRFhxdnVKU1F1RWU1LVpoczNlcHpCeWQwbjNFaUtyRC00MDJKUXBjR3lDUXFHeHRGZ3J4N2dLSk16bUp1SWpTRzNCcEFKdFVRM0hSMW52Rkdwbjl6a1MyNjQwX0xWbVlDQ3pmV1N5QzlpcHlDY25RVEFjY0pVMVE?oc=5",
-            "published": "Wed, 23 Dec 2026 08:32:34 GMT",
-            "text": "Premier League Quick Preview: Manchester United Vs Nottingham Forest Gambling.com",
-            "language": "en",
-            "sentiment": 0.0
-          },
-          {
-            "source": "Google News RSS",
-            "title": "U18s report and highlights: Forest 1 United 1 - Manchester United",
-            "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVlhvUDZCSUtYYVVXNXRwSkVHTUJDdWlrTFBNQksyQVFnc3FtcGlxWGhrTmdWZmhoUklpc1A4V2p0ZVlianZ2b1IzdEI0aTRtcGJra0FFSHh1NVVac2h2ajVZRmUzdmNoRmdKS3VOUENoX3hyNGRIMU5HUmktazZpN2hGUnhYLW5jS3N2WGlGSUtMSmRJMy1aZmFJQjZCY0NKS2s4TUdYV2dKbVBtUUhyTmpFT1pNS2F5akdRR1BWSzBleGhoMzB1dVpBeF91cHc?oc=5",
-            "published": "Sat, 17 Oct 2026 07:00:00 GMT",
-            "text": "U18s report and highlights: Forest 1 United 1 Manchester United",
-            "language": "en",
-            "sentiment": 0.0
-          },
-          {
-            "source": "Google News RSS",
-            "title": "Gibbs-White’s double powers Nottingham Forest past Chelsea 3-2 in Premier League - Times West Virginian",
-            "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQNW9CSEdqU3VxTjV5bTNWRVIySy1mSHlWN0V4TXIyNmRHZTVkZFdqMGdveUR3c0lCYjJTanl4dzZVLVNYTV9ncjljYVpkVHJSWm5FdkVNTDV5RFh2UXJTOGl5ZVdqVk5nVFlGYU84QVhMbUE4Q2Rfa21jdFl2VFFkVExscDloRVl3WHc4Mnd5QUxxZlF5V09maUFLWWxZU0h4RXJZR1N5SEN6a2pjWk44RHdoa1FySGo0YXJWWXZ1aE5LbFgxaXplZVQ3bkVIREs1eWhpN2FKWGJnaUVFQlNXbWpteEY1R3FZM0FEaDBicXZscm8?oc=5",
-            "published": "Fri, 27 Nov 2026 08:00:00 GMT",
-            "text": "Gibbs-White’s double powers Nottingham Forest past Chelsea 3-2 in Premier League Times West Virginian",
-            "language": "en",
-            "sentiment": 0.0
-          },
-          {
-            "source": "Google News RSS",
-            "title": "Manchester United vs Nottingham Forest Live Today Leaves Old Trafford Facing Painful Farewell - Heavy.com",
-            "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNT0RISHp2UGg0NzNBTTBrZzNSamw3cXRmYTlPWEM3RUprN1BBNEt6S0RsZlQwX1RQQ3NSTHlWNDBDSG0weHpaZFhrN1hUaXhIQlFlTktCcVM1RXl2UlVrVGJLUzdyZmNnSkczdUFGcGFZZVUxOFJSWHVBbUpIWmlCMlB2Tkh1Mzd2cDhIYkZ0c3VtTTV1Ny00RndyVVdabVd2S0J3a2hTWE1KZ01CZ2tnTUM1U1lNcWZrcEN3RXd2UW1XQ2hYU1A1YjVRdUwydlFINThySkhB?oc=5",
-            "published": "Sun, 17 May 2026 07:00:00 GMT",
-            "text": "Manchester United vs Nottingham Forest Live Today Leaves Old Trafford Facing Painful Farewell Heavy.com",
-            "language": "en",
-            "sentiment": 0.0
-          },
-          {
-            "source": "Google News RSS",
-            "title": "Three talking points from a dramatic Premier League weekend - HeraldLIVE",
-            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMnlpRVI0UlZDVk14X0JjeWFzWG5Kc3hORkJvWnZiTHBQQ2ljNzJoMXJSLWw2MnRxX09tdVNxUWx1RUpfZGxaSDI0amxmVGtfYjctajNqdEVIZ0tGS1BzWDFRa01CaFcyZ3d0QUppejVOVGMyUm1nVVdLN21ZYUFsb01LVmVSbnR4bWVmVmgyT1pnMHdMQmNVTg?oc=5",
-            "published": "Wed, 11 Nov 2026 08:00:00 GMT",
-            "text": "Three talking points from a dramatic Premier League weekend HeraldLIVE",
-            "language": "en",
-            "sentiment": 0.0
-          },
-          {
-            "source": "Google News RSS",
-            "title": "Fiorentina overtake Juventus in race for Manchester United’s Zirkzee - Yahoo Sports",
-            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZE15VFFQWUQxSjdNS0ItTnhWNm1pd3VWeVV5eWpGS2FFTDZjaUxKdnJiY0szRjUwV3ZEZHhtR3hDOVRZbDY5QjhzZ2JqOEpIT05Ra0FPMHZocGhTMmltU0I4UHdIYnZqQkpEUzM1TFpZTW03dDB6RkVSV05hZm9kbGFKMklLQ1FWRE9EOHNhNkFPWHBDc0pPNQ?oc=5",
-            "published": "Fri, 28 Aug 2026 07:00:00 GMT",
-            "text": "Fiorentina overtake Juventus in race for Manchester United’s Zirkzee Yahoo Sports",
+            "title": "Boxing Day Premier League fixtures and how to watch full TV schedule to New Year's Day - Football London",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOTBYWDFFcGJSLWFYRjRSVmRIb2hmeHlxckJObnVBeHZ0U1AzbzhtVURuZFdQZDV5NkJZM2YyWVBUWjlrcG96ZUlSNzJNREE0NnBiY1MyWGZQdnlRRHRsRFl3NV9xQ0Z2OU1Kei1kWkN5dzBWLUJjRHhkeFFOZFBUNmhaTTNtUmJnQ1FLblpjaw?oc=5",
+            "published": "Sat, 26 Dec 2026 05:19:45 GMT",
+            "text": "Boxing Day Premier League fixtures and how to watch full TV schedule to New Year's Day Football London",
             "language": "en",
             "sentiment": 0.0
           },
@@ -2241,37 +2259,10 @@
           },
           {
             "source": "Google News RSS",
-            "title": "Premier League predictions: Man United vs Forest, Palace vs Arsenal and rest of GW17 - The Athletic - The New York Times",
-            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcjNOUTlqX3BoZXladi1ZTGIybTFvODhPZld1NEVUWUpoOEhKUjVLeUIxVnR6S0ZLSlNNWEpWU1pJVTh6cDd0NDFMNi04b2xXNHFsdDVSV1NJRFdqc19iSGZoLXV2dmREeENWaXZPVkU2VVFROHlQWUJDWGJ1dUlheFFpVGVDeGxTMHc0ZQ?oc=5",
-            "published": "Fri, 25 Dec 2026 05:13:00 GMT",
-            "text": "Premier League predictions: Man United vs Forest, Palace vs Arsenal and rest of GW17 - The Athletic The New York Times",
-            "language": "en",
-            "sentiment": 0.0
-          },
-          {
-            "source": "Google News RSS",
-            "title": "Man Utd vs. Nottingham Forest Predicted Lineups: Cunha Returns for Old Trafford Clash - Sports Illustrated",
-            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNnZpbkJpLWNKVGN5dHFzVzFqaDE0S3ZzTDh0bW92UHBjR3hrVjVIOHE4YWJCZzVOT0xRTnM2NzEzSko2YWtMZ0Fob1Y2YTlPWFg4bFNMLWF1dUVxMU1KaU1VMjFUVVE0NnJPU0ZxbGJTSWp3Szd4aXdjaWNYZkhnS29MWGlOZ0pkbW9YdlBNcHdEMlNMcGxZcWV0dlo?oc=5",
-            "published": "Sat, 26 Dec 2026 12:30:00 GMT",
-            "text": "Man Utd vs. Nottingham Forest Predicted Lineups: Cunha Returns for Old Trafford Clash Sports Illustrated Manchester United vs Nottingham Forest offer: Get £50 in free bets for Sunday’s Premier League match The Telegraph Pochettino Goes Attacking, Cunha Starts: Man Utd Predicted XI vs Nottingham Forest (Premier League) roundtable.io",
-            "language": "en",
-            "sentiment": 0.0
-          },
-          {
-            "source": "Google News RSS",
-            "title": "Tielemans And Cunha To Start | 4-2-3-1 Manchester United Predicted Lineup Vs Nottingham Forest - Yahoo Sports",
-            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOHVKMFFZT0VfX19GNkwwTG04QUowWmRhLXZoMnpYcUtnaC1oRDRDbVNRaWhvRzBSNjlROGQyd3lRTEtGTVhrLXp5bGM0Tk9ZVEFDOEFfRFIzVXdzMzA2dVo5bHI5cWxuSmdZOGNRMnBaQ0xOM3NGYmppYnNmbFRHUjk2RlpGYVNn?oc=5",
-            "published": "Thu, 24 Dec 2026 21:15:00 GMT",
-            "text": "Tielemans And Cunha To Start | 4-2-3-1 Manchester United Predicted Lineup Vs Nottingham Forest Yahoo Sports",
-            "language": "en",
-            "sentiment": 0.0
-          },
-          {
-            "source": "Google News RSS",
-            "title": "Huge Man Utd relegation prediction made as Pochettino's survival chances are rated - Exclusive - TEAMtalk",
-            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdlllN0lFUm5EbW5YLWlzZlZpTEcxc0R0a2k5TWdyT0FqNGx1b0IzaEhuOEFHVHc3cWs1ajVYRUQwUWJydFVjS1BUSkgwNzdCSlROZll0cGpIbVN0U1dWYXctWHJGUFdKWkljMW9vQXpFUkEzbWxhek9mcUhMYWtYUU5jOGZiTzlYUFhsRmptUjNUTjBTaWwxLU1pa25TR29yZzJiNXhLYXE4U0JyTnpKakREMWVUQmhjZDNfT0paaw?oc=5",
-            "published": "Fri, 25 Dec 2026 15:05:14 GMT",
-            "text": "Huge Man Utd relegation prediction made as Pochettino's survival chances are rated - Exclusive TEAMtalk",
+            "title": "Man Utd vs. Nottingham Forest—Preview, Predictions: The Tide Could Be About to Turn - Sports Illustrated",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNT1N5OVlSWUxlT3lRRHotcHdmZjAxN3l1N010ajFhc2lYNW5ud25CbUlyZmFQeGFRY0NVY19NNFRWTGhpTlB6RkZQVjNDNVo1OWNMdi1yaE5nWVQwSTRCejJqRXB4ODhObTFlYTRmOWhDWnFROWJhZElacTN5dVhkd3p1OVVBTVR2eWlFOEJLdld3cHJ6RVdUNXdJZm4yZzg?oc=5",
+            "published": "Sun, 27 Dec 2026 01:00:00 GMT",
+            "text": "Man Utd vs. Nottingham Forest—Preview, Predictions: The Tide Could Be About to Turn Sports Illustrated Pochettino Goes Attacking, Cunha Starts: Man Utd Predicted XI vs Nottingham Forest (Premier League) roundtable.io Preview: Manchester United vs Nottingham Forest - prediction, team news, lineups Sports Mole",
             "language": "en",
             "sentiment": 0.0
           },
@@ -2322,6 +2313,15 @@
           },
           {
             "source": "Google News RSS",
+            "title": "Manchester United v Nottingham Forest Predictions, Team News & H2H Record - news.bet365.com",
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVklFbWozeXVfQUxxN0R4VlU2RU00Z3VQeEJwRG1RWG9sQjF5azJkRmgxUXRxSjI5MDNlREdKRUtERWxNb1Y3R3phbzNETmg3aTBTYV9hTlhuNmxNSlVLNFQwZ0t5RGxJYllPenZuS3V6NFVOOXFqaE1yaVZvaUZvcXplYmR0d2RSWWFfV054bG0tY0ZsOVhORDhhSVU5VEVVQ0JvMlJtcncwWE1FYlBWVGpRRk5ibzZZLXk0bHAwcw?oc=5",
+            "published": "Thu, 24 Dec 2026 14:14:42 GMT",
+            "text": "Manchester United v Nottingham Forest Predictions, Team News & H2H Record news.bet365.com",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
             "title": "Nottingham Forest vs Manchester City predictions for Saturday (5.30pm KO): Haaland to haunt struggling Forest - Squawka",
             "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVWZod053UHQ1YlF4eGFKY2JXbnU2Y1dpVndFeV85a3o0TmpsaEFNaFl6M3hQbjNyTzhPWW8xRGtzblNmbklJTXphbG5zamo0VmJsUjg4U0lndmlleHRYVXlhSUljWE1VUEdKWGRhS1JkTE5xNzJQVG1ZY1h3bjUyTzY4aVY0WWNoLXJaNnBSSEVJUUJvSVhBX05jaGxvSkh0TUx3SXR5RzJadGR0Zk5z?oc=5",
             "published": "Sat, 07 Nov 2026 08:00:00 GMT",
@@ -2331,10 +2331,28 @@
           },
           {
             "source": "Google News RSS",
+            "title": "Manchester United vs Nottingham Forest Live Today Leaves Old Trafford Facing Painful Farewell - Heavy.com",
+            "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNT0RISHp2UGg0NzNBTTBrZzNSamw3cXRmYTlPWEM3RUprN1BBNEt6S0RsZlQwX1RQQ3NSTHlWNDBDSG0weHpaZFhrN1hUaXhIQlFlTktCcVM1RXl2UlVrVGJLUzdyZmNnSkczdUFGcGFZZVUxOFJSWHVBbUpIWmlCMlB2Tkh1Mzd2cDhIYkZ0c3VtTTV1Ny00RndyVVdabVd2S0J3a2hTWE1KZ01CZ2tnTUM1U1lNcWZrcEN3RXd2UW1XQ2hYU1A1YjVRdUwydlFINThySkhB?oc=5",
+            "published": "Sun, 17 May 2026 07:00:00 GMT",
+            "text": "Manchester United vs Nottingham Forest Live Today Leaves Old Trafford Facing Painful Farewell Heavy.com",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Premier League Stats, Tables, Predictions, Fixtures - Opta Analyst",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ldGwwZGRlWHBQRHY3WU9naWhuakxDR1dpSThNcERhbzVLNzlZUFloQVRSOF9fR2dIRFc2bG1HWW5zd18tNmxlRGh0RmdLY1JSZFRyRS1VbXNqRjJhYkE?oc=5",
+            "published": "Fri, 16 Aug 2024 09:37:55 GMT",
+            "text": "Premier League Stats, Tables, Predictions, Fixtures Opta Analyst",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
             "title": "Man Utd XI vs Nottingham Forest: Predicted lineup and confirmed team news - London Evening Standard",
             "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPQkVab3dYZ3g0Q0V6ajdxVlJUVHJRSFpXS0Y3N3JQUUV6MF9feEtvbEVqWjdWcUU5X2FBeVVWbTVyRklhdEdJVnoxTjRrNlZwZm13LVJkRldmNjl3eldwVUlxMHNwZ3BGTjcwMGxMNEItNWhhbGRCY0hkenRXV08xTlBva3lzcFJWVlFYejlpNGlmZlZISWprUnIxZkFmTTRlLXRYU3RQTEo0TjVJd1A3V00xOEJqbVA0ZnlGZEcyTHRYc2tNN3ZDU09qRmtuTEpHcjJHNjNTLU1uQnJxTVBFa2RRQTkzREZEd1d1R29sWQ?oc=5",
             "published": "Sat, 26 Dec 2026 10:41:08 GMT",
-            "text": "Man Utd XI vs Nottingham Forest: Predicted lineup and confirmed team news London Evening Standard Team news for United v Forest Manchester United Key Man Utd pair ruled out of must-win Nottingham Forest clash through injury The Sun Preview: Manchester United vs Nottingham Forest - prediction, team news, lineups Sports Mole Man United team news, injury updates vs. Nottingham Forest ESPN Manchester United suffer double injury blow as update issued on five players Manchester Evening News Predicted Man Utd XI vs Nottingham Forest: Pochettino to make one change United In Focus Nottingham Forest guaranteed to be without two players vs Man Utd Nottingham Post Man United predicted lineup vs Nottingham Forest: Matheus Cunha, Patrick Dorgu decisions amid Bryan Mbeumo fitness concern Sports Mole",
+            "text": "Man Utd XI vs Nottingham Forest: Predicted lineup and confirmed team news London Evening Standard Team news for United v Forest Manchester United Key Man Utd pair ruled out of must-win Nottingham Forest clash through injury The Sun Preview: Manchester United vs Nottingham Forest - prediction, team news, lineups Sports Mole Baleba, Yoro, Sesko, De Ligt - Man United injury news and return dates before Nottingham Forest Manchester Evening News Mauricio Pochettino confirms double Man Utd injury blow with six stars ruled out The Mirror Predicted Man Utd XI vs Nottingham Forest: Pochettino to make one change United In Focus Man Utd duo to miss Nottingham Forest game Hayters Man United predicted lineup vs Nottingham Forest: Matheus Cunha, Patrick Dorgu decisions amid Bryan Mbeumo fitness concern Sports Mole",
             "language": "en",
             "sentiment": 0.0
           },
@@ -2412,15 +2430,6 @@
           },
           {
             "source": "Google News RSS",
-            "title": "Chelsea star's injury return plan revealed with World Cup spot still possible - Metro.co.uk",
-            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbzFtMWdfT0k4cTItVGY1UVZ1QUpBN1lBM2ZTa3NKQ1VRQV9NMENGOFE5Z0lnYmhqWDRMMjhLN1VIZVYxbDg3R2pBM1FfN05vSXpwNFlOajFDeXZCekhSLTczNFpfVmxsZk1naDJhT2kwUjRGcjNPcEF2RjltLTZUNlZ1RWNOZXVRWlFBR21JVEtvNXhFci1BRmFRRnIxNkV6a1lldWNaVHAxRW9mVTZDam5n0gG3AUFVX3lxTE9BbWphT1huYzdiMlRxSkZIeEdFNS1QX0VGS3RYaVE5S2ltMjRJR3BGS3RkNHM0MHVMV2xRandOSEN3UDdVYTZMay1LbDhTLUtjdEJkLTBRUG13Zl9wUDFWckM5RDgwa3RtNGdpWGprbDdMMDBpaV82NnVLb2M0TTVLSy1CNl9uNHBOZUhPdXFpUEhuc3lnanNEQlppSF9XMk1aWWNJVmJqQWtoWHVJQk5PRFpaODVCcw?oc=5",
-            "published": "Fri, 20 Mar 2026 07:00:00 GMT",
-            "text": "Chelsea star's injury return plan revealed with World Cup spot still possible Metro.co.uk",
-            "language": "en",
-            "sentiment": -1.0
-          },
-          {
-            "source": "Google News RSS",
             "title": "Manchester United vs Nottingham Forest: Scores, Results Lineups, H2H & Odds - 365Scores",
             "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSWZtOG1iaUtObTJHeHoxZk1WN29UWUYxaGEyZHM4YkNHTEZkWnhKSjY4a0pPUHA0UDhXbVhDMGs5M1BCSnZ2TlhNMWlRZVdZZVlYRkticzZjVklycWRMVUF0NHlndVVESFZOZDZwRVAteXBrMFVYVnM0ZHFlclpGOG1aclRualJjVmFlejZTbHZobUowSmZSMnBtUXI3dFVqWExITnh1MV81bURS?oc=5",
             "published": "Sun, 11 Feb 2024 11:32:44 GMT",
@@ -2452,6 +2461,15 @@
             "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZzlSV29OMDVDcWYzQW9EZlFHRDZNbm9FOU9OdWZpLTR6WjNPZXluQUZqSWdGUm9KOXQwS1BwaHBvUFhMQnh4VWlSN2k5VHhwX09nQV9mZjlGaF9LRnF4RkplbnR0UHVUMVkwbmpwdW1WTnM0d3FZMGpUWkRQMndReDVidWl1TjUycXNBS0w0WDdTdVhO?oc=5",
             "published": "Tue, 18 Jun 2024 23:41:02 GMT",
             "text": "Nottingham Forest VS Ipswich: Live Scores, Lineups, H2H & Odds 365Scores",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Who Man Utd, Tottenham and Rangers could play in the Europa League last-16 - Metro.co.uk",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTktpMHNkMzZLZE9kT1RVbnJPZElnT25qOW50NExsRzBvQkRUb1hhOVdNU2VvY1VLSzJmZ292bVNnYXRSTXR2c0FGQzh4MHNsWnJMZ2hLT0tLeVdEbkgtTkx1X2JXaExpbTEyU2ZlemdKUEZPT3hQelhtQ0VDdlYxOHNhUXloZjBicENFNllOSUFWazRnSW56c2MwMHlubVZhLWfSAacBQVVfeXFMUENUZ0NfZ0RwUUFtSjhqLVNWN1BzTTJRNWRUMFRtWlNDVThTbkZBc3hZclpwRUFlR1NjNjhheG1KcTBGQW5LREd6bEtRc3RVUEtKaTNndm40elUyMU9oOThnR0MxX25jSDJJVG9XS0pPRGF2R2d3UFlrS0tlTmNKTUh5dm85SmNaZjVNZV9HVmNMX3IyWDN0Q25oblRHUmtBaHkxOXRWVXc?oc=5",
+            "published": "Thu, 13 Feb 2025 08:00:00 GMT",
+            "text": "Who Man Utd, Tottenham and Rangers could play in the Europa League last-16 Metro.co.uk",
             "language": "en",
             "sentiment": 0.0
           },
@@ -2819,7 +2837,7 @@
         }
       },
       "intelligence": {
-        "mentions": 41,
+        "mentions": 40,
         "web_score": 0.0,
         "confidence": 1.0,
         "sources": [
@@ -2840,7 +2858,7 @@
             "source": "Google News RSS",
             "title": "Gil Vicente - FC Arouca prediction & tips 28.12.2026 - Transfermarkt",
             "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVXN0b2o1dWNjRHJ3T1dHZVBTR1pQaUlRZzE2RE5SRVdFZ0haNE42aGlGVVhzWEJXLU43dDNCb21rdHhwdWY3TjNGamdIc2s3WlRwazFCSEZxdXFPLXpvOGtUUklrZGFNZ1kzWjkzSjlKOXQ1NER5eV9iTGVfdlJhbUFQSzQ4WVNveE9vNEpOZmJJMWJp?oc=5",
-            "published": "Fri, 25 Dec 2026 11:01:32 GMT",
+            "published": "Fri, 25 Dec 2026 22:37:59 GMT",
             "text": "Gil Vicente - FC Arouca prediction & tips 28.12.2026 Transfermarkt",
             "language": "en",
             "sentiment": 0.0
@@ -2851,6 +2869,15 @@
             "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMFZTUndPY1FfNmpvejdQVHBVYmNvWF9FREwweGdBeUFIaWxNX0ZjTU1fMk9VaVYteUJHZHJLZlF4eVdYUmxKTVIyVHNEUGRJQzR5WVV5dUI0a1QwQS1jdE8xMDJQbW9qOTZqMFVUVWpiRENCWFZTemFlWEhTRXdEQVBqN2xrdzV6Rzg1RDFscDFvLW9rWDFUWEgxYXk0d0oyU3hPdVpHb3B0OExx?oc=5",
             "published": "Fri, 25 Dec 2026 13:03:58 GMT",
             "text": "Gil Vicente FC - FC Arouca Live - Primeira Liga: Football Scores & Highlights - 28/12/2026 TNT Sports",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Gil Vicente vs Arouca Prediction, Betting Tips, Lineups & Odds | 28 Dec 2026 - Sportsgambler",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOHJFelVjajM1VXUyQzQ2Y1VTY2NPYm9OVjBacTViYUZlM05XYkRpd0xzV1FQTXFNaXNzMHBjY1VEUlhpNmFMUVpTZUVfM2RVaU40UXFCVkZzNDEzS0pnbHFkZktXOXFsQ1o0YWRlVDIxRDEtek94YjdMZEFvZjNTZ2pnb29mdnlfZm5Wa1BlX1EwSGptZTU0ako5VUdMWEFIcVJOTjhlcnB3NTlSWGc?oc=5",
+            "published": "Sun, 27 Dec 2026 01:11:12 GMT",
+            "text": "Gil Vicente vs Arouca Prediction, Betting Tips, Lineups & Odds | 28 Dec 2026 Sportsgambler",
             "language": "en",
             "sentiment": 0.0
           },
@@ -2874,10 +2901,10 @@
           },
           {
             "source": "Google News RSS",
-            "title": "FC Arouca - Liga Portugal",
-            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Jak9sUkxMUXJ3NXhOUTJSSVlZUDZPZkotR3VhNTIybkNxWjVxTkdrakJueXRyeTlua0k3TDRUWjYxRFZpZTJVVW92eGpWaW5neXlONjZSTFRiSmFG?oc=5",
-            "published": "Mon, 23 Nov 2026 09:40:38 GMT",
-            "text": "FC Arouca Liga Portugal",
+            "title": "Mohamed Sanoussi Kaba stats and ratings - Sofascore",
+            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5vMkt5RF83TDhGLUlmMXVidW95cGZreTVFM01GNnk2NnhycUdNQkZoS24yZVJpVmxrdjYxbTJidnhmZlRiSkgwYmVUWnA5TE55M3REWWt1ZDBfWkpXTi10eElsXzB6OG1tU2tUeWpUWXJSUDlJUXlnbTczUQ?oc=5",
+            "published": "Mon, 31 Aug 2026 20:06:30 GMT",
+            "text": "Mohamed Sanoussi Kaba stats and ratings Sofascore",
             "language": "en",
             "sentiment": 0.0
           },
@@ -2887,15 +2914,6 @@
             "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ZbklscXlLd0pqb1ViaWhoYVdXX3oyX3ozbUpKUkh0eDUzcE1BaUxfRUlJN2V3cDlxZGw1T1prMWVOUEdiT0kzcTA3eUozdFZIS0ZFMkdXUjFsbDV6a3NTYklrczhmQQ?oc=5",
             "published": "Mon, 27 Apr 2026 20:19:53 GMT",
             "text": "Murilo stats, ratings and goals Sofascore",
-            "language": "en",
-            "sentiment": 0.0
-          },
-          {
-            "source": "Google News RSS",
-            "title": "Gil Vicente FC - transfermarkt.us",
-            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBlejJCdi16dEJGZFpJdnZINmxFLUh1cGtmTkFZdms0TmNtOW5pMTJKTWgtWExWdGRmamUwU0lpNzZzSmpveHVNTjYxSkluVTBJN1ZhWDRnZ2QwYVhlczJQdlo2LTFnNWg5Zk9tTXpaVVdGMWc?oc=5",
-            "published": "Thu, 05 Apr 2018 15:50:10 GMT",
-            "text": "Gil Vicente FC transfermarkt.us",
             "language": "en",
             "sentiment": 0.0
           },
@@ -3040,15 +3058,6 @@
             "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41NjU4WlFPRGVlNl9qVUNEaWk2Nm15UXNxeHZKTUkzN3NOOWdUQ19JMWk3NHkyMFYwYU5vQjNXRWswV292YkQ5UWRIR3MwNXFKTFFrYWFCWENNUjBkNFZr?oc=5",
             "published": "Wed, 22 Apr 2026 20:19:51 GMT",
             "text": "Watch SC Braga vs Estoril Fubo",
-            "language": "en",
-            "sentiment": 0.0
-          },
-          {
-            "source": "Google News RSS",
-            "title": "Watch Benfica vs Gil Vicente FC - Fubo",
-            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsZU9lSDIzenhGVmpwOVh2N1hGUXhRUHJZWlkyS3RVdHpPd051bkN3WlB2WTZIWFB6QXpDZDdKODZUb3I3X1dYTGVJdFdQcGIweHk5Rk5TcTlxMlNjelNZ?oc=5",
-            "published": "Wed, 17 Sep 2025 22:55:14 GMT",
-            "text": "Watch Benfica vs Gil Vicente FC Fubo",
             "language": "en",
             "sentiment": 0.0
           },
@@ -3470,8 +3479,8 @@
         }
       },
       "intelligence": {
-        "mentions": 37,
-        "web_score": -0.0811,
+        "mentions": 41,
+        "web_score": -0.0244,
         "confidence": 1.0,
         "sources": [
           "Google News RSS"
@@ -3482,37 +3491,10 @@
         "items": [
           {
             "source": "Google News RSS",
-            "title": "Xabi Alonso confirms Chelsea team news for Coventry | News | Official Site - Chelsea Football Club",
-            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSXNPTFdORm92dHp5OE4xemxPb1B1QWtTN0RRdGs5Tm00NmtoWGtQYldCMnJNQlpUa0I4TDhwbXlOc2gtd040NkVwV2RJRjBWQzZZTkdPOWhyYTVqUHY0cVFWWWxPNm5kY3haWFprMmRXckFTWWhrajdjamUyZjFhNm9PcDlYbXM5T3ZWZi1SQkE4WElDVk1Jdw?oc=5",
-            "published": "Wed, 23 Dec 2026 14:10:00 GMT",
-            "text": "Xabi Alonso confirms Chelsea team news for Coventry | News | Official Site Chelsea Football Club",
-            "language": "en",
-            "sentiment": 0.0
-          },
-          {
-            "source": "Google News RSS",
             "title": "Preview: Coventry City vs. Chelsea - prediction, team news, lineups - Sports Mole",
             "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWUtuTlctUUxibFd4ZS1lRF8tZ21udWp4a25kVkpSblIzaXJDd1o2TEUyaDZEa0hqeTdkdXhIUTdlb09ocGJlRExxYzJZdUJPR29XT2N6QjFJbnFhWGpZM2o5NHVVX3lLTDAtQVN0ZDc5V3E0Q0VwQlhvT09CZHlUSHVTMkdDMW14S21sZVZEcmx5OGRDdXFDSzhia0Q3NUs3UVBXUDB2R25NMTVLS0wzQ1hBRnVBZnVUWUFrRHJvYXFOTzBsV0d4TDlVV3dBcEwwWVBtRA?oc=5",
             "published": "Fri, 25 Dec 2026 22:36:00 GMT",
-            "text": "Preview: Coventry City vs. Chelsea - prediction, team news, lineups Sports Mole",
-            "language": "en",
-            "sentiment": 0.0
-          },
-          {
-            "source": "Google News RSS",
-            "title": "How should Chelsea line up against Frank Lampard’s Coventry City? - We Ain't Got No History",
-            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObWVwdTN1THNvSjViN1pPWmlKeU90cXIyaGh1WWFZTDFheVJPN285X2lSZXYzQkhwMDhraHctWkx2NnhVeFZpc1RFdkFZblFoUFJvalNrR0lIRnQtMkI2TUVfdml0ZGpQVXhTVDJuMmVXYXNTZmlEem9JcFVaNkdjdkV3Y05kZ0pFbUtxMFVKUnhGcmxGX0RFNVVuR2M3UDFoRjNtb1VxTndTR1I5bGhVOGlvVHByeDBkbEFEeDMxS0QxVXc?oc=5",
-            "published": "Thu, 24 Dec 2026 08:23:01 GMT",
-            "text": "How should Chelsea line up against Frank Lampard’s Coventry City? We Ain't Got No History",
-            "language": "en",
-            "sentiment": 0.0
-          },
-          {
-            "source": "Google News RSS",
-            "title": "Coventry vs. Chelsea Predicted Lineups: Pedro, Palmer Back for Post-Xmas Showdown - Sports Illustrated",
-            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWWNVQ3N0WGR2dnBfNlBJbXFGeUYyUTh6dFBjZGEwS2ZJdnM3SzJvVmNHV1VmSjI4WWRPSXZidUZaUHFLbGZaTF9ocWcxUjNfN1VKRGViclJaM1R3NkQyeUZ5bS1MZUNweDVEVTRjV3BxN3Q2MHA5ZFVRQUF4MXNBRWRjeE5sTk02OHgxRUE2Mmw?oc=5",
-            "published": "Sat, 26 Dec 2026 11:00:01 GMT",
-            "text": "Coventry vs. Chelsea Predicted Lineups: Pedro, Palmer Back for Post-Xmas Showdown Sports Illustrated",
+            "text": "Preview: Coventry City vs. Chelsea - prediction, team news, lineups Sports Mole Coventry City vs Chelsea: Premier League preview, team news, stats & head-to-head BBC Coventry vs. Chelsea Predicted Lineups: Pedro, Palmer Back for Post-Xmas Showdown Sports Illustrated How should Chelsea line up against Frank Lampard’s Coventry City? We Ain't Got No History Coventry vs Chelsea Prediction, Betting Tips, Lineups & Odds | 27 Dec 2026 Sportsgambler Coventry City vs Chelsea Premier League: How to watch and live stream for FREE and without cable Goal.com Coventry vs. Chelsea—Preview, Predictions: Hard to Tell if Home Holds an Advantage LiveScore",
             "language": "en",
             "sentiment": 1.0
           },
@@ -3545,51 +3527,6 @@
           },
           {
             "source": "Google News RSS",
-            "title": "Why Levi Colwill Is Suspended For Coventry vs Chelsea As Alonso's Replacements Identified - roundtable.io",
-            "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUlMtOVhoemM5MXJobHYyWFNBbGxYZTdRU1RyVXIwM1lLdjk3THMtS1MtbS0tbVRsMGpmSkxjUDE4V200WkdkcFZvX05ZZnNWMDFnLWhzY084X0F6b3Vmb1hqT1RPaXFnNkZNclllWkdHWDJXQVlYQ0t6WHpKMXAtMlFVRWFtN2laTVZKNmMzUFhWU2xGXzl1dXI1a2xCR1hoM04yV2RCTy0xREtKWkxELUp3VjBQTGktbnZ3THFxdUJxRlpFYVMyYVp4U3pKRHRGMkFBMkNqZ1dLZHdfdWpJeW9qcnQ3UDQ?oc=5",
-            "published": "Thu, 24 Dec 2026 16:32:09 GMT",
-            "text": "Why Levi Colwill Is Suspended For Coventry vs Chelsea As Alonso's Replacements Identified roundtable.io",
-            "language": "en",
-            "sentiment": -1.0
-          },
-          {
-            "source": "Google News RSS",
-            "title": "The seven players set to miss Coventry vs Chelsea as Xabi Alonso hopes for attacking boost - Football London",
-            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTFRCOFpGbTVHYkMzOXVTMXFXSjVNYkhTbkJvLWNPNG9fQjdnQzk0Smk2bHFIdS0xRDBDenNaVXQ2cFV1T2pUdUdTbFV4OW85Wlc2OWJfS1JKalo2OXNyRDdxeGhONDVGLW5GNXIxZllwdnB5UVRiNzYzTE41bGR1UEZXNDVoWjBjM3l4RTJMRW1VZHfSAZgBQVVfeXFMUC1sS3NwVmZON2UxZ2hYdnNiNDlBVEZ5cUNQZ1l4SXFuSUFDa2NPSGlTNW5ua2dzSlk3Qk5ZeXFPWFFENFh4ZTFmWVg0bDBXamJHc3Q0U19DRTNIUlFad0Izcm1xWks1VUc0WHdaM19zUDdkVDdVMVJnajBCZlBqZTd6UkNYUkxnZnBUaDZoMHlYVFdsUW5lQWw?oc=5",
-            "published": "Sat, 26 Dec 2026 06:32:16 GMT",
-            "text": "The seven players set to miss Coventry vs Chelsea as Xabi Alonso hopes for attacking boost Football London",
-            "language": "en",
-            "sentiment": 0.0
-          },
-          {
-            "source": "Google News RSS",
-            "title": "Xabi Alonso confirms double Chelsea injury blow in three-player update ahead of Coventry - Football London",
-            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQXc1VjJJMktlMkVXWnI4aHNjYkRSQ21zRVBkNzdMaFBWcmpMSF9USFlUWjItNUtrYlZjOGd6d3dFeDhfcXV2Ri1OZ1BhMmVzeUJycWQ0b2RRQ2thQXhHMml4Q3lSdzh3cXp6SWpxSHI3RW0yOWJkYldpbTRzMWlqdmtKZTBVeW5BZGtlNm9FTVpTU19FSkHSAZsBQVVfeXFMTTBiQUxzLVd6X21ZXzZweGM4czVuWktUM2UzSXFTSk9RRFcyd3VORkkzekNFa29qcEE1RkpkZkdULVdTaGY2ZmNoVDd6ZDdlOGh1cnJqeWlpdEdVM2puMzR0QWJ2aVp6allwZndXbk1wcW1VZnpnbzdDNVpJYy1iaGZqZjNBSmRudWpWU2lUbDVoXzZGVTJqNlRoV2c?oc=5",
-            "published": "Wed, 23 Dec 2026 16:55:11 GMT",
-            "text": "Xabi Alonso confirms double Chelsea injury blow in three-player update ahead of Coventry Football London",
-            "language": "en",
-            "sentiment": -1.0
-          },
-          {
-            "source": "Google News RSS",
-            "title": "Every word Xabi Alonso said on Cole Palmer robbery, Frank Lampard, Chelsea injuries and Estevao - Football London",
-            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcEoxTWRkUklFeEd4bEpEU0xEMkw0cFRuUFl0Y29DdGtCQkpUSGhmNFZCZzRhSngxbl9RMi10UEdkemdmVlNKYUs2WHZhbDdoTUJ2RW84T2pmaUxQSHFNb1ZLbjl5bUJBU3c4VFBTdnE4c0NkeHlJVHFYaUlKeVYteGNNV0pVa1E?oc=5",
-            "published": "Wed, 23 Dec 2026 14:23:54 GMT",
-            "text": "Every word Xabi Alonso said on Cole Palmer robbery, Frank Lampard, Chelsea injuries and Estevao Football London",
-            "language": "en",
-            "sentiment": 0.0
-          },
-          {
-            "source": "Google News RSS",
-            "title": "Coventry vs Chelsea Prediction, Betting Tips, Lineups & Odds | 27 Dec 2026 - Sportsgambler",
-            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX2ZjT09oU205RHNFWThiSFIwLXY5aHRtalAtZHJnZHJVTWNHRmgzY2psNGhBdjhCQXBRY1BrT2pmR1otZzAzQUQ1dGUwaEU0ZkhNbnMyZU5UQzhiWFhIUmZFY0p2aWVpcVVYS0NIOEdOa1hJX2F6T1NmUmk0STAtenl6MUdPVjg2LWtURlFDRDlKdDlFZzdVTFdBMzJqU0JLTjdQekZZWE94X1E?oc=5",
-            "published": "Sat, 26 Dec 2026 20:35:51 GMT",
-            "text": "Coventry vs Chelsea Prediction, Betting Tips, Lineups & Odds | 27 Dec 2026 Sportsgambler",
-            "language": "en",
-            "sentiment": 0.0
-          },
-          {
-            "source": "Google News RSS",
             "title": "Coventry City FC vs Chelsea | December 27, 2026 | EPL Matchup - theScore",
             "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4weDFjMGRqeHFpUzlRNU10MDNyQWZRNm04NUFYT2MtbHBueTRwZHBQRk5WUW0xb0tQSmpSVThleUJHSjRTNTlSakhJQTV0UElEdWZN?oc=5",
             "published": "Sat, 26 Dec 2026 14:17:36 GMT",
@@ -3617,12 +3554,111 @@
           },
           {
             "source": "Google News RSS",
-            "title": "Predicted Chelsea Line-Up vs Coventry: Estevao Dropped, Lacroix & Joao Pedro Back In Starting XI Amid Suspension Blow - roundtable.io",
-            "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxObVJIMWthdWYzWlhQcmZrcE8zcGJJUlVaY1gzUkhmWDdSeThkdWFscElhRkg5d3U2TVR4TDhGRUlqbkdpSkN1ZkkyOHlrTE10VTlVcTJIZkhnTVlsa3J4ZG1vanM2NjRSQjRhNGE3X0NoTGFpUlRucmsyd1dVTGQwSDFrZVQ2SDlIOU9mMmFFVkVybXk1N01Wd0ZjZFhCdkpDbzYwcHU5LTk4Nk8xWnd5QkJxbzE2RjBkVDQyb0ItUVV0WnJNakFaMWZGWFRqQV9kdXZCTUl3aWpPN0txTC0xZTZ1QXc3c1hoZml5a09RZ3Y5N0l3dG5KZWQzOUJKVDVGMHN5SDNaS1hRLTZCLW0w?oc=5",
-            "published": "Thu, 24 Dec 2026 10:53:04 GMT",
-            "text": "Predicted Chelsea Line-Up vs Coventry: Estevao Dropped, Lacroix & Joao Pedro Back In Starting XI Amid Suspension Blow roundtable.io",
+            "title": "Thomas Frank confirmed as Crystal Palace manager after Pierre Sage’s sacking - PressReader",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE80RjVZYTJPUDB4MkpIOUxKSEtGWjduMzZ1RzNqUFBwODRUbzJUcnFHVlhnTXY3NVVhRzA2Z0l4UE4yMHp2WGNVb1NOcGZpakFYYTJZSE5YVFdwZUduY0Q4SkltUlVDOWtuckdacnRkYV9vSU5TeVBKaGJyemxHZw?oc=5",
+            "published": "Tue, 17 Nov 2026 08:00:00 GMT",
+            "text": "Thomas Frank confirmed as Crystal Palace manager after Pierre Sage’s sacking PressReader",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Mykhailo Mudryk to Coventry City gets approval as Chelsea star urged to pick Frank Lampard - Coventry Telegraph",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeHVndUN3UDlkRU4xSUNSUGtQNFkxTUo5b05ha3g1NVNmajZXR2I5SkN1enp2RWJpYTA1MGpvMmNkanZzUVRBV19xbENxSEpTZHBodGNHSDBvOHVjb1EwdV82S01yQ0I4U1BtcExRUkxIODFiZk5GOXNoaDgxNWJqNDZycDFVVm5oMFoxQ19saWYtUV9vVW9Dem1PM2NSMGRuY05sSkI0T1ZUemVfOFJj0gG0AUFVX3lxTE80RTNNbHladER4eXE1ck1tZDhTSUwzQnVPVVlhdmVmTkkzdmhydG1keFZxQXByNnpJbjBvRzR0eFdjNGg0U3Jha012amhSTnZfM0s4ZmI3V3FQdmxINlFwaURCcHFtcUZUNDVDWDktVHZqLVhCNGQ2Vk5tVU9USWVZc2gtdUdSa3E0RGFxVEhsaWxnNU5nWDJzTEtaWlAyRlVIMlV0cFhUeW9UZFNKVmpEM0ZnZw?oc=5",
+            "published": "Fri, 21 Aug 2026 07:00:00 GMT",
+            "text": "Mykhailo Mudryk to Coventry City gets approval as Chelsea star urged to pick Frank Lampard Coventry Telegraph",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "‘Chelsea is my home’: Kerr backflip confirmed six months after shock exit - Nine.com.au",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON01UNUtBZFZzNXJKbEd3eXhBSWtXTUE0UEs0bEljcWFRMHBaVk9GTGw0RmptMUMyTm5XVF95Zmpwa3ZpOE5MNnJ6cXNISlF2WmxYUElLczZzZVlHdUVzYWViSVloTG9oM1lvRzc2OFVVanMxTnZiYk5RTGx6dWd6NmthVUc0TFlZV3JfU2hialV3QlhwdG5MU25NSHI3enZqUkdyUjRVNWdFWWJIMG9IbXFR?oc=5",
+            "published": "Tue, 22 Dec 2026 19:51:38 GMT",
+            "text": "‘Chelsea is my home’: Kerr backflip confirmed six months after shock exit Nine.com.au",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Frank Lampard upset John Terry with Man City transfer before really rubbing it in - The Mirror",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbWp5ZDhYTTJHTEo5RUxTUzRiZTczU1diN3dFLTA5S3g5UVBCNTJqUXlDSGJROVJnQ2VGclBTVWpfU0Q0dzhFUGR4R1YxTFk3V2c4WXFLR3h5Yks4LVBndFZvczNGYTA1ZG9neUlGTU5LUU1KYVZ0bjExTG1Sb2lsNUpnRU9nQmF0TGNYeHJ5a3A4NXfSAZgBQVVfeXFMTjJsQzdYWVBLREtWU0U3MmZWaEZGeTBUNGlLUGRINHFCNW1wTFd0b2pPNVFIMnRjQ1lXUzVlVVBCV2tLdWV6YkhpWmkzX2VhbGpTMUF4bFU4WDJkTHU4RS02NnVveXdRSmQ5MHZMNXM2OWoxNkhlS1NtdExUYjJ0LTM4MDZIUExxQkRSNUl0Z0pFaUNxSjdYT08?oc=5",
+            "published": "Sat, 05 Sep 2026 07:00:00 GMT",
+            "text": "Frank Lampard upset John Terry with Man City transfer before really rubbing it in The Mirror",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Coventry City keen on Mykhailo Mudryk loan move from Chelsea - Coventry Telegraph",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaFI3RHlnV0Y4S3g4cW1wUkFkNkZKWkJsZ2FQbGdFekJWZk0wLXl6S190akpGN3RwUnBNZjhnQlk2SlY0cXVsVWZZY3ItWklrLVYyUTJjblpBOWVpSmd0M1E1VEVmOUF4TDcyZTUyRjdlSDVDc0FfYlEya01pMVRvd1hqcUc?oc=5",
+            "published": "Wed, 12 Aug 2026 07:00:00 GMT",
+            "text": "Coventry City keen on Mykhailo Mudryk loan move from Chelsea Coventry Telegraph",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Five Chelsea players Frank Lampard could sign this summer with Coventry set for promotion - The Mirror",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY3dtUFE2NUZMZURTMjc3UGYxN1dlUjV0TVlVT2FpMHBvclBGUERIRE1yWEZYVDBvMnpITEIzX25BUTE4TDlBVWU5SFBOMWdWUGtlbl9EYVdBa05OZDhJRkx1cVNSVlN0QVZSZ2ZiRnRDNjRLLVdHbC12alRtb1U2ZWtBak9JajUzMTBkS0stTkpXZU9RUDhpUtIBngFBVV95cUxNSU1IRWhOWkZOLUdRSVcxczdKWTFWQ1pxT056Skc0U21nNEZVU3kyRElDVnpzaXZaOE1FenYzZDR5LS1WYy1aLVY3SjFNZzdSRHdxQTd1UDNvd3Qwd0RUNlh3ZTFDMkQ3UWhBdmdvSFhlR1dHeDBCejI3a3RWVWRMZjFQbjVpenJFcnhPT2tfVGEwQkFNdkc1ck14TVl5dw?oc=5",
+            "published": "Sun, 29 Mar 2026 07:00:00 GMT",
+            "text": "Five Chelsea players Frank Lampard could sign this summer with Coventry set for promotion The Mirror",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Own goal howler caps Man City, Chelsea chaos as Liverpool falter - Nine.com.au",
+            "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZlZJdkJrZ0JmdTRyWUdvNkF5T1ZHanpWMEhPckhHODJOZ3FhZHVQNXBOMkxwQnl0TkNiMy1LSHh6M2hNaGVZNGxLMHBvNnIyVEU0RFlnSkN4LW02SkJQUldqV2trQ3hxNGF3YlpsYVl6bDAxZmExUjRBT0k0aTJTNTJRZHFwX0JkTUdnaWZiWFZiVjFjRXg0d2tvUFJYRWVhVXJDVlBsSGlfR0tPQU85TlgyLVFLYnBybzJqUUl2aGc4VngyWDd3OWVQN05KYXhyZzZyc0s4MThOQQ?oc=5",
+            "published": "Sat, 12 Dec 2026 08:00:00 GMT",
+            "text": "Own goal howler caps Man City, Chelsea chaos as Liverpool falter Nine.com.au",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Mason Mount to Coventry City 'doable' as Frank Lampard backed to secure Chelsea reunion - Coventry Telegraph",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSkhMd0M5Z094ZlI5Q2lBcW8wM2tBdFJwY01Wd0RJbVlWUFh2M0lfd1pKMXl0ZExoVXhOeHh6X21OZ1RzTVpXMXIzWXgtZ1JyUFBJYjhUWUluLWpfTmlNVHRYYWFSVmtQQVk1aUNuZjJSNHJnTlRKQzBpcXdURnFLZlpmNFRRb3JWNlNwQ21EeFk1Tkp2Wk11MWw5RWRua2NUMGJlQ0RvV3JKQdIBrwFBVV95cUxQeDhESi1NdGo1Qk1OOE9wOTdQbnJmelRqWngzNS1acEowQ21zLWEtdWhVSVhmTlowTzc5WDhUb1BKekdQOVFYaDk0QUVXVVYtZGc2Q3RrWDAzYTVqa2VIQS1HbTFydzZ5b2hGaHVfOVZ4Z3I5UE5MekNuc2NGTFNtWHRoWlRMLVIxNkhWaTdLSWdJNVIxUFlEeVdUbXRoendOckx5MlVxNXBmNkgwQndR?oc=5",
+            "published": "Fri, 31 Jul 2026 07:00:00 GMT",
+            "text": "Mason Mount to Coventry City 'doable' as Frank Lampard backed to secure Chelsea reunion Coventry Telegraph",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Coventry vs. Chelsea Predicted Lineups: Pedro, Palmer Back for Post-Xmas Showdown - Sports Illustrated",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWWNVQ3N0WGR2dnBfNlBJbXFGeUYyUTh6dFBjZGEwS2ZJdnM3SzJvVmNHV1VmSjI4WWRPSXZidUZaUHFLbGZaTF9ocWcxUjNfN1VKRGViclJaM1R3NkQyeUZ5bS1MZUNweDVEVTRjV3BxN3Q2MHA5ZFVRQUF4MXNBRWRjeE5sTk02OHgxRUE2Mmw?oc=5",
+            "published": "Sat, 26 Dec 2026 11:00:01 GMT",
+            "text": "Coventry vs. Chelsea Predicted Lineups: Pedro, Palmer Back for Post-Xmas Showdown Sports Illustrated",
             "language": "en",
             "sentiment": 1.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Coventry vs Chelsea Prediction, Betting Tips, Lineups & Odds | 27 Dec 2026 - Sportsgambler",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX2ZjT09oU205RHNFWThiSFIwLXY5aHRtalAtZHJnZHJVTWNHRmgzY2psNGhBdjhCQXBRY1BrT2pmR1otZzAzQUQ1dGUwaEU0ZkhNbnMyZU5UQzhiWFhIUmZFY0p2aWVpcVVYS0NIOEdOa1hJX2F6T1NmUmk0STAtenl6MUdPVjg2LWtURlFDRDlKdDlFZzdVTFdBMzJqU0JLTjdQekZZWE94X1E?oc=5",
+            "published": "Sun, 27 Dec 2026 02:37:12 GMT",
+            "text": "Coventry vs Chelsea Prediction, Betting Tips, Lineups & Odds | 27 Dec 2026 Sportsgambler",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "How should Chelsea line up against Frank Lampard’s Coventry City? - We Ain't Got No History",
+            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObWVwdTN1THNvSjViN1pPWmlKeU90cXIyaGh1WWFZTDFheVJPN285X2lSZXYzQkhwMDhraHctWkx2NnhVeFZpc1RFdkFZblFoUFJvalNrR0lIRnQtMkI2TUVfdml0ZGpQVXhTVDJuMmVXYXNTZmlEem9JcFVaNkdjdkV3Y05kZ0pFbUtxMFVKUnhGcmxGX0RFNVVuR2M3UDFoRjNtb1VxTndTR1I5bGhVOGlvVHByeDBkbEFEeDMxS0QxVXc?oc=5",
+            "published": "Sat, 26 Dec 2026 06:07:00 GMT",
+            "text": "How should Chelsea line up against Frank Lampard’s Coventry City? We Ain't Got No History",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Coventry vs. Chelsea—Preview, Predictions: Hard to Tell if Home Holds an Advantage - LiveScore",
+            "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZTBzdVRJZ0E3TnlUdEhxYjk4S2phTG45bWN5bjFqYVpDcDluLTI0ckFQeTlYc3dPUkdJYjFzay1NT0h0S0hVd0hwRTF3UDhxNFItTFNYRk5rVXNIVlIxTXl4OUQxcGM3VzA2MUJCbnFCekxFQ2tPeWZlZUVtaWU4ZnJ6T3VHZlhaeXF3dnRVZFBWcmMxRlVrUVhSbzJpVk12dXdoeTl4VVM4RFBRZ0F5UEJILXVfczBBSmpkVDRxLVNGQXI3T1ZHTG1LVjdoNFZEVDBjcE53RQ?oc=5",
+            "published": "Sun, 27 Dec 2026 03:00:00 GMT",
+            "text": "Coventry vs. Chelsea—Preview, Predictions: Hard to Tell if Home Holds an Advantage LiveScore",
+            "language": "en",
+            "sentiment": 0.0
           },
           {
             "source": "Google News RSS",
@@ -3630,15 +3666,6 @@
             "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeGRzVVYxYVhCVDg2ajhtMmJZVTdGSHU4T2tpaFhKVkNCek8tVzlEeHdyb3ZrLWMzZlpmX2Nwckt1d00xbW9oZ2xhX29CeDVPM2lrbGpYUGFMM3lNTWtFcmpoYUh4MVJpNW85OEdpVmF6OWFPeGtURGJzRFhObzV3RWNIZ2ZScUJfeHZ5LXdMN29UUQ?oc=5",
             "published": "Fri, 25 Dec 2026 13:00:00 GMT",
             "text": "PREVIEW | Coventry City vs Chelsea: team news, lineups, predictions (Premier League 27/12) Yahoo Sports",
-            "language": "en",
-            "sentiment": 0.0
-          },
-          {
-            "source": "Google News RSS",
-            "title": "Premier League Quick Preview: Coventry City Vs Chelsea - Gambling.com",
-            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSnl5UVI0RjVOMGtoUVVGRTNsUXRtUjNHT0FEOGhLQ1V5YTFCQnBIMDBaNXFhbF9OakJMUUFlV1dYaHltaGFKTHpZV0NNOGFjWW13VER2MDFEbFZEN1Z3M01EVnpKekY0TjhIZmp5cjBDRXJPTlhhdVF1RWJQcFNiZHl1MWNUUG0x?oc=5",
-            "published": "Wed, 23 Dec 2026 08:27:57 GMT",
-            "text": "Premier League Quick Preview: Coventry City Vs Chelsea Gambling.com",
             "language": "en",
             "sentiment": 0.0
           },
@@ -3653,10 +3680,19 @@
           },
           {
             "source": "Google News RSS",
-            "title": "Coventry City vs Chelsea predictions for Sunday (2pm KO): Chelsea To Edge A High-Scoring Coventry Clash - Squawka",
-            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUkpRLVVxc2g3d3p1d2RsdEdtTHAyS0RDQ3NsTGxZekJUbFdSS1Q5S3Q0TmMwdlhDbVBLYThFdzAtakFLdU1oY1UyQUZmbVl0azAyeEJGMW9kVE1PcEZWSkpIZ3g0bUZBOE9lU0xxSFg0QVpOd1RaSXg3T2tkSERWblNXeXVnbE1NN1oyTDIxZjZOcGNSRWc?oc=5",
-            "published": "Fri, 25 Dec 2026 14:03:51 GMT",
-            "text": "Coventry City vs Chelsea predictions for Sunday (2pm KO): Chelsea To Edge A High-Scoring Coventry Clash Squawka",
+            "title": "Coventry City vs Chelsea predictions today (2pm KO): Chelsea To Edge A High-Scoring Coventry Clash - Squawka",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaTg2VGtJYTEtZE1BVFRmdENkOUpfMW10U2xneFQ4TERTQl9LcjNpaVAtY1o5VFpIVmRiUTNQSUVYWHBmQ2tKd0VYMlBzdE9FTlV1OGl0ZFFkT0R4eG1uazNPQnVERGlXemhVeUcxc3FCa0QyS0RncVN0UUdHcWoxVHAwUW5nQkE5VmZ0cmNCRi1FNjdX?oc=5",
+            "published": "Sun, 27 Dec 2026 02:26:28 GMT",
+            "text": "Coventry City vs Chelsea predictions today (2pm KO): Chelsea To Edge A High-Scoring Coventry Clash Squawka",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Premier League Quick Preview: Coventry City Vs Chelsea - Gambling.com",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSnl5UVI0RjVOMGtoUVVGRTNsUXRtUjNHT0FEOGhLQ1V5YTFCQnBIMDBaNXFhbF9OakJMUUFlV1dYaHltaGFKTHpZV0NNOGFjWW13VER2MDFEbFZEN1Z3M01EVnpKekY0TjhIZmp5cjBDRXJPTlhhdVF1RWJQcFNiZHl1MWNUUG0x?oc=5",
+            "published": "Wed, 23 Dec 2026 08:27:57 GMT",
+            "text": "Premier League Quick Preview: Coventry City Vs Chelsea Gambling.com",
             "language": "en",
             "sentiment": 0.0
           },
@@ -3700,8 +3736,17 @@
             "source": "Google News RSS",
             "title": "Chelsea XI vs Coventry: Predicted lineup and confirmed team news - London Evening Standard",
             "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVmlEdUJrT1hCQW5rdGNIaERBNlI5VXVCX3Y0T3B2V0w3QmlhZzdqQXk4ZW1oLTB2MXVzTi16SXhnQjEzMW5vNDlIQ0x2ZHBMWjJxeVZQMEd1cTg5TUdHSjJCdHphSU8zZjlHc3Vvd3RoWUlSVWxmT3BqaDRJS24xNmx2a0RNMEVWOVZxRWNJMkJCckV0UGxhNHRKODhidkVBODFqYm1BTm9xWlQ2RUh5VzRDX0hSVV8xUTM2RWVabFNWNktsclE4WURUejZqZE9UOEZ6cE1kNjNjdXBTRmRYRlNUdklwcWc?oc=5",
-            "published": "Sat, 26 Dec 2026 21:02:03 GMT",
+            "published": "Sat, 26 Dec 2026 10:18:27 GMT",
             "text": "Chelsea XI vs Coventry: Predicted lineup and confirmed team news London Evening Standard",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "The seven players set to miss Coventry vs Chelsea as Xabi Alonso hopes for attacking boost - Football London",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTFRCOFpGbTVHYkMzOXVTMXFXSjVNYkhTbkJvLWNPNG9fQjdnQzk0Smk2bHFIdS0xRDBDenNaVXQ2cFV1T2pUdUdTbFV4OW85Wlc2OWJfS1JKalo2OXNyRDdxeGhONDVGLW5GNXIxZllwdnB5UVRiNzYzTE41bGR1UEZXNDVoWjBjM3l4RTJMRW1VZHfSAZgBQVVfeXFMUC1sS3NwVmZON2UxZ2hYdnNiNDlBVEZ5cUNQZ1l4SXFuSUFDa2NPSGlTNW5ua2dzSlk3Qk5ZeXFPWFFENFh4ZTFmWVg0bDBXamJHc3Q0U19DRTNIUlFad0Izcm1xWks1VUc0WHdaM19zUDdkVDdVMVJnajBCZlBqZTd6UkNYUkxnZnBUaDZoMHlYVFdsUW5lQWw?oc=5",
+            "published": "Sat, 26 Dec 2026 06:32:16 GMT",
+            "text": "The seven players set to miss Coventry vs Chelsea as Xabi Alonso hopes for attacking boost Football London",
             "language": "en",
             "sentiment": 0.0
           },
@@ -3716,10 +3761,10 @@
           },
           {
             "source": "Google News RSS",
-            "title": "Chelsea XI vs Coventry: Confirmed team news and predicted lineup - London Evening Standard",
-            "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUVpEcUpIRTJtdWkxODhKVlc2bzI3S0xSLWxZQWpDSno5ZVgzQnFFVTRzMVZYc1NicGRzdDdPaDEyRW1KNHVrRVVLQmhiNUtLM3NER1BZSWhWWHJxS1kzdXFFYlJReGVia2RGaVNHRDQtZE9yNGxyaFRjY3drWDlQNTlJdk1RNTdpQ1E5eW92a25ZaFpQMVVscVU2MDQzSFoySndzWnpxTkw3anhjT0l3Q2hwcWxFX3pWQTV2cjlnY0hJR1M5MnpzYzZESjFjWDJjZk56SjZnWXp4WmRyV3VPQnMxOHd0SkE?oc=5",
-            "published": "Wed, 23 Dec 2026 15:19:39 GMT",
-            "text": "Chelsea XI vs Coventry: Confirmed team news and predicted lineup London Evening Standard",
+            "title": "Chelsea predicted lineup vs. Coventry City: Joao Pedro and Maxence Lacroix calls - Sports Mole",
+            "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeVFTc3lSR0FRcEhYQU1VNTV0dnZXbDFXcGlZdEZtMmU5bHZxa2lvSUpzSFM3cU1VZzNzOGpjSU9FRGN0OVlwUV9wUEhIMTg4Z2xNRk40VUliN3RqMWhGLU5weEdqN2N4bVgzR2NERHR1MXBLTzI2aDdieFVYYm5lam93dDQxa19tUGwwN2JnZjFMZm5uV1lRcHpXQ0hMSWMtdzItVGZsc0EzLTJnd1dFNG9UWmtBdEEwdmJ2LUEzOHYyYW1jSENVVFlSbUpuME9KS0E?oc=5",
+            "published": "Fri, 25 Dec 2026 23:32:02 GMT",
+            "text": "Chelsea predicted lineup vs. Coventry City: Joao Pedro and Maxence Lacroix calls Sports Mole",
             "language": "en",
             "sentiment": 0.0
           },
@@ -3731,15 +3776,6 @@
             "text": "Chelsea injury, suspension list and return dates vs. Coventry City: Reece James chances, Levi Colwill latest Sports Mole",
             "language": "en",
             "sentiment": -1.0
-          },
-          {
-            "source": "Google News RSS",
-            "title": "Chelsea predicted lineup vs. Coventry City: Joao Pedro and Maxence Lacroix calls - Sports Mole",
-            "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeVFTc3lSR0FRcEhYQU1VNTV0dnZXbDFXcGlZdEZtMmU5bHZxa2lvSUpzSFM3cU1VZzNzOGpjSU9FRGN0OVlwUV9wUEhIMTg4Z2xNRk40VUliN3RqMWhGLU5weEdqN2N4bVgzR2NERHR1MXBLTzI2aDdieFVYYm5lam93dDQxa19tUGwwN2JnZjFMZm5uV1lRcHpXQ0hMSWMtdzItVGZsc0EzLTJnd1dFNG9UWmtBdEEwdmJ2LUEzOHYyYW1jSENVVFlSbUpuME9KS0E?oc=5",
-            "published": "Fri, 25 Dec 2026 23:32:02 GMT",
-            "text": "Chelsea predicted lineup vs. Coventry City: Joao Pedro and Maxence Lacroix calls Sports Mole",
-            "language": "en",
-            "sentiment": 0.0
           },
           {
             "source": "Google News RSS",
@@ -3779,12 +3815,21 @@
           },
           {
             "source": "Google News RSS",
-            "title": "“I think it will be difficult”: Andoni Iraola shares worrying Liverpool injury update ahead of busy January schedule - CaughtOffside",
-            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdk5yMEFMdFpLZ0ZualVyREItY1FpT1I2eGdiMXpWZkVscEIzXzhwTi01LTdKZ0l2cXFvVkQ0SWJyRldrak5iYWk3T1dRTGZ2OGlwci11Sl9sUjFDYnJFeS1GS0F5dDNpRGZBOGZMWl9DODdRVG1KUGJwQ0x5akVlOVdkNEZkZDNveUhaVlZPOHkwS3VNczQ1WXZybnRwbnFoS0hRVlBoTdIBrAFBVV95cUxOSWVxa3NtNUdJekhoSTJsUlhYOGRPSUs3R09PWS04d29tbERxZFl5bVRiNEs0Y0s1ZEJaOEh2UTJxamV6WV92NUxtV20tV01iN0pidUE3QXRUbHRJN1RjUTJVSGlUbi1BNURaN2JOT1psWDlJMVR0Z3RKaWpmMThoWlp3UVBkUXhRRjMzN0RrbXUxcXVjaEJidE5xNVBaYTNia0ZEMnFjQlJYNllC?oc=5",
-            "published": "Wed, 23 Dec 2026 16:38:34 GMT",
-            "text": "“I think it will be difficult”: Andoni Iraola shares worrying Liverpool injury update ahead of busy January schedule CaughtOffside",
+            "title": "Predicted Chelsea Lineup v Atletico Madrid: John Terry Set To Feature After Injury - CaughtOffside",
+            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNenpTajByZlhkX1hrSkRhWXZ4ZS1PTlc5eXI5RUlISDVBcnB0Q0lBSmttRjB4NjZ2dWo1S2FzRTJmQzJIcTdkNVJ5S2UtSXYyOS1LWHVocktjb01yeUVicS1KNWlaWnZfUUJ5T3VVdWJKMFhQNFF2VVpSRl9WX2xIelg1NkRFNFFDei1fb3h6UzQ1RnNaY011TlVINnlHdEcza0NWSmQxN1R4cy1MbktfRmpXWEE1bTlXMWVwVE81Nkl5U3fSAcYBQVVfeXFMUGx1NGFyS2pXZWo2Z0Fvb3pOamhLWllzTXZOUXdhWk13UEt6djI4Qzd6LWNGc2RuSnRxQ2pYT2xKdl9PdWs2cHVzR21ESFh3eW9mckRzTW5CWEl0aWF2S0tQWmpHY1NIQU1EaFNyeDgxUjFPZjRlMHFMVnZnckRlLW9sUE9xTVVRVGgwY3BGZ25NZ3ZKT1puanRmeVhtUEpqdktqV3NoUDRCOFR5LTBYNXpGeVg2NkNja09CN2YySkI5YlVyOGFR?oc=5",
+            "published": "Tue, 29 Apr 2014 07:00:00 GMT",
+            "text": "Predicted Chelsea Lineup v Atletico Madrid: John Terry Set To Feature After Injury CaughtOffside",
             "language": "en",
             "sentiment": -1.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "This week in CCFC history: A Sky Blues legend is born - Coventry Telegraph",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNT2ZweFoydXl3d01HN3BzWmVOak02SWlwQkNibWJIQ0hGUTBhM3FFQlZnMmlnX2xHbVBORHZrcHA0NnVwbExTVERTYlVLQzJZV3lTYkdNV2hncGF3cTg1Ymd4ZWp0TlVxZGxEVmlqTjVVWERFWVFqUW0zTXk3X1hXQTBDZDNCRVlKRktOaS1xVkVlbUlzemppYmdaYXBhd3VBUkNBVtIBqgFBVV95cUxQT181N3RrT1NPR3RhZ3V6TUk3VlRKQjRQSTY1d3Frcm1wdWtTZTB3dW45VTJoc0dFV2NJX2pTaXVUenpJR1RTZ3lac2FQVzhRWV9oNm5uUFE3ZHNjOElka2tzR3pmd0x0RWRfcG9zQWU4ZWN3c3hiVEotSzZjLUVZMWZzdER4b2NpTFdyR0hiX1ZzV0taZlFpNzRIbUpRY1VsamxjZ1BvZlVaQQ?oc=5",
+            "published": "Tue, 13 Sep 2016 07:00:00 GMT",
+            "text": "This week in CCFC history: A Sky Blues legend is born Coventry Telegraph",
+            "language": "en",
+            "sentiment": 0.0
           },
           {
             "source": "Google News RSS",
@@ -4415,13 +4460,31 @@
       },
       "intelligence": {
         "mentions": 34,
-        "web_score": 0.1176,
+        "web_score": 0.0882,
         "confidence": 1.0,
         "sources": [
           "Google News RSS"
         ],
         "risk_flags": [],
         "items": [
+          {
+            "source": "Google News RSS",
+            "title": "December 29, 2026: Casa Pia AC vs FC Famalicao Soccer Prediction Market - Robinhood",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQnA5aGRCTVVjY1dJQlFuRmpUS0tBUThDbjVvcmxXVlpXandLNWNPWlpLVHk1bDBGc2VneVIxdkRncWZwQkpFN2VVYnBTNDItV3U2ZVpNX0U4V0lrUHpBVVlnNkdZQ202cV94U2N6SmtWWVA4Vkd5QXRzNUpRUVRkd01VMUJ6dHJSaXVHZUk1RXMzMHhub1ZoY3B4dGRCREU?oc=5",
+            "published": "Tue, 22 Dec 2026 05:39:11 GMT",
+            "text": "December 29, 2026: Casa Pia AC vs FC Famalicao Soccer Prediction Market Robinhood",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Casa Pia have seven home games without a win this season, face Famalicão next - 懂球帝",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAwbmZxV3lmdVh4aFA0X1pOTUsxX1hULTdRVHQtYVkxRjdXWmVfZC1Nb2ZzR1Y5aVF6RzdyYUwxNUxGSEhNWkw1azJwRk93UGs?oc=5",
+            "published": "Sat, 26 Dec 2026 23:02:00 GMT",
+            "text": "Casa Pia have seven home games without a win this season, face Famalicão next 懂球帝",
+            "language": "en",
+            "sentiment": 1.0
+          },
           {
             "source": "Google News RSS",
             "title": "Casa Pia AC - FC Famalicão prediction & tips 29.12.2026 - Transfermarkt",
@@ -4451,10 +4514,10 @@
           },
           {
             "source": "Google News RSS",
-            "title": "Casa Pia AC vs Nacional da Madeira goals prediction: about 2.6 goals expected - 懂球帝",
-            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE51V3VxdldDTWVjQmdDTFFvLTIwN2dYci1TMW9wMnJzbW5NUEF6NDZQeFFjN015bmNVdjFuVXhnUUNVYnJ3OE9nUmEydEdkRkE?oc=5",
-            "published": "Fri, 11 Dec 2026 04:02:00 GMT",
-            "text": "Casa Pia AC vs Nacional da Madeira goals prediction: about 2.6 goals expected 懂球帝",
+            "title": "Casa Pia AC - Liga Portugal",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ZTE1SZVhHNWtNbWFleUhhVkhMRE9XNk9SMXc4WC1ZTG12RXkzdzE2cWxnenhnbUdHdU16S3NXcmhVenFnbnBVQ3d1VGVSaEdWYl85MTQ3UE5Bem55dHc?oc=5",
+            "published": "Mon, 23 Nov 2026 09:40:48 GMT",
+            "text": "Casa Pia AC Liga Portugal",
             "language": "en",
             "sentiment": 0.0
           },
@@ -4478,19 +4541,19 @@
           },
           {
             "source": "Google News RSS",
-            "title": "Rochinha: transfer news, market value (ETV) and stats - footballtransfers.com",
-            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5VNlZMOU1tYzFQRGNaN1BxRjQyLTV5SFIzdXo5Uk5SVkJNdzRuZm82UkRCWFFUenpFc1dqMlBpNFdndW1mbXJDb3M1aE00RkR6X01WVHFVLWZYdHRQRGRtYi0zTQ?oc=5",
-            "published": "Tue, 01 Dec 2026 08:00:00 GMT",
-            "text": "Rochinha: transfer news, market value (ETV) and stats footballtransfers.com",
+            "title": "Casa Pia AC vs Nacional da Madeira goals prediction: about 2.6 goals expected - 懂球帝",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE51V3VxdldDTWVjQmdDTFFvLTIwN2dYci1TMW9wMnJzbW5NUEF6NDZQeFFjN015bmNVdjFuVXhnUUNVYnJ3OE9nUmEydEdkRkE?oc=5",
+            "published": "Fri, 11 Dec 2026 04:02:00 GMT",
+            "text": "Casa Pia AC vs Nacional da Madeira goals prediction: about 2.6 goals expected 懂球帝",
             "language": "en",
             "sentiment": 0.0
           },
           {
             "source": "Google News RSS",
-            "title": "Primeira Liga 2026-27 Title Odds & Relegation Probabilities | All Football - 懂球帝",
-            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLVnZRb3BfaGFVR1FhRXhmb3lwbmpfZTFKX0xwUGdQVXJRR0ZGVG1xbFpEa0JaY0JwWWNSN2c1RTFTdU12aXJISVZQYU9hei01TWc?oc=5",
-            "published": "Sun, 13 Dec 2026 18:28:00 GMT",
-            "text": "Primeira Liga 2026-27 Title Odds & Relegation Probabilities | All Football 懂球帝",
+            "title": "Rochinha: transfer news, market value (ETV) and stats - footballtransfers.com",
+            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5VNlZMOU1tYzFQRGNaN1BxRjQyLTV5SFIzdXo5Uk5SVkJNdzRuZm82UkRCWFFUenpFc1dqMlBpNFdndW1mbXJDb3M1aE00RkR6X01WVHFVLWZYdHRQRGRtYi0zTQ?oc=5",
+            "published": "Tue, 01 Dec 2026 08:00:00 GMT",
+            "text": "Rochinha: transfer news, market value (ETV) and stats footballtransfers.com",
             "language": "en",
             "sentiment": 0.0
           },
@@ -4523,6 +4586,15 @@
           },
           {
             "source": "Google News RSS",
+            "title": "Primeira Liga 2026-27 Title Odds & Relegation Probabilities | All Football - 懂球帝",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLVnZRb3BfaGFVR1FhRXhmb3lwbmpfZTFKX0xwUGdQVXJRR0ZGVG1xbFpEa0JaY0JwWWNSN2c1RTFTdU12aXJISVZQYU9hei01TWc?oc=5",
+            "published": "Sun, 13 Dec 2026 18:28:00 GMT",
+            "text": "Primeira Liga 2026-27 Title Odds & Relegation Probabilities | All Football 懂球帝",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
             "title": "Casa Pia AC - CD Nacional betting tip & best odds | 13.12.2026 - Futbol24",
             "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaFZxR2xDMm1FRGdMek1MUktxOEttSzFET1cwU2FUSjJhT01Heno3RnBwOHZmZUVnaE9HZFBGMGxkTEdMNi1Tei12UC0zRF8yYUJQZlB3S0F4QUUyUy1uZW1NdFgyMnRfODJ0akNiYVEwV2dMUzNVOFpIcHhyVFNIaE9BODIxRDFqc2dlYmtFN2ZvZE43Q0tOSw?oc=5",
             "published": "Thu, 10 Dec 2026 12:54:01 GMT",
@@ -4536,33 +4608,6 @@
             "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJSmtqX0FhZ1JkOWtlVXNDNEhYbFlmQVF0dmR4a1Y3VXZjaUlGc1lxN05FeWFfdnlseHFlZjNfeFNSN3pRWm50N3hlUVI2ZXg3VXNTUWlsSHRlQQ?oc=5",
             "published": "Thu, 19 Nov 2026 05:32:54 GMT",
             "text": "Football fixtures and results: Monday 30 November 2026 懂球帝",
-            "language": "en",
-            "sentiment": 0.0
-          },
-          {
-            "source": "Google News RSS",
-            "title": "Team comparison Sporting CP vs Maritimo: which team is stronger? Trophies, squad value and form | All Football - 懂球帝",
-            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZM1l2Skt0NmxtU3JRNGxTSTEyTkpacDc4elNHVV9KZGw3SDhIcVN6MUt1UkJnTE9neUx1LVBwU3VtaFpadDRfQVFIamtTMGhGamQwMWY0WUhlRUhCZ2ZYNDdndVk2TVVL?oc=5",
-            "published": "Wed, 02 Dec 2026 19:59:02 GMT",
-            "text": "Team comparison Sporting CP vs Maritimo: which team is stronger? Trophies, squad value and form | All Football 懂球帝",
-            "language": "en",
-            "sentiment": 1.0
-          },
-          {
-            "source": "Google News RSS",
-            "title": "Team comparison Roma vs Benfica: which team is stronger? Trophies, squad value and form | All Football - 懂球帝",
-            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xVndXU0xqMjdBS0pvMXBJVHh6bVZMVXZXUjVGT0ctOGVyM1U1clJtU1lxeFk4UWNJbDVrS2doR3BiTC1wbUxaZy1oaU8tVXpELUdfRmZrQjhzVDV2WWhreTdGN3NqdFct?oc=5",
-            "published": "Wed, 02 Dec 2026 16:47:14 GMT",
-            "text": "Team comparison Roma vs Benfica: which team is stronger? Trophies, squad value and form | All Football 懂球帝",
-            "language": "en",
-            "sentiment": 1.0
-          },
-          {
-            "source": "Google News RSS",
-            "title": "December 29, 2026: Casa Pia AC vs FC Famalicao Soccer Prediction Market - Robinhood",
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQnA5aGRCTVVjY1dJQlFuRmpUS0tBUThDbjVvcmxXVlpXandLNWNPWlpLVHk1bDBGc2VneVIxdkRncWZwQkpFN2VVYnBTNDItV3U2ZVpNX0U4V0lrUHpBVVlnNkdZQ202cV94U2N6SmtWWVA4Vkd5QXRzNUpRUVRkd01VMUJ6dHJSaXVHZUk1RXMzMHhub1ZoY3B4dGRCREU?oc=5",
-            "published": "Tue, 22 Dec 2026 05:39:11 GMT",
-            "text": "December 29, 2026: Casa Pia AC vs FC Famalicao Soccer Prediction Market Robinhood",
             "language": "en",
             "sentiment": 0.0
           },
@@ -4631,6 +4676,15 @@
           },
           {
             "source": "Google News RSS",
+            "title": "FC Famalicão - Transfermarkt",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWVd3Qjl4bC1WTWhTd19PVkVwZ0VRU2JUcGVuYzdlV0FyS19RMGd6Z0ZaN1JMVkI1Z2tJWjd0LTJjVmZFTXU4NFg2U3BGUXVpR252SFdHLVdnakRRT25xUjMwNFFyWWlLa0NPUjBWeFk4ZmIyWEdQR3ZGMlVQOUtfWEhLYV8tT2YzU0lrbzFCR2dkUQ?oc=5",
+            "published": "Mon, 22 Jan 2024 14:09:55 GMT",
+            "text": "FC Famalicão Transfermarkt",
+            "language": "tr",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
             "title": "Casa Pia - Vitória Guimarães Maç İstatistikleri - FootyStats",
             "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMjBwaTdxRDlZdkx4YjZNVEdPbzZZMUtMMVk3ZjRnMEpITWVZZnNXNGhuOWdreHlfOEJtbWJkZ1FBLTlzT2x5T3BkNHlTUmdhNDFBc1NuSzJRbXRIR3pjT2pqMUNOcmhCa0dMei1QS3hwMzR6SFhNeWV4TDh2b3JOQ2pvVkJMYlU?oc=5",
             "published": "Sat, 18 Dec 2021 03:10:46 GMT",
@@ -4644,15 +4698,6 @@
             "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9RT21uekRTTG00dHVaZkEtSWppNEQ5R2pSbllKcm1nU3FoYVdITzF0czNaZTQxd3A5QXROUkllZ0dUeXVWOEI0dGdFQWtZZ3ZLLXhyVmpMdkU?oc=5",
             "published": "Mon, 30 Nov 2026 08:00:00 GMT",
             "text": "Maç sonuçları ve maç raporları – 30 Kasım 2026 懂球帝",
-            "language": "tr",
-            "sentiment": 0.0
-          },
-          {
-            "source": "Google News RSS",
-            "title": "FC Famalicão - Transfermarkt",
-            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9VV3dLcTB0S0NxUHBxVEZyc1plQWMtVWJaRDZQeXpmYUNtamcyZUxGVjItdHhrSTdiSU9jdjNWeVNpanlGOHJlRXc4VHZ2bmEzSFcya2loX0Z6dFhMRmVuUi0wWENqbDJQVERGYWt6VDRlb2dQWUE?oc=5",
-            "published": "Fri, 06 May 2022 18:16:36 GMT",
-            "text": "FC Famalicão Transfermarkt",
             "language": "tr",
             "sentiment": 0.0
           },
@@ -5500,7 +5545,7 @@
         }
       },
       "intelligence": {
-        "mentions": 25,
+        "mentions": 26,
         "web_score": 0.0,
         "confidence": 1.0,
         "sources": [
@@ -5519,19 +5564,19 @@
           },
           {
             "source": "Google News RSS",
-            "title": "Académico de Viseu FC vs Moreirense FC | May 9, 2027 | PPL Matchup - theScore",
-            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1xN3NBS3FacVU4MnctSGhNSkc2MTlCdTdUcnp6VlVXNHdJakdPOGRzc2w2UFdaTkNtVktHMWpWQW5NZWpGazE1MFBuXzRFWUpwTDV5c2R1MA?oc=5",
-            "published": "Thu, 17 Dec 2026 15:10:54 GMT",
-            "text": "Académico de Viseu FC vs Moreirense FC | May 9, 2027 | PPL Matchup theScore",
+            "title": "Guilherme Cardoso (Academico De Viseu Fc U23) - Bio, stats and news - 365Scores",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5vMm82NXZYanBnaXNtblBzQmNhVUJmaXlNWkNEaHdpWjdFSEdwSENESDBLam4tLXF6YjFiR1lYbnZDTmZkdk9vYnpzNjVWRFBhd0FSbTFxd0VqSlhyRXRsVXpvRFlrNE14czZIMkRMbUoyQWJ5bHFaTFJkckw?oc=5",
+            "published": "Fri, 25 Dec 2026 09:06:28 GMT",
+            "text": "Guilherme Cardoso (Academico De Viseu Fc U23) - Bio, stats and news 365Scores",
             "language": "en",
             "sentiment": 0.0
           },
           {
             "source": "Google News RSS",
-            "title": "Guilherme Cardoso (Academico De Viseu Fc U23) - Bio, stats and news - 365Scores",
-            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5vMm82NXZYanBnaXNtblBzQmNhVUJmaXlNWkNEaHdpWjdFSEdwSENESDBLam4tLXF6YjFiR1lYbnZDTmZkdk9vYnpzNjVWRFBhd0FSbTFxd0VqSlhyRXRsVXpvRFlrNE14czZIMkRMbUoyQWJ5bHFaTFJkckw?oc=5",
-            "published": "Fri, 25 Dec 2026 09:06:28 GMT",
-            "text": "Guilherme Cardoso (Academico De Viseu Fc U23) - Bio, stats and news 365Scores",
+            "title": "Académico de Viseu FC vs Moreirense FC | May 9, 2027 | PPL Matchup - theScore",
+            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1xN3NBS3FacVU4MnctSGhNSkc2MTlCdTdUcnp6VlVXNHdJakdPOGRzc2w2UFdaTkNtVktHMWpWQW5NZWpGazE1MFBuXzRFWUpwTDV5c2R1MA?oc=5",
+            "published": "Thu, 17 Dec 2026 15:10:54 GMT",
+            "text": "Académico de Viseu FC vs Moreirense FC | May 9, 2027 | PPL Matchup theScore",
             "language": "en",
             "sentiment": 0.0
           },
@@ -5604,6 +5649,15 @@
             "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOanFRQnh5NE1HUUlNX0JnWWlLMF9yNW1rblJmVXdvbGhhS0Q3NEF6aVBhWGZxbkhKcmxRWWZCM2hWV2txdy0zaE4xemJjM05ZcnJxMG03MURFOXBTN3pLdmp1R2pqckxzb2FrYzBRTlNVcFE0UXRiSmZ6NndleFBuMEdrUmJUUXhXY3FaYVBCRzM?oc=5",
             "published": "Mon, 06 Jul 2026 06:34:20 GMT",
             "text": "Vitória Guimarães vs Academico Viseu Stats, H2H, xG FootyStats",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Alverca vs Academico Viseu Stats, H2H, xG - FootyStats",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5fNnBqcFpicUVSN0YwVGgxUUJUVTNQeVVWSXJRbFZKSTFrVmhSMVo0SHBILVJjWkMtTFJ3emNRRUtQNzVkeDNDNjFQYUVRb2REcEh3czR2aHluYTNVWGtGXzZ2c2Q0WDNlY2dUUHY5UVNXSGJBQkltOGFlcDgwQ1U?oc=5",
+            "published": "Sat, 17 Aug 2024 16:42:22 GMT",
+            "text": "Alverca vs Academico Viseu Stats, H2H, xG FootyStats",
             "language": "en",
             "sentiment": 0.0
           },
@@ -6008,7 +6062,7 @@
       },
       "intelligence": {
         "mentions": 49,
-        "web_score": -0.1633,
+        "web_score": -0.1224,
         "confidence": 1.0,
         "sources": [
           "Google News RSS"
@@ -6019,37 +6073,37 @@
         "items": [
           {
             "source": "Google News RSS",
-            "title": "Every word of Arteta's pre-Crystal Palace press conference - Arsenal.com",
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdXNfUzR3bFpJMnBwY2xndlZlYTZrbkFIYnloUjZkeDZWZ1F3U1gwWmNrbVhnc19DYy1RM2E3cC13a0Q2OVc1SE1aaExFMEJ2VHp5WkkwT0hoSnotYTVZcXpyd0FicDdpbmI2ZERael9uZTBBZ1dkcXBkdU5JNjJ3eXJkTURXeVVuZkdMVGVPUE5wZHVXVkpzMHQzdDlNTkE?oc=5",
-            "published": "Wed, 23 Dec 2026 15:19:24 GMT",
-            "text": "Every word of Arteta's pre-Crystal Palace press conference Arsenal.com",
+            "title": "Crystal Palace vs Arsenal Prediction, Betting Tips, Lineups & Odds | 27 Dec 2026 - Sportsgambler",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWTIzZFp3ZUxSQnpSR3NjUDRDOWRHSnIwQjROTWFDcE1GR1BIdXFKUGJqTUFPNS1veXJfVG8wOHg3MElHZXc5OFJfRTZPaG1NMkdlVmhjdFNlUUlQWWt5TjZfTV9WNld6cW02M0NoYUVfbmlwZ1pQcThETUdZTUNDNTA4azU2SnZ2YldGRlhWWDA5MnNCMmtSbXY3Z2tORDFSVDJiYjRjalJpd1U4WU5CUVBmaw?oc=5",
+            "published": "Sun, 27 Dec 2026 04:27:38 GMT",
+            "text": "Crystal Palace vs Arsenal Prediction, Betting Tips, Lineups & Odds | 27 Dec 2026 Sportsgambler Arsenal's Arteta wary of 'very dangerous' Crystal Palace clash ESPN Crystal Palace vs. Arsenal Predicted Lineups: Havertz, Gyokeres Dueling for Start Sports Illustrated",
             "language": "en",
             "sentiment": 0.0
           },
           {
             "source": "Google News RSS",
-            "title": "Preview: Crystal Palace vs Arsenal - prediction, team news, lineups - Sports Mole",
-            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeXgzSU5lZHFmZV9keUxGZGh5bWw2clE3NnJDOTEtRlhfM281VVBYREluaWxZSUVDak1ldjBmSmR0bVhCMVVpbjNlSkJCRFB3X1dyUTA1RmtYYkg2LXRPM2dHM0duc0l2SFR2N3BTc1JzUHBpWFFfdHp6LWVHcHUxYnJrRkhMbU1IR3pRbEkzTnM2NDhmZ3hKNXBkZi1iVVM4ZkFUY2JjVTBjLWVRT3lqSXZ2T2x6dF83MW80TQ?oc=5",
-            "published": "Fri, 25 Dec 2026 12:20:00 GMT",
-            "text": "Preview: Crystal Palace vs Arsenal - prediction, team news, lineups Sports Mole Crystal Palace vs. Arsenal Predicted Lineups: Havertz, Gyokeres Dueling for Start Sports Illustrated Preview: Crystal Palace v Arsenal Arsenal.com",
+            "title": "Mikel Arteta aims to entertain but Arsenal need ‘total control’ in defence - The Guardian",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZXBvVlBjNGprSHRRQ19LZFp0Q1NjLW9xY3I5NElXR1dDMnB2X01jR1dvQzZsOFVSN0t3dERPY0tVYy14NUFBbkdQSVhMamdBRFk3SThBWWpLZlB0TnNlY2NmeE1OTHMwSWlHd3hGbHc2VElhRXJTNGRUdVZYMG95c3J0WnBtcmFTalBpb3p4S19fbkFqX2NpV19wYjJHb0lB?oc=5",
+            "published": "Sat, 26 Dec 2026 22:32:00 GMT",
+            "text": "Mikel Arteta aims to entertain but Arsenal need ‘total control’ in defence The Guardian",
             "language": "en",
             "sentiment": 0.0
           },
           {
             "source": "Google News RSS",
-            "title": "Crystal Palace's Jean-Philippe Mateta out for 'some weeks' with injury - Frank - ESPN",
-            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZ3JIejRaLVQ0cWpjQlQ3VXdwVzJKYk1hS0NwN24yVE5SbXlZWVRtSWxjM0tuMzFzWWhhdU1CR0ZQVFk5RkY3SDhEWEJnYmpvRFBXQy1xTDBrSUZCNnRRWkN3UnFyWDZxdldDcXJUWS1MdTVtOU9QRHE3OUFNdkM3eXZBYUhQMVZyenB1MFl6Mktzc0hGLTBSelQyTlk?oc=5",
-            "published": "Thu, 24 Dec 2026 08:38:00 GMT",
-            "text": "Crystal Palace's Jean-Philippe Mateta out for 'some weeks' with injury - Frank ESPN",
+            "title": "Arsenal at Crystal Palace Premier League match preview: Going out with a bang - The Short Fuse",
+            "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNVUJHajVtVHRONk5fbGZxcUV5T0YtOGFhNVZDNTFHdm4ya1dvZXRRUDVPMUNsTVV2U2pTbENXMlBBSnlGN0MwRUNud2ZGV0JuenlUME9PSlJ2QThMajFDZzRvd1hlQXVYRE11SjJoeFBHZHJXVEFlTGVzaDJDRWs4TWFDb1R5bThWbFNwM2J0MjN3U3dOZWpURWhmWmh2dkJuVnBNWmtzaHlJVGRXSi1NbVZqZURTZER5YkJsX2lyUTlMbjRfWGQwSXdydmlTUGRsSG1yT1ZtMGREVGF1QVA5ZkVGX1ZWdE1ib3ljYzV1ZEFGN2FrZ2dremIyRWFRaUM3clRfbA?oc=5",
+            "published": "Sat, 26 Dec 2026 17:00:00 GMT",
+            "text": "Arsenal at Crystal Palace Premier League match preview: Going out with a bang The Short Fuse",
             "language": "en",
-            "sentiment": -1.0
+            "sentiment": 0.0
           },
           {
             "source": "Google News RSS",
-            "title": "Crystal Palace match referee has 50/50 record in Arsenal games - Daily Cannon",
-            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9EZGY0TjFnbVUyTkFteFJZYWNDdlJBWkM3UjA3eFY3a1NYcllXRDQzc19leldCSTBqMXM2NlJ3WF9QdVB3R0FLNXVNQUt5Zm9xbHdoUzU5dEVrVzJxOE1fWW5pWE1teHFYRXJZSTVSSng?oc=5",
-            "published": "Sat, 26 Dec 2026 11:01:00 GMT",
-            "text": "Crystal Palace match referee has 50/50 record in Arsenal games Daily Cannon",
+            "title": "Timber And Saliba To Start | 4-2-3-1 Arsenal Predicted Lineup Vs Crystal Palace - Yahoo Sports",
+            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQX29pX1YycUs2NHI0Q2dfSU0yVFRhcnB6dkc0YmdTRnVUWDUteFc1SW9EY0JCQ2dHdGloZjg2UXBiZ0NZd3gwN0tSS0REWG40eVNkbmg5Z1lvTTJ5MnpuQmxvTDQycDI5Nnhka1RDTnI3Ti1Qb2pTTTZCaHRjUDFIT055TmZIUQ?oc=5",
+            "published": "Thu, 24 Dec 2026 20:45:00 GMT",
+            "text": "Timber And Saliba To Start | 4-2-3-1 Arsenal Predicted Lineup Vs Crystal Palace Yahoo Sports",
             "language": "en",
             "sentiment": 0.0
           },
@@ -6091,21 +6145,21 @@
           },
           {
             "source": "Google News RSS",
-            "title": "Arteta offers Saka injury update before Christmas fixtures - Arsenal.com",
-            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQemowSnYxU1JMN2lEY0l2YTNXbEttTlFUOUlIbEtPVTBzOHBqLTM4VkVsWV8yRFFkeHJTMm9Yd1FLcGRkdFBoLWtwVXV3NkU2RGxzWnQ3R2JtSTNhSEJqck4zaWxkcG1qbWpYTFpjd3dvZi0xNUxFVEp6d045T0U0RU82QUw1eWs4TjZmYV9GVGFCU0J1UDJlNU1aSEhEUHZoVXc?oc=5",
-            "published": "Wed, 23 Dec 2026 15:31:35 GMT",
-            "text": "Arteta offers Saka injury update before Christmas fixtures Arsenal.com",
+            "title": "How to watch Crystal Palace v Arsenal live on TV - Arsenal.com",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOX3FMT1Bac3JKb0VmeXhJMkNmellfVG5TRHloUDc1aVI1U1dqLXpELVNzTllPUGVKOUpRSllYZHRzRFAzMkdtM0ZBNmk3a19GSnZVaWkzbDVtU3pmN0M5RjZNNU5aS2trSFZZZXI5SFNXS0t6QWZ3QlVaQkd2VmpLeEhMckFMaFIzNG1SdmMzbkxicHlV?oc=5",
+            "published": "Thu, 24 Dec 2026 05:09:39 GMT",
+            "text": "How to watch Crystal Palace v Arsenal live on TV Arsenal.com",
             "language": "en",
-            "sentiment": -1.0
+            "sentiment": 0.0
           },
           {
             "source": "Google News RSS",
-            "title": "Every word Mikel Arteta said on Crystal Palace, Saka's Arsenal return, Havertz and Mosquera - Football London",
-            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdXJoYWJkeDRNd0VKYnE5SG1VVjBlM1J0WjBldDliNDI3UGRFZ1gwemxIMWdxR0lWbFhrVE02YjJBYjdSY3RTb2llMTdXYld5Q2Z1OUItTzlGY3p1TE1sYjNheUFiYUJXWkNxcVRWSXR4LW1iUWR6YkdJNlIxVWtiZHB2SlRvS19w?oc=5",
-            "published": "Wed, 23 Dec 2026 15:23:22 GMT",
-            "text": "Every word Mikel Arteta said on Crystal Palace, Saka's Arsenal return, Havertz and Mosquera Football London",
+            "title": "Crystal Palace's Jean-Philippe Mateta out for 'some weeks' with injury - Frank - ESPN",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZ3JIejRaLVQ0cWpjQlQ3VXdwVzJKYk1hS0NwN24yVE5SbXlZWVRtSWxjM0tuMzFzWWhhdU1CR0ZQVFk5RkY3SDhEWEJnYmpvRFBXQy1xTDBrSUZCNnRRWkN3UnFyWDZxdldDcXJUWS1MdTVtOU9QRHE3OUFNdkM3eXZBYUhQMVZyenB1MFl6Mktzc0hGLTBSelQyTlk?oc=5",
+            "published": "Thu, 24 Dec 2026 08:38:00 GMT",
+            "text": "Crystal Palace's Jean-Philippe Mateta out for 'some weeks' with injury - Frank ESPN",
             "language": "en",
-            "sentiment": 0.0
+            "sentiment": -1.0
           },
           {
             "source": "Google News RSS",
@@ -6127,10 +6181,10 @@
           },
           {
             "source": "Google News RSS",
-            "title": "Crystal Palace vs Arsenal Prediction, Betting Tips, Lineups & Odds | 27 Dec 2026 - Sportsgambler",
-            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWTIzZFp3ZUxSQnpSR3NjUDRDOWRHSnIwQjROTWFDcE1GR1BIdXFKUGJqTUFPNS1veXJfVG8wOHg3MElHZXc5OFJfRTZPaG1NMkdlVmhjdFNlUUlQWWt5TjZfTV9WNld6cW02M0NoYUVfbmlwZ1pQcThETUdZTUNDNTA4azU2SnZ2YldGRlhWWDA5MnNCMmtSbXY3Z2tORDFSVDJiYjRjalJpd1U4WU5CUVBmaw?oc=5",
-            "published": "Sat, 26 Dec 2026 20:41:05 GMT",
-            "text": "Crystal Palace vs Arsenal Prediction, Betting Tips, Lineups & Odds | 27 Dec 2026 Sportsgambler",
+            "title": "Arteta warns Arsenal against complacency at Palace - beIN SPORTS",
+            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNHhCdTNTMkd3MjlwamtRTnNVY3VvbGxZa2NleW5sT2ZZOGtHLWg0eXF3Y3dHcGVoYnhuYl9icjI3TkV4M2dDWFA4bGZLUDU2OS1LWk5uUnBMMWs1OW8tLWtLQjNNeVhhS1lraEtqVjhXbUhpUnhtUUYzMzBDZWh6N3QyRjhxMTMyZk9INUZqbFdMTDRHVzZQMXdwM2xXZmZMLTJHYUhfV0FNbWNMMGNVdHRPb28ydTFYblNJZWUxMWVOeUFjbkxzMVVPNFpVbUM2bDdmag?oc=5",
+            "published": "Fri, 25 Dec 2026 11:03:16 GMT",
+            "text": "Arteta warns Arsenal against complacency at Palace beIN SPORTS",
             "language": "en",
             "sentiment": 0.0
           },
@@ -6154,55 +6208,10 @@
           },
           {
             "source": "Google News RSS",
-            "title": "Crystal Palace vs. Arsenal Predicted Lineups: Havertz, Gyokeres Dueling for Start - Sports Illustrated",
-            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQWJaU1NDYnJ6SjdkcktuczQya3l4RmplZkFOR25sbEtYaHZreVpONHZVRU96dFFrMEdPZi1hLWNQd3BlV005QmNJWlVqLTBIQW9UdkluNFdud1FldV9Ra0poNk9FWFA3NHVfcnl0eTA0QVkzRFZvSkN0LWNfMUlGMWRaWDRWUjRNbENZdjJzRDdtejA5d2hnYg?oc=5",
-            "published": "Sat, 26 Dec 2026 13:30:00 GMT",
-            "text": "Crystal Palace vs. Arsenal Predicted Lineups: Havertz, Gyokeres Dueling for Start Sports Illustrated",
-            "language": "en",
-            "sentiment": 0.0
-          },
-          {
-            "source": "Google News RSS",
-            "title": "Preview: Crystal Palace v Arsenal - Arsenal.com",
-            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZY255dWtwR09zUHpqWUhwWkxMRm1lTnI5cHY1dXY0ekhWbnNJY0dJRmtHaFk5ZHZ4Wnd1Sy1hRXdPaTZ1NExQTnVORlE1ek16LV9NZFdpMWdGU0RCTU1sMFRDNWotbVZSY3c3cWRWZG83dk9GSm0xT3Z6eGlKaDg?oc=5",
-            "published": "Sat, 26 Dec 2026 06:12:02 GMT",
-            "text": "Preview: Crystal Palace v Arsenal Arsenal.com",
-            "language": "en",
-            "sentiment": 0.0
-          },
-          {
-            "source": "Google News RSS",
-            "title": "Arsenal at Crystal Palace Premier League match preview: Going out with a bang - The Short Fuse",
-            "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNVUJHajVtVHRONk5fbGZxcUV5T0YtOGFhNVZDNTFHdm4ya1dvZXRRUDVPMUNsTVV2U2pTbENXMlBBSnlGN0MwRUNud2ZGV0JuenlUME9PSlJ2QThMajFDZzRvd1hlQXVYRE11SjJoeFBHZHJXVEFlTGVzaDJDRWs4TWFDb1R5bThWbFNwM2J0MjN3U3dOZWpURWhmWmh2dkJuVnBNWmtzaHlJVGRXSi1NbVZqZURTZER5YkJsX2lyUTlMbjRfWGQwSXdydmlTUGRsSG1yT1ZtMGREVGF1QVA5ZkVGX1ZWdE1ib3ljYzV1ZEFGN2FrZ2dremIyRWFRaUM3clRfbA?oc=5",
-            "published": "Sat, 26 Dec 2026 17:00:00 GMT",
-            "text": "Arsenal at Crystal Palace Premier League match preview: Going out with a bang The Short Fuse",
-            "language": "en",
-            "sentiment": 0.0
-          },
-          {
-            "source": "Google News RSS",
-            "title": "Arsenal predicted lineup vs Crystal Palace: William Saliba, Ezri Konsa decisions as Mikel Arteta weighs defensive options - Sports Mole",
-            "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUTJDNmFwMlJ4T3JOQU9KNS1nSy1XTEZyUVkzbGt5dEVhc3lyakoxRlUwY2t6bi1PYXg5T2lCQURJZGU0Qlp0NGxFdVpOSGJwLWctTXRpYmFzeXdIRVFZVjY0MGhSR08zTF9PX3FyRWkzRUZZV0ZfbW9fakczQXhEZ25ZekpGRW1Uc3FRd2NzQUlCSkxPWmx1cmFaaVRFd2xkajN5X3RnOVcxaU0tR04zdG1hSEhITmpubFlwZ0VGMWU3cEZ1VVBwOTBBU3lqb3ZrV0xVZGNB?oc=5",
-            "published": "Fri, 25 Dec 2026 23:56:00 GMT",
-            "text": "Arsenal predicted lineup vs Crystal Palace: William Saliba, Ezri Konsa decisions as Mikel Arteta weighs defensive options Sports Mole",
-            "language": "en",
-            "sentiment": 0.0
-          },
-          {
-            "source": "Google News RSS",
             "title": "Arsenal line-ups vs Crystal Palace decided as bold William Saliba and Max Dowman decisions made - Football London",
             "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdnVqaEZQNFhGVFlJOUNRT1ZuamZEaDVFNXFjSmhqa0wxeEdsb0ZkX2dYaHpNR19pcWJPMW9DTjQ4UXd6VHVpbzN6Z19jaFQ5MWlfWVRlaC1hbFRtS2FraUNaVW9ZZ3ZYWnE5OVNzZ2JGakoyTGR5MmV5Qm5JMV85R0J2dzB4eVhHdHQzdUsxUjM5SW92eVRBdtIBngFBVV95cUxOR29mdXdLRWNXVkVhS3JOeVdHN2t6clFzZHowckUwd2R2M0lqeWpHb1NXTXB4M1EwVE53TUlPTWFaemRJQmt3S3lWZ3I5VExwTjB2OGNwQXd4a243LXZ4bDlHbl9SOTVRQTJDTHUwVWgtNy1pTy1hVlgzXzhXTW15bHJWbjBNaU9jRzMtSW1kVERKTkwwdDJ5ZXJfQ1FyQQ?oc=5",
             "published": "Sat, 26 Dec 2026 07:10:21 GMT",
             "text": "Arsenal line-ups vs Crystal Palace decided as bold William Saliba and Max Dowman decisions made Football London",
-            "language": "en",
-            "sentiment": 0.0
-          },
-          {
-            "source": "Google News RSS",
-            "title": "Timber And Saliba To Start | 4-2-3-1 Arsenal Predicted Lineup Vs Crystal Palace - Yahoo Sports",
-            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQX29pX1YycUs2NHI0Q2dfSU0yVFRhcnB6dkc0YmdTRnVUWDUteFc1SW9EY0JCQ2dHdGloZjg2UXBiZ0NZd3gwN0tSS0REWG40eVNkbmg5Z1lvTTJ5MnpuQmxvTDQycDI5Nnhka1RDTnI3Ti1Qb2pTTTZCaHRjUDFIT055TmZIUQ?oc=5",
-            "published": "Thu, 24 Dec 2026 20:45:00 GMT",
-            "text": "Timber And Saliba To Start | 4-2-3-1 Arsenal Predicted Lineup Vs Crystal Palace Yahoo Sports",
             "language": "en",
             "sentiment": 0.0
           },
@@ -6253,30 +6262,66 @@
           },
           {
             "source": "Google News RSS",
-            "title": "Arsenal XI vs Crystal Palace: Predicted lineup and confirmed team news - London Evening Standard",
-            "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOT0w2VU9pM19hemZ3aHY2NEVsQ1YzV1F4dmtlSW9xZVpEZzViZFc2cTNTRTJxVkpLNnp3d1BSS0tWdmFpR0hQX051X1RhNHJTWTRHWVFBR3NrVHFFLU91MjVwRF80R3ZGUlB2ZGotV1VoemdkZ0JBSnBhbzAybVBjR043cWRWVHh4R2FqRWNZYlllMjBLVVI1N3RJVHVUbHp2MFpHZHRPd2FXUHdPR0p2NDlkSXVmQUhFSVpERGRVMkN3Q2lLS0ppMFg2bE5nOGw1RmRGZVdjV05QN1dkb3lTMS0tenZZZzFNWkJhaUR5MA?oc=5",
-            "published": "Sat, 26 Dec 2026 21:40:01 GMT",
-            "text": "Arsenal XI vs Crystal Palace: Predicted lineup and confirmed team news London Evening Standard Preview: Crystal Palace vs Arsenal - prediction, team news, lineups Sports Mole The 8 players set to miss Crystal Palace vs Arsenal as Bukayo Saka update issued Football London Crystal Palace vs. Arsenal Predicted Lineups: Havertz, Gyokeres Dueling for Start Sports Illustrated Crystal Palace vs Arsenal Prediction, Betting Tips, Lineups & Odds | 27 Dec 2026 Sportsgambler Team News: Crystal Palace vs. Arsenal injury, suspension list, predicted XIs Sports Mole Arsenal predicted lineup vs Crystal Palace: William Saliba, Ezri Konsa decisions as Mikel Arteta weighs defensive options Sports Mole Arsenal handed huge seven-player injury boost ahead of Crystal Palace clash Football London",
-            "language": "en",
-            "sentiment": -1.0
-          },
-          {
-            "source": "Google News RSS",
-            "title": "Crystal Palace hopes of Arsenal win hit as Frank reveals new injury blows - London Evening Standard",
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNjRVWHZ0VmVJbHFpNFhEd0xXNFRrdEwxNFpQXzJkTTV4T3BMZXNaWGdhWXdUTkJjNDJCQjR1VGg1amxhamU4R2xqeVJfaUJEbGlTOXBZVGdYNmtqSXZOUHE2YTZab1ZxdTI4azdsRENUZXN5c2stOHJPbzdVOTg2LVhHaF82MzZ6U2FpODZmcXhvdTdsbDBka2FNZV93Z1k?oc=5",
-            "published": "Wed, 23 Dec 2026 17:10:12 GMT",
-            "text": "Crystal Palace hopes of Arsenal win hit as Frank reveals new injury blows London Evening Standard",
+            "title": "Arsenal news: Crystal Palace's big plan that will impact title race as Man City star stirs the pot - The Mirror",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMEh4eERqNFZGRXpHb0h2cTBRRVBRNHZYY3NadnlNZFEyVDVpQ2ZpWTgtb21oaHB0dC1LLWZCN2VOZXc4cFdzejNXSWt2enUtdHBWN3lhRzJMb3Z5ZlFETGlaeXJlVkVxX3lhUkJ5cWd4NGRVaVFFRmQ5LTdJSW8tRWNwaHBoeDIwQlN6dUhR0gGTAUFVX3lxTE04R3k2d0VqT0s2Zm1ybFp4bWNvVGNNTUVWQUFFLWVGSzhqeG9maDNpdlFKQTZfcFBvM2oxS0d1Z3ZGUEs5OGFrMFh0N2NUVmIyTnNsTVJ2ZXdmYTE0TnF3eDVuc1hfcGJqa0lxQlJERVZuWVRBQXFIXzZ0clJWYU93SzFfbFRTLUwtYWp3NEx3VFNfWQ?oc=5",
+            "published": "Mon, 18 May 2026 07:00:00 GMT",
+            "text": "Arsenal news: Crystal Palace's big plan that will impact title race as Man City star stirs the pot The Mirror",
             "language": "en",
             "sentiment": 0.0
           },
           {
             "source": "Google News RSS",
-            "title": "Arsenal injury, suspension list and return dates vs. Crystal Palace: Bukayo Saka training update - Sports Mole",
-            "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZXR6aEd5OWlKWHFXcE92VkhILXBDa0V6V0VjRFlRRTg1VG1DWEw1VldpdG9EdVg3S1Z5emNfLTlEWmJQcHJPYTc3cXVpRXgxYlV5OC1oWHZlODQ1aHA1dG1nWjR0eWhMQkYxVndFTmRVNWxadEhHS1FwenZ0RFFHVFVIWUlJb0Q5X3JpUXM0dF9uaDV6ZE1qX0VralhpMnpGR0lxWkw2ZnZUdk1OUk1SQWY5NUUzVUpGbERyU3JwNTVhMkdKWGoxVVpNRGViUm50b2hGbFdWdlBQWkx5ajBhUGh3UmhfNmpQakM2Ym91dDUxS2ZVMXlZ?oc=5",
-            "published": "Thu, 24 Dec 2026 10:09:41 GMT",
-            "text": "Arsenal injury, suspension list and return dates vs. Crystal Palace: Bukayo Saka training update Sports Mole",
+            "title": "Crystal Palace relegated, Leeds in Europe – our Premier League predictions - The i Paper",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNa0F1QWQ1bFJycVZjdFYwMHZnUmI0YWRkVXRpYkI2RThYRndYWjhGQWxzUGlxNlEtaHpZV0stZFJJMlFXMUpKaWFGSU9qR3BkYk5lNmQyR3RkaFdpWXRkUWVPVGZXN2p6QWNITEwtcEc4SnJuQVJYUll6X29PQ3VCdlZtbTBWcEZweDdHMjhIV2trUQ?oc=5",
+            "published": "Fri, 21 Aug 2026 07:00:00 GMT",
+            "text": "Crystal Palace relegated, Leeds in Europe – our Premier League predictions The i Paper",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Premier League predictions: Week 31 - 90Min.com",
+            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5IVXlhZHNfLUhfTEZLZlBBYlplTnhiX09XdnhCNDlHTGJJMi1QOWliOUhSTGtET0tLYkZ3LTlnN3hYUXc3VEhjemluM3BraDJBOXppQ3BHc3pXZDNFbzJGa3hzRGVpVGU2REJYWEtZN2syT2ZoUFFBSHJR?oc=5",
+            "published": "Sat, 15 Apr 2023 07:00:00 GMT",
+            "text": "Premier League predictions: Week 31 90Min.com",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Arsenal 1 - 1 Crystal Palace (12/23) - Match Report - 365Scores",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRlJpOVotREFJbUZVeXY4cmZTWHZ5VjFqOUFXNUd5QkdwbFExYmFwOXNhMmxINlpfMm9WS1BjamNZd1ZEa1dJM041cUJKQTRaa2Uyd1RXME1sUmx1MTE3SzZXc1FFdzk0cG5LY2tEaUIwNWxReXZHYU1xU25HNENkaGF0ZGpuaXVpRmc?oc=5",
+            "published": "Thu, 31 Oct 2024 03:00:47 GMT",
+            "text": "Arsenal 1 - 1 Crystal Palace (12/23) - Match Report 365Scores",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Crystal Palace vs Brighton: Prediction, kick-off time, TV, live stream, team news, h2h results, odds - London Evening Standard",
+            "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQdW9RTFRTNzFONmFKQ1hQRGlJdEN5Rm1kYVRIZXRVYVpzY1dUZkQyaExfSERVV1JUaHNqbWd1bFc2OURrZWcxcUhhTHRtbHloNzNJTnNUcW5vX3BQSnpzZEN1aXZfMTd1ajJ3TGxKNXF2ejFUTGRVaEltN2t3bDQ5NlIyTXpBTjU3OENfUzN4MUVlOVhlVG9sSmFnSmgyRjJxY0tRZTNKR0FuQzRGLXVzaGU4T3otVUlVcU9DMjJaelk4OHNMcWdsNDFXYmZDOU1ONC0wbXAwM3VGSVgtZS00TkRyYWF1N3FCWEhJTVE4NE10UnIwQTM2VWx1dnBEMDR0TDNONC1xbm9tSWl6cWgxc2xB?oc=5",
+            "published": "Thu, 06 Nov 2025 08:00:00 GMT",
+            "text": "Crystal Palace vs Brighton: Prediction, kick-off time, TV, live stream, team news, h2h results, odds London Evening Standard",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Arsenal XI vs Crystal Palace: Predicted lineup and confirmed team news - London Evening Standard",
+            "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOT0w2VU9pM19hemZ3aHY2NEVsQ1YzV1F4dmtlSW9xZVpEZzViZFc2cTNTRTJxVkpLNnp3d1BSS0tWdmFpR0hQX051X1RhNHJTWTRHWVFBR3NrVHFFLU91MjVwRF80R3ZGUlB2ZGotV1VoemdkZ0JBSnBhbzAybVBjR043cWRWVHh4R2FqRWNZYlllMjBLVVI1N3RJVHVUbHp2MFpHZHRPd2FXUHdPR0p2NDlkSXVmQUhFSVpERGRVMkN3Q2lLS0ppMFg2bE5nOGw1RmRGZVdjV05QN1dkb3lTMS0tenZZZzFNWkJhaUR5MA?oc=5",
+            "published": "Sat, 26 Dec 2026 10:48:28 GMT",
+            "text": "Arsenal XI vs Crystal Palace: Predicted lineup and confirmed team news London Evening Standard Crystal Palace vs Arsenal: Prediction, Tips and Odds | Premier League TNT Sports Crystal Palace v Arsenal Preview: Team news, predicted line-up and score prediction Just Arsenal News Team News: Crystal Palace vs. Arsenal injury, suspension list, predicted XIs Sports Mole The 8 players set to miss Crystal Palace vs Arsenal as Bukayo Saka update issued Football London Crystal Palace vs Arsenal Prediction, Betting Tips, Lineups & Odds | 27 Dec 2026 Sportsgambler Crystal Palace vs. Arsenal Predicted Lineups: Havertz, Gyokeres Dueling for Start Sports Illustrated Crystal Palace vs Arsenal: Preview, Prediction & Lineups LiveScore Arsenal predicted lineup vs Crystal Palace: William Saliba, Ezri Konsa decisions as Mikel Arteta weighs defensive options Sports Mole",
             "language": "en",
             "sentiment": -1.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Preview: Crystal Palace vs Arsenal - prediction, team news, lineups - Sports Mole",
+            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeXgzSU5lZHFmZV9keUxGZGh5bWw2clE3NnJDOTEtRlhfM281VVBYREluaWxZSUVDak1ldjBmSmR0bVhCMVVpbjNlSkJCRFB3X1dyUTA1RmtYYkg2LXRPM2dHM0duc0l2SFR2N3BTc1JzUHBpWFFfdHp6LWVHcHUxYnJrRkhMbU1IR3pRbEkzTnM2NDhmZ3hKNXBkZi1iVVM4ZkFUY2JjVTBjLWVRT3lqSXZ2T2x6dF83MW80TQ?oc=5",
+            "published": "Fri, 25 Dec 2026 12:20:00 GMT",
+            "text": "Preview: Crystal Palace vs Arsenal - prediction, team news, lineups Sports Mole",
+            "language": "en",
+            "sentiment": 0.0
           },
           {
             "source": "Google News RSS",
@@ -6302,15 +6347,6 @@
             "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5zUDEwZHVPWk1TdFhIZGVRbkVfVHF1VE5hdVZGbm95MThSUG1HMTBiaHZvbFVkcGs0NF9hM3VZeFoxUHpnNnk3TkJCQU84YU1VV3Zvam5aQTVVRXZBYUVoSnJPSTRLXzlaNjlURDNkb19XZw?oc=5",
             "published": "Fri, 20 Dec 2024 08:00:00 GMT",
             "text": "Suspension & injury setbacks: Crystal Palace team news for Arsenal clash Daily Cannon",
-            "language": "en",
-            "sentiment": -1.0
-          },
-          {
-            "source": "Google News RSS",
-            "title": "‘Worst Christmas in years!’ - Arsenal fans in meltdown as Bukayo Saka suffers injury & is forced off against Crystal Palace ahead of hectic schedule - Goal.com",
-            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSGlVT0podjhyZjZYV2p1UnF5YTRPNTdyT2kyRkg3RzVMSnd3NTBpeDZMcGxzeGFVRWZOUXFTNDFELUkwSnFsaUlMRTd4VEVwUHU4SmY0OHJKM3hCRnlrRXlEWTE5TjdrZ2RENEJhRUo2dWpkd2szai1DNE5qNDdXN0NFVEZENU84ckhvMmlBZ0ppcWF2dVQwTlc5R0VPVWhEYy1tNUlZVmNobWVKRG9yUW5rdEsyNnc?oc=5",
-            "published": "Sun, 22 Dec 2024 08:00:00 GMT",
-            "text": "‘Worst Christmas in years!’ - Arsenal fans in meltdown as Bukayo Saka suffers injury & is forced off against Crystal Palace ahead of hectic schedule Goal.com",
             "language": "en",
             "sentiment": -1.0
           },
@@ -6343,6 +6379,15 @@
           },
           {
             "source": "Google News RSS",
+            "title": "Worrying details emerge about Bukayo Saka’s injury as Arsenal fear serious hamstring detachment - with surgery requiring up to SIX MONTHS recovery time - Goal.com",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSkhHZGNkbU9YLUYtbGFPV3dfS0x4ejBocTFIbWNScHVpbkNaUk1BMF9tZEpOMTdYUU1MTkp5LXB2VWFSRlB0Z01XclAybjlyVDVSaFJJbzlsM1hQSHNxN3pRdEhaNUtvQjR4YWxrcG04VUxmckNlOTZhWFV3LVNSZ2ZxRUx5cXBfc2dlYktaNGNUVDQ?oc=5",
+            "published": "Fri, 27 Dec 2024 08:00:00 GMT",
+            "text": "Worrying details emerge about Bukayo Saka’s injury as Arsenal fear serious hamstring detachment - with surgery requiring up to SIX MONTHS recovery time Goal.com",
+            "language": "en",
+            "sentiment": -1.0
+          },
+          {
+            "source": "Google News RSS",
             "title": "Arsenal vs Bournemouth: Latest team news, predicted lineups and injuries - Metro.co.uk",
             "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVi1Eb1NqUlFwWnBwM0JPSS1EaDBxaWoxSTkyRjBtSW5SNUxPV0NCSXJDUmk3dXotRFN5MmZKRkFRaHJFdmhId1E3S3UxcDhXSzhlbGxLaFU4NU9CM2QwWHVEQTFZbUtkTjI4VE9tZXZVQ2ZGTmZkY2psSFNCQmZQeG5kcTJ2VkxCTk04dERBSEdnWG9DVVJ2TmwySXFnTTlpZVpZM2Iza25XNVHSAbABQVVfeXFMTTNpM3dJeDRZWGlRbmhLLVBCNkx6TWNwQlQxc1ZCR1Rxd3ZPQW5STnlBNDFmcXQyOXhIei1QTmtPTTZSbXJNOUU2ZkFIY19DbEdpOFZlTWRqNFRwekx0cXRrbGFBV3VITU90LVc1Vk9pZmlhODJHTHRSWVFpRExOSVdEMTU5NFdId2dta1BIcmtfcEV2WHF3dmNTTUs2WWpTWnctemtGX1BqN1pKUjZmalU?oc=5",
             "published": "Thu, 01 May 2025 07:00:00 GMT",
@@ -6361,19 +6406,28 @@
           },
           {
             "source": "Google News RSS",
-            "title": "Worrying details emerge about Bukayo Saka’s injury as Arsenal fear serious hamstring detachment - with surgery requiring up to SIX MONTHS recovery time - Goal.com",
-            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSkhHZGNkbU9YLUYtbGFPV3dfS0x4ejBocTFIbWNScHVpbkNaUk1BMF9tZEpOMTdYUU1MTkp5LXB2VWFSRlB0Z01XclAybjlyVDVSaFJJbzlsM1hQSHNxN3pRdEhaNUtvQjR4YWxrcG04VUxmckNlOTZhWFV3LVNSZ2ZxRUx5cXBfc2dlYktaNGNUVDQ?oc=5",
-            "published": "Fri, 27 Dec 2024 08:00:00 GMT",
-            "text": "Worrying details emerge about Bukayo Saka’s injury as Arsenal fear serious hamstring detachment - with surgery requiring up to SIX MONTHS recovery time Goal.com",
+            "title": "Arsenal team news vs Southampton: Predicted line up – Centre-back crisis, injury updates - Daily Express",
+            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVVZzc1o5NVlxVExraGlQbDlVR0lsTnUxSUtaTk5HaVFUOGFnVDdHcHNPSks0MG5iMWc1cUxPaV9yN3ctT19XQXBPYXFrajlDd2RCUW80UkdqZjFFQ190V052SDZVZ3djY0pqRDBocm9uN210Wkl5Y2QzVWhFNnFmQkJSQkpGcnZ5bUFuWnNLMC1aMEhJQllqSU1PR01FOERrVUN1WU54QWRjWmFSdnBiYXFIc2FKaEFObDRfRE9R0gHDAUFVX3lxTE1ySUFfZ2NMbzY4YjlFSmozQU4zVDNGRDhOZThQWFRxT1pUcExETG9LQVM5WVZJWFVjQ3hjZ1ZsMXQ3Rmo0RUNrZmVTX3hXRW85MFFwRVN1QTRKZi1SZFpraGZqRU14MllzZzZyX21DZDZCMDlxS1VtcEJGQTNNZnVFX1RoaU5nbFhCTzhsSVVOSnBpY1pVQzdYQjAwNlhJV1VVUi1VMy1sVVlsSnpKaG9yeHI5bnFJalRvUUF3eXY2UW9FYw?oc=5",
+            "published": "Sun, 16 Dec 2018 08:00:00 GMT",
+            "text": "Arsenal team news vs Southampton: Predicted line up – Centre-back crisis, injury updates Daily Express",
+            "language": "en",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "‘Worst Christmas in years!’ - Arsenal fans in meltdown as Bukayo Saka suffers injury & is forced off against Crystal Palace ahead of hectic schedule - Goal.com",
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOUpvNTk5WVlPdHVsZXdCY0FJV2IxTXRNZGxrRE9IcktjRm02dTFrR0FnOHU3NUo0VVlIX01hT2gwRFcxSHY1SjRkbWlpekdrcVYyQVc2aTE0dlZtZTdGQXNVOU1CMkV0VFRaUUJtMllJRXFLbWRFZUVncjZKVEhKTmNZS0Q4V1psTWhZQm9XYjBzUmx1ZzJ1WTVxWk5YU2g3SGlpWVNJd3JKck8tNGlnTWVuYXZPbU0?oc=5",
+            "published": "Sun, 22 Dec 2024 08:00:00 GMT",
+            "text": "‘Worst Christmas in years!’ - Arsenal fans in meltdown as Bukayo Saka suffers injury & is forced off against Crystal Palace ahead of hectic schedule Goal.com",
             "language": "en",
             "sentiment": -1.0
           },
           {
             "source": "Google News RSS",
-            "title": "Arsenal team news vs Southampton: Predicted line up – Centre-back crisis, injury updates - Daily Express",
-            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVVZzc1o5NVlxVExraGlQbDlVR0lsTnUxSUtaTk5HaVFUOGFnVDdHcHNPSks0MG5iMWc1cUxPaV9yN3ctT19XQXBPYXFrajlDd2RCUW80UkdqZjFFQ190V052SDZVZ3djY0pqRDBocm9uN210Wkl5Y2QzVWhFNnFmQkJSQkpGcnZ5bUFuWnNLMC1aMEhJQllqSU1PR01FOERrVUN1WU54QWRjWmFSdnBiYXFIc2FKaEFObDRfRE9R0gHDAUFVX3lxTE1ySUFfZ2NMbzY4YjlFSmozQU4zVDNGRDhOZThQWFRxT1pUcExETG9LQVM5WVZJWFVjQ3hjZ1ZsMXQ3Rmo0RUNrZmVTX3hXRW85MFFwRVN1QTRKZi1SZFpraGZqRU14MllzZzZyX21DZDZCMDlxS1VtcEJGQTNNZnVFX1RoaU5nbFhCTzhsSVVOSnBpY1pVQzdYQjAwNlhJV1VVUi1VMy1sVVlsSnpKaG9yeHI5bnFJalRvUUF3eXY2UW9FYw?oc=5",
-            "published": "Sun, 16 Dec 2018 08:00:00 GMT",
-            "text": "Arsenal team news vs Southampton: Predicted line up – Centre-back crisis, injury updates Daily Express",
+            "title": "When is Bukayo Saka back from injury for Arsenal? - Metro.co.uk",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBma0J4R3Z1TEI3d2htU0Zld3B6YmdCc2hCV2lTQjV3cVRXNUVuMlJwR2RidWQ4V3hneDFJMWthRmhMQmJFZDRmNzFvV2MzQ0l4VVI4NV92TUVNMVB0X0loX3pOV29IOVdDcFFtS3gteWZZdmprOVBNZ0Z6ZkJHemPSAYQBQVVfeXFMUDlPQlJaRzNZOVlnTm1sbFhFX2xyQU5zV0lxZW9IWEdyTG1EaEJwcnpWMWI0dUVpTkJscFF5a3hybkd0VFY4bmlsRWl2bFoyUHZsVkw4dGo2WE5VWDFVRmYwYkU1M0N5UFI0alNSVTNwUFRXU256Q1lPaUdNcDJoV0RnZGxr?oc=5",
+            "published": "Wed, 19 Mar 2025 07:00:00 GMT",
+            "text": "When is Bukayo Saka back from injury for Arsenal? Metro.co.uk",
             "language": "en",
             "sentiment": 0.0
           },
@@ -6388,10 +6442,10 @@
           },
           {
             "source": "Google News RSS",
-            "title": "Coventry City FC (İngiltere) - Sonuçlar, İstatistikler, Kadro, Fikstürler - FootyStats",
-            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBHQl9KeTBtUnQxTzZYNXhINlp0OV9QMDd4TUtVekJMOTREYk1oWWpnVW10LUxsRWpHNUtZeFBfSjZKQU5GbjVvTEg1R2JxMi1id29NT3Q2LVR0TmJkLTNSd0FB?oc=5",
-            "published": "Sat, 05 Dec 2020 21:28:48 GMT",
-            "text": "Coventry City FC (İngiltere) - Sonuçlar, İstatistikler, Kadro, Fikstürler FootyStats",
+            "title": "Newcastle United FC - Nottingham Forest FC Maç İstatistikleri - FootyStats",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPamRtR3U2TmJsZW9qRmllcVNPcnJtcUpWeEs3UW0tNk4waHJuVDM2ejBIMUlHMWZMVG1SYmhUREM0SUp0eW8tVmk1NTctWlRnRWhFbW50Vnp5V05oakFhUXAwQjNaOWQwR0tNejNJcHVOdFNUY0EyaXAzeEQzcFR3SXBWajF3SkdLSmt2OWJscks?oc=5",
+            "published": "Wed, 24 Jun 2020 11:06:44 GMT",
+            "text": "Newcastle United FC - Nottingham Forest FC Maç İstatistikleri FootyStats",
             "language": "tr",
             "sentiment": 0.0
           },
@@ -6406,37 +6460,10 @@
           },
           {
             "source": "Google News RSS",
-            "title": "Freiburg 3 - 0 Crystal Palace: Maç raporu, istatistikler, kadrolar ve H2H - 365 Scores",
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUEk3enJKMTZ6cXNqVmEzUE4wRWVESzVqZ1RnOUpzWGJHdUFuamRMMUtmMGpxS3lPckJ5VHVJbzNiY0VTeEFzX2JGNkN5UC1nM0ZEb1BhZ0ZGa196SlpVaVB3MURjUHh5VzBfRDZEdUprZnI5R2g1SWxQcEVxUE9hdzBYOGlfMHZxWEFfNkR3VVplVTIxTm0tbk5QY3p6Q00?oc=5",
-            "published": "Tue, 11 Aug 2026 20:54:30 GMT",
-            "text": "Freiburg 3 - 0 Crystal Palace: Maç raporu, istatistikler, kadrolar ve H2H 365 Scores",
-            "language": "tr",
-            "sentiment": 0.0
-          },
-          {
-            "source": "Google News RSS",
-            "title": "Hull City AFC - Fulham FC Maç İstatistikleri - FootyStats",
-            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA3bDdqbm4weDlDNl9JcFI0YXhnWTZRZmVFWnNETXZEcUpudmh1UjRNWFZ3bGs0d1pSM2JzcGk3ZUhwdUZzMWpyZEtVcURqbXl0MkhUaTl5SUNWLWNoQVZZcVRlZ1FQVUpPWXdieFpsSzR0ZTY3cy1XWXJn?oc=5",
-            "published": "Fri, 05 Jun 2020 17:32:32 GMT",
-            "text": "Hull City AFC - Fulham FC Maç İstatistikleri FootyStats",
-            "language": "tr",
-            "sentiment": 0.0
-          },
-          {
-            "source": "Google News RSS",
-            "title": "Arsenal 6 - 1 Coventry: Maç raporu, istatistikler, kadrolar ve H2H - 365Scores",
-            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdkpSV3Y5a1R0NFZnOHI0YzZCdVc4cjUzLVpYRzRDd3lFMmpjNFJrdGZoSm9kNDVacHBEcnd2LTI3dnh3aGctcHR0aWJuR3lxUWkzel9LYjY2YWxhV09mN0NGalpHbmJOMEZBWkRDU0pFLW1TNkloNkY3Z1ZkWm9YQUItSjktUQ?oc=5",
-            "published": "Fri, 19 Jun 2026 13:12:11 GMT",
-            "text": "Arsenal 6 - 1 Coventry: Maç raporu, istatistikler, kadrolar ve H2H 365Scores",
-            "language": "tr",
-            "sentiment": 0.0
-          },
-          {
-            "source": "Google News RSS",
-            "title": "Fulham FC (İngiltere) - Sonuçlar, İstatistikler, Kadro, Fikstürler - FootyStats",
-            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB5SmEtZVA4R2s3RnZSRnN6Wko0d0dlTTJ3eXdpOTdMcGszMGpxU09ubVVoSlZ4NmhMNjhvVHFLYjdCWDZFdVlDOEt5LXpFcVVySFY5b1U0MGY?oc=5",
-            "published": "Sun, 13 Dec 2020 00:11:07 GMT",
-            "text": "Fulham FC (İngiltere) - Sonuçlar, İstatistikler, Kadro, Fikstürler FootyStats",
+            "title": "Coventry City FC (İngiltere) - Sonuçlar, İstatistikler, Kadro, Fikstürler - FootyStats",
+            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBHQl9KeTBtUnQxTzZYNXhINlp0OV9QMDd4TUtVekJMOTREYk1oWWpnVW10LUxsRWpHNUtZeFBfSjZKQU5GbjVvTEg1R2JxMi1id29NT3Q2LVR0TmJkLTNSd0FB?oc=5",
+            "published": "Sat, 05 Dec 2020 21:28:48 GMT",
+            "text": "Coventry City FC (İngiltere) - Sonuçlar, İstatistikler, Kadro, Fikstürler FootyStats",
             "language": "tr",
             "sentiment": 0.0
           },
@@ -6451,10 +6478,37 @@
           },
           {
             "source": "Google News RSS",
+            "title": "Crystal Palace FC - Arsenal FC [27/12/26] Canlı Yayın - JustWatch",
+            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZ3o2OFdRcWpPRDdJaUVZMFpKMnFFM2ttUmNldlNUczA0Z3FSMFM5WWJOaVZUX0xsc1dtTElqelpGN3FsblpxV2p4UkI1WDkxTkRHcnlkb3k1VFJkd0s4enNzTDZnbWx4SlFvZzNHUlBXTTNXakFpQzk5SEhETFdyVjBGUE96Zw?oc=5",
+            "published": "Wed, 18 Feb 2026 19:32:42 GMT",
+            "text": "Crystal Palace FC - Arsenal FC [27/12/26] Canlı Yayın JustWatch",
+            "language": "tr",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
             "title": "Leeds United Vs Crystal Palace: canlı skorlar, kadrolar ve H2H - 365Scores",
             "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaFl0aDItSHczZUFRNjNraVpjZS1IUl9uWlNzZ1JsYVA2WEZEeVhMRzdlQWFZR204U3JJNTZSVG51NnEydlNlRTlMZl96bGtTOGxWMjB6VzZGaEZFaVJibFNXYmJkdlVCc3RCRlF1a0k1WTdmZGxSRXBncEFWVmdVRGp0NnNlM3hhVWZBM1I3c0FRY29aTTJ5YlRTSXU?oc=5",
             "published": "Fri, 08 Mar 2024 18:37:31 GMT",
             "text": "Leeds United Vs Crystal Palace: canlı skorlar, kadrolar ve H2H 365Scores",
+            "language": "tr",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Arsenal 2 - 4 Real Madrid: Maç raporu, istatistikler, kadrolar ve H2H - 365Scores",
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSUQ3YUlQazF2NE5Zdi01RFA0UTBrblh3ZXI5VG9ONjB4REMtdGZvZF9BaWY2MWtGcDlDX2E2amV5bjVZUTRCNndEVHhYaFRMeFFWZ0dFVElIckJFRmNGSERKSEI0bGd2bFRrdlpLaC04R3kyOG1iYjNTenJNQkg1enFpMnVsam91UHJFelVSaGZORVloTkxlZUZkelBDLVUtbkM0?oc=5",
+            "published": "Fri, 14 Mar 2025 17:37:20 GMT",
+            "text": "Arsenal 2 - 4 Real Madrid: Maç raporu, istatistikler, kadrolar ve H2H 365Scores",
+            "language": "tr",
+            "sentiment": 0.0
+          },
+          {
+            "source": "Google News RSS",
+            "title": "Manchester City Vs Crystal Palace: canlı skorlar, kadrolar ve H2H - 365Scores",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV1g5V3RUTUlLRVBSMkVHQ0RxQ0tDTE1QX21FcU1CLVc3SkkteW5XSDNOa1cyQlVHazlSYjZ3Z1dZcUVXaFd5eHUzVlJVY0RLbHh2S21tdTJnQUp4UWhIVE9qaXlTa29INVFvaDJ2MEFjcG9tZUhPWWRYM1FyM2R4NTFHN0J3SDU5MWRsSlVFbzduTXVqQmpUZmdnbTJMMEsteUE?oc=5",
+            "published": "Mon, 12 Feb 2024 11:47:16 GMT",
+            "text": "Manchester City Vs Crystal Palace: canlı skorlar, kadrolar ve H2H 365Scores",
             "language": "tr",
             "sentiment": 0.0
           }
@@ -6686,15 +6740,15 @@
         {
           "match": "Crystal Palace FC vs Arsenal FC",
           "market": "home_win",
-          "odds": 6.47,
+          "odds": 6.3,
           "odds_zone": "HIGH_ODDS",
           "model_probability_pct": 36.5,
-          "implied_probability_pct": 15.5,
-          "market_probability_pct": 12.9,
+          "implied_probability_pct": 15.9,
+          "market_probability_pct": 13.3,
           "fair_odds": 2.74,
-          "value_edge_pct": 23.68,
-          "ev_pct": 136.45,
-          "calibration_gap_pct": 23.68,
+          "value_edge_pct": 23.28,
+          "ev_pct": 130.24,
+          "calibration_gap_pct": 23.28,
           "consensus": "0/3",
           "confidence_10": 5.21,
           "decision": "NO BET",
@@ -6706,21 +6760,21 @@
             "statistical_pct": 33.5,
             "prediction_pct": 32.7,
             "intelligence_pct": 50.0,
-            "market_benchmark_pct": 12.9
+            "market_benchmark_pct": 13.3
           }
         },
         {
           "match": "Crystal Palace FC vs Arsenal FC",
           "market": "first_half_home",
-          "odds": 6.16,
+          "odds": 6.06,
           "odds_zone": "HIGH_ODDS",
           "model_probability_pct": 26.4,
-          "implied_probability_pct": 16.2,
-          "market_probability_pct": 13.5,
+          "implied_probability_pct": 16.5,
+          "market_probability_pct": 13.7,
           "fair_odds": 3.78,
-          "value_edge_pct": 12.93,
-          "ev_pct": 62.84,
-          "calibration_gap_pct": 12.93,
+          "value_edge_pct": 12.69,
+          "ev_pct": 60.2,
+          "calibration_gap_pct": 12.69,
           "consensus": "0/3",
           "confidence_10": 4.65,
           "decision": "NO BET",
@@ -6732,21 +6786,21 @@
             "statistical_pct": 25.0,
             "prediction_pct": 26.1,
             "intelligence_pct": 30.3,
-            "market_benchmark_pct": 13.5
+            "market_benchmark_pct": 13.7
           }
         },
         {
           "match": "Crystal Palace FC vs Arsenal FC",
           "market": "draw",
-          "odds": 4.54,
+          "odds": 4.45,
           "odds_zone": "HIGH_ODDS",
           "model_probability_pct": 32.2,
-          "implied_probability_pct": 22.0,
-          "market_probability_pct": 18.3,
+          "implied_probability_pct": 22.5,
+          "market_probability_pct": 18.8,
           "fair_odds": 3.11,
-          "value_edge_pct": 13.84,
-          "ev_pct": 46.06,
-          "calibration_gap_pct": 13.84,
+          "value_edge_pct": 13.39,
+          "ev_pct": 43.17,
+          "calibration_gap_pct": 13.39,
           "consensus": "0/3",
           "confidence_10": 4.97,
           "decision": "NO BET",
@@ -6758,7 +6812,7 @@
             "statistical_pct": 27.6,
             "prediction_pct": 27.9,
             "intelligence_pct": 50.0,
-            "market_benchmark_pct": 18.3
+            "market_benchmark_pct": 18.8
           }
         },
         {
@@ -6768,11 +6822,11 @@
           "odds_zone": "ACCEPTABLE",
           "model_probability_pct": 80.0,
           "implied_probability_pct": 78.7,
-          "market_probability_pct": 63.9,
+          "market_probability_pct": 63.8,
           "fair_odds": 1.25,
-          "value_edge_pct": 16.08,
+          "value_edge_pct": 16.18,
           "ev_pct": 1.6,
-          "calibration_gap_pct": 16.08,
+          "calibration_gap_pct": 16.18,
           "consensus": "2/3",
           "confidence_10": 6.13,
           "decision": "NO BET",
@@ -6784,21 +6838,21 @@
             "statistical_pct": 87.5,
             "prediction_pct": 87.5,
             "intelligence_pct": 50.0,
-            "market_benchmark_pct": 63.9
+            "market_benchmark_pct": 63.8
           }
         },
         {
           "match": "Crystal Palace FC vs Arsenal FC",
           "market": "first_half_draw",
-          "odds": 2.39,
+          "odds": 2.37,
           "odds_zone": "ACCEPTABLE",
           "model_probability_pct": 40.5,
-          "implied_probability_pct": 41.8,
-          "market_probability_pct": 34.8,
+          "implied_probability_pct": 42.2,
+          "market_probability_pct": 35.1,
           "fair_odds": 2.47,
-          "value_edge_pct": 5.67,
-          "ev_pct": -3.25,
-          "calibration_gap_pct": 5.67,
+          "value_edge_pct": 5.33,
+          "ev_pct": -4.06,
+          "calibration_gap_pct": 5.33,
           "consensus": "0/3",
           "confidence_10": 3.03,
           "decision": "NO BET",
@@ -6811,21 +6865,21 @@
             "statistical_pct": 43.8,
             "prediction_pct": 41.0,
             "intelligence_pct": 32.3,
-            "market_benchmark_pct": 34.8
+            "market_benchmark_pct": 35.1
           }
         },
         {
           "match": "Crystal Palace FC vs Arsenal FC",
           "market": "under_2_5",
-          "odds": 2.08,
+          "odds": 2.05,
           "odds_zone": "IDEAL",
           "model_probability_pct": 46.1,
-          "implied_probability_pct": 48.1,
-          "market_probability_pct": 40.1,
+          "implied_probability_pct": 48.8,
+          "market_probability_pct": 40.8,
           "fair_odds": 2.17,
-          "value_edge_pct": 6.03,
-          "ev_pct": -4.13,
-          "calibration_gap_pct": 6.03,
+          "value_edge_pct": 5.34,
+          "ev_pct": -5.51,
+          "calibration_gap_pct": 5.34,
           "consensus": "0/3",
           "confidence_10": 3.34,
           "decision": "NO BET",
@@ -6838,7 +6892,7 @@
             "statistical_pct": 45.7,
             "prediction_pct": 44.3,
             "intelligence_pct": 50.0,
-            "market_benchmark_pct": 40.1
+            "market_benchmark_pct": 40.8
           }
         },
         {
@@ -6848,11 +6902,11 @@
           "odds_zone": "IDEAL",
           "model_probability_pct": 57.5,
           "implied_probability_pct": 61.3,
-          "market_probability_pct": 51.1,
+          "market_probability_pct": 51.2,
           "fair_odds": 1.74,
-          "value_edge_pct": 6.41,
+          "value_edge_pct": 6.27,
           "ev_pct": -6.34,
-          "calibration_gap_pct": 6.41,
+          "calibration_gap_pct": 6.27,
           "consensus": "2/3",
           "confidence_10": 4.76,
           "decision": "NO BET",
@@ -6863,21 +6917,21 @@
             "statistical_pct": 58.9,
             "prediction_pct": 59.9,
             "intelligence_pct": 50.0,
-            "market_benchmark_pct": 51.1
+            "market_benchmark_pct": 51.2
           }
         },
         {
           "match": "Crystal Palace FC vs Arsenal FC",
           "market": "btts_over_2_5",
-          "odds": 1.91,
+          "odds": 1.92,
           "odds_zone": "IDEAL",
           "model_probability_pct": 47.2,
-          "implied_probability_pct": 52.4,
-          "market_probability_pct": 52.4,
+          "implied_probability_pct": 52.1,
+          "market_probability_pct": 52.1,
           "fair_odds": 2.12,
-          "value_edge_pct": -5.14,
-          "ev_pct": -9.82,
-          "calibration_gap_pct": -5.14,
+          "value_edge_pct": -4.87,
+          "ev_pct": -9.35,
+          "calibration_gap_pct": -4.87,
           "consensus": "0/3",
           "confidence_10": 3.4,
           "decision": "NO BET",
@@ -6901,11 +6955,11 @@
           "odds_zone": "IDEAL",
           "model_probability_pct": 50.0,
           "implied_probability_pct": 59.9,
-          "market_probability_pct": 49.8,
+          "market_probability_pct": 49.7,
           "fair_odds": 2.0,
-          "value_edge_pct": 0.15,
+          "value_edge_pct": 0.3,
           "ev_pct": -16.5,
-          "calibration_gap_pct": 0.15,
+          "calibration_gap_pct": 0.3,
           "consensus": "0/3",
           "confidence_10": 3.55,
           "decision": "NO BET",
@@ -6919,21 +6973,21 @@
             "statistical_pct": 50.0,
             "prediction_pct": 50.0,
             "intelligence_pct": 50.0,
-            "market_benchmark_pct": 49.8
+            "market_benchmark_pct": 49.7
           }
         },
         {
           "match": "Crystal Palace FC vs Arsenal FC",
           "market": "cards_over_4_5",
-          "odds": 1.66,
+          "odds": 1.65,
           "odds_zone": "IDEAL",
           "model_probability_pct": 50.0,
-          "implied_probability_pct": 60.2,
-          "market_probability_pct": 50.2,
+          "implied_probability_pct": 60.6,
+          "market_probability_pct": 50.3,
           "fair_odds": 2.0,
-          "value_edge_pct": -0.15,
-          "ev_pct": -17.0,
-          "calibration_gap_pct": -0.15,
+          "value_edge_pct": -0.3,
+          "ev_pct": -17.5,
+          "calibration_gap_pct": -0.3,
           "consensus": "0/3",
           "confidence_10": 3.55,
           "decision": "NO BET",
@@ -6947,21 +7001,21 @@
             "statistical_pct": 50.0,
             "prediction_pct": 50.0,
             "intelligence_pct": 50.0,
-            "market_benchmark_pct": 50.2
+            "market_benchmark_pct": 50.3
           }
         },
         {
           "match": "Crystal Palace FC vs Arsenal FC",
           "market": "over_2_5",
-          "odds": 1.39,
+          "odds": 1.41,
           "odds_zone": "ACCEPTABLE",
           "model_probability_pct": 53.9,
-          "implied_probability_pct": 71.9,
-          "market_probability_pct": 59.9,
+          "implied_probability_pct": 70.9,
+          "market_probability_pct": 59.2,
           "fair_odds": 1.85,
-          "value_edge_pct": -6.03,
-          "ev_pct": -25.07,
-          "calibration_gap_pct": -6.03,
+          "value_edge_pct": -5.34,
+          "ev_pct": -23.99,
+          "calibration_gap_pct": -5.34,
           "consensus": "1/3",
           "confidence_10": 4.16,
           "decision": "NO BET",
@@ -6976,21 +7030,21 @@
             "statistical_pct": 54.3,
             "prediction_pct": 55.7,
             "intelligence_pct": 50.0,
-            "market_benchmark_pct": 59.9
+            "market_benchmark_pct": 59.2
           }
         },
         {
           "match": "Crystal Palace FC vs Arsenal FC",
           "market": "btts_no",
-          "odds": 1.7,
+          "odds": 1.71,
           "odds_zone": "IDEAL",
           "model_probability_pct": 42.5,
-          "implied_probability_pct": 58.8,
-          "market_probability_pct": 48.9,
+          "implied_probability_pct": 58.5,
+          "market_probability_pct": 48.8,
           "fair_odds": 2.35,
-          "value_edge_pct": -6.41,
-          "ev_pct": -27.69,
-          "calibration_gap_pct": -6.41,
+          "value_edge_pct": -6.27,
+          "ev_pct": -27.26,
+          "calibration_gap_pct": -6.27,
           "consensus": "0/3",
           "confidence_10": 3.14,
           "decision": "NO BET",
@@ -7004,21 +7058,21 @@
             "statistical_pct": 41.1,
             "prediction_pct": 40.1,
             "intelligence_pct": 50.0,
-            "market_benchmark_pct": 48.9
+            "market_benchmark_pct": 48.8
           }
         },
         {
           "match": "Crystal Palace FC vs Arsenal FC",
           "market": "away_win",
-          "odds": 1.21,
+          "odds": 1.23,
           "odds_zone": "ACCEPTABLE",
           "model_probability_pct": 45.5,
-          "implied_probability_pct": 82.6,
-          "market_probability_pct": 68.8,
+          "implied_probability_pct": 81.3,
+          "market_probability_pct": 68.0,
           "fair_odds": 2.2,
-          "value_edge_pct": -23.3,
-          "ev_pct": -44.95,
-          "calibration_gap_pct": -23.3,
+          "value_edge_pct": -22.45,
+          "ev_pct": -44.04,
+          "calibration_gap_pct": -22.45,
           "consensus": "0/3",
           "confidence_10": 3.3,
           "decision": "NO BET",
@@ -7033,21 +7087,21 @@
             "statistical_pct": 45.1,
             "prediction_pct": 43.4,
             "intelligence_pct": 50.0,
-            "market_benchmark_pct": 68.8
+            "market_benchmark_pct": 68.0
           }
         },
         {
           "match": "Crystal Palace FC vs Arsenal FC",
           "market": "first_half_away",
-          "odds": 1.61,
+          "odds": 1.63,
           "odds_zone": "IDEAL",
           "model_probability_pct": 33.1,
-          "implied_probability_pct": 62.1,
-          "market_probability_pct": 51.7,
+          "implied_probability_pct": 61.3,
+          "market_probability_pct": 51.1,
           "fair_odds": 3.02,
-          "value_edge_pct": -18.6,
-          "ev_pct": -46.73,
-          "calibration_gap_pct": -18.6,
+          "value_edge_pct": -18.02,
+          "ev_pct": -46.07,
+          "calibration_gap_pct": -18.02,
           "consensus": "0/3",
           "confidence_10": 2.62,
           "decision": "NO BET",
@@ -7061,21 +7115,21 @@
             "statistical_pct": 31.2,
             "prediction_pct": 32.9,
             "intelligence_pct": 37.5,
-            "market_benchmark_pct": 51.7
+            "market_benchmark_pct": 51.1
           }
         },
         {
           "match": "Crystal Palace FC vs Arsenal FC",
           "market": "corners_under_8_5",
-          "odds": 2.25,
+          "odds": 2.24,
           "odds_zone": "ACCEPTABLE",
           "model_probability_pct": 20.0,
-          "implied_probability_pct": 44.4,
-          "market_probability_pct": 36.1,
+          "implied_probability_pct": 44.6,
+          "market_probability_pct": 36.2,
           "fair_odds": 5.0,
-          "value_edge_pct": -16.08,
-          "ev_pct": -55.0,
-          "calibration_gap_pct": -16.08,
+          "value_edge_pct": -16.18,
+          "ev_pct": -55.2,
+          "calibration_gap_pct": -16.18,
           "consensus": "0/3",
           "confidence_10": 1.9,
           "decision": "NO BET",
@@ -7089,7 +7143,7 @@
             "statistical_pct": 12.5,
             "prediction_pct": 12.5,
             "intelligence_pct": 50.0,
-            "market_benchmark_pct": 36.1
+            "market_benchmark_pct": 36.2
           }
         }
       ]
